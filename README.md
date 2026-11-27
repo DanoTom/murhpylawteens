@@ -3,7 +3,7 @@
 **Estado actual:** **100% COMPLETADO, PULIDO Y AUDITADO PARA AMAZON KDP (`--release PASSED`).**
 - **Interior KDP:** [`output/interior-kdp-final.pdf`](output/interior-kdp-final.pdf) — **136 páginas exactas** (`6.00 × 9.00 in`, No Bleed, 55 lb White Paper, 50 Leyes + 7 Reset Labs + Part II Toolkit, **`51/51` ilustraciones B&N reales a 375 DPI** — **80% de las 50 Leyes ilustradas** + 10 tarjetas comparativas clave — fondo `#FFFFFF` puro, `10/10` fuentes TrueType embebidas, **`0` guiones largos**, `0` errores, `0` warnings).
 - **Portada Wraparound KDP:** [`output/cover-kdp-wrap.pdf`](output/cover-kdp-wrap.pdf) — **`12.556 × 9.250 in`** (lomo `0.306 in`, sangrado `0.125 in`, título frontal `44 pt` + subtítulo `10.4 pt` en pirámide balanceada para máxima conversión móvil, `cover_front.png` + `cover_back_spot.png` reales a 300+ DPI, zona de código de barras `2.00 × 1.20 in` despejada).
-- **Siguiente paso opcional:** Armar los **5 módulos de Contenido A+ en Canva** siguiendo el guion de [`specs/01-teardown-and-strategy.md`](specs/01-teardown-and-strategy.md) (Sección 6) y subir a Amazon KDP.
+- **Contenido A+ Amazon KDP (5 Módulos Listos):** [`output/aplus/`](output/aplus/) — 5 banners editoriales 2× Retina (`1940 × 1200 px`, `< 500 KB` c/u) + 4 tarjetas cuadradas opcionales (`600 × 600 px`) + guía copy-paste de subida y Alt-Text SEO en [`output/aplus/KDP-APLUS-UPLOAD-GUIDE.md`](output/aplus/KDP-APLUS-UPLOAD-GUIDE.md).
 
 ---
 

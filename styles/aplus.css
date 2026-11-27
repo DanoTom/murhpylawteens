@@ -1,0 +1,825 @@
+/* ==========================================================================
+   aplus.css — Amazon KDP A+ Content Editorial Marketing Modules
+   Murphy's Law for Teen Girls — Emily J. Winters
+   Exact 970 x 600 px full-width modules (rendered @ 2x = 1940 x 1200 px)
+   and 300 x 300 px square chapter cards (rendered @ 2x = 600 x 600 px)
+   ========================================================================== */
+
+:root {
+  --cream: #FAF2E7;
+  --cream-deep: #F2E5D3;
+  --white: #FFFFFF;
+  --navy: #1B1F3B;
+  --navy-soft: #2E3454;
+  --muted: #545A75;
+  --coral: #E85D4A;
+  --marigold: #F2B84B;
+  --sage: #3D9A8B;
+  --border-subtle: rgba(27, 31, 59, 0.14);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+@page banner {
+  size: 970px 600px;
+  margin: 0;
+}
+
+@page square_card {
+  size: 300px 300px;
+  margin: 0;
+}
+
+body {
+  background: var(--cream);
+  color: var(--navy);
+  font-family: "Plus Jakarta Sans", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.aplus-banner {
+  page: banner;
+  width: 970px;
+  height: 600px;
+  position: relative;
+  overflow: hidden;
+  page-break-after: always;
+}
+
+.aplus-square {
+  page: square_card;
+  width: 300px;
+  height: 300px;
+  position: relative;
+  overflow: hidden;
+  page-break-after: always;
+}
+
+.aplus-banner:last-child,
+.aplus-square:last-child {
+  page-break-after: auto;
+}
+
+/* ==================== SHARED EDITORIAL TOKENS ==================== */
+.kicker {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--coral);
+}
+
+.display-h1 {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 700;
+  color: var(--navy);
+  letter-spacing: -0.02em;
+  line-height: 1.08;
+}
+
+.accent-rule {
+  width: 68px;
+  height: 3.5px;
+  background: var(--coral);
+}
+
+.frame-border {
+  position: absolute;
+  inset: 18px;
+  border: 1px solid rgba(27, 31, 59, 0.18);
+  pointer-events: none;
+}
+
+/* ==================== MODULE 1: HERO BRAND BANNER ==================== */
+.m1 {
+  background: var(--cream);
+  display: flex;
+  align-items: center;
+  padding: 36px 52px;
+  gap: 44px;
+}
+
+.m1-left {
+  width: 345px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.m1-book-stage {
+  position: relative;
+  width: 300px;
+  height: 450px;
+  transform: rotate(-2.2deg);
+}
+
+.m1-book-shadow {
+  position: absolute;
+  inset: 14px -10px -14px 16px;
+  background: rgba(27, 31, 59, 0.18);
+  border-radius: 6px;
+}
+
+.m1-book-cover {
+  position: relative;
+  z-index: 2;
+  width: 300px;
+  height: 450px;
+  object-fit: cover;
+  display: block;
+  border-radius: 2px 6px 6px 2px;
+  border: 1px solid rgba(27, 31, 59, 0.22);
+  border-left: 8px solid var(--navy);
+}
+
+.m1-badge-float {
+  position: absolute;
+  right: -24px;
+  top: 292px;
+  z-index: 3;
+  background: var(--navy);
+  color: var(--cream);
+  padding: 9px 13px;
+  border-radius: 4px;
+  text-align: center;
+  border: 1.5px solid var(--marigold);
+  transform: rotate(3deg);
+}
+
+.m1-badge-num {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--marigold);
+  line-height: 1;
+}
+
+.m1-badge-lbl {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 8.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-top: 3px;
+}
+
+.m1-right {
+  flex: 1;
+  display: block;
+}
+
+.m1-kicker {
+  margin-bottom: 10px;
+}
+
+.m1-title {
+  font-size: 38px;
+  margin-bottom: 14px;
+}
+
+.m1-rule {
+  margin-bottom: 16px;
+}
+
+.m1-lead {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 15.5px;
+  line-height: 1.5;
+  color: var(--navy-soft);
+  margin-bottom: 20px;
+}
+
+.m1-pills {
+  display: block;
+  margin-bottom: 20px;
+}
+
+.m1-pill {
+  display: inline-block;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 7px 11px;
+  margin: 0 8px 8px 0;
+  border-radius: 3px;
+  background: var(--white);
+  border: 1px solid rgba(27, 31, 59, 0.22);
+  color: var(--navy);
+}
+
+.m1-pill--coral {
+  background: var(--coral);
+  border-color: var(--coral);
+  color: var(--white);
+}
+
+.m1-pill--sage {
+  background: var(--sage);
+  border-color: var(--sage);
+  color: var(--white);
+}
+
+.m1-author-row {
+  display: table;
+  width: 100%;
+  padding-top: 14px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.m1-spot-thumb-cell {
+  display: table-cell;
+  width: 68px;
+  vertical-align: middle;
+}
+
+.m1-spot-thumb {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+  display: block;
+}
+
+.m1-author-meta {
+  display: table-cell;
+  vertical-align: middle;
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+.m1-author-meta strong {
+  color: var(--navy);
+  font-weight: 700;
+}
+
+/* ==================== MODULE 2: SPREAD ANATOMY ==================== */
+.m2 {
+  background: var(--cream);
+  padding: 28px 40px 28px;
+  display: block;
+}
+
+.m2-header {
+  display: table;
+  width: 100%;
+  border-bottom: 1.5px solid var(--navy);
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+.m2-header-left {
+  display: table-cell;
+  vertical-align: bottom;
+}
+
+.m2-header-right {
+  display: table-cell;
+  vertical-align: bottom;
+  text-align: right;
+  width: 210px;
+}
+
+.m2-title {
+  font-size: 26px;
+  margin-top: 4px;
+  line-height: 1.12;
+}
+
+.m2-header-tag {
+  display: inline-block;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 9.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  background: var(--navy);
+  color: var(--cream);
+  padding: 6px 11px;
+  border-radius: 3px;
+}
+
+.m2-body {
+  display: table;
+  width: 100%;
+}
+
+.m2-spread-wrap {
+  display: table-cell;
+  width: 540px;
+  vertical-align: middle;
+  text-align: center;
+  padding-right: 24px;
+}
+
+.m2-spread-frame {
+  width: 516px;
+  background: var(--white);
+  padding: 8px;
+  border: 1px solid rgba(27, 31, 59, 0.2);
+  box-shadow: 0 10px 24px rgba(27, 31, 59, 0.12);
+}
+
+.m2-spread-frame img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.m2-spread-caption {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 9px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-top: 10px;
+}
+
+.m2-callouts {
+  display: table-cell;
+  vertical-align: middle;
+}
+
+.m2-card {
+  display: table;
+  width: 100%;
+  background: var(--white);
+  border: 1px solid rgba(27, 31, 59, 0.16);
+  border-left: 4px solid var(--coral);
+  padding: 10px 13px;
+  margin-bottom: 11px;
+}
+
+.m2-card:last-child {
+  margin-bottom: 0;
+}
+
+.m2-card--navy { border-left-color: var(--navy); }
+.m2-card--sage { border-left-color: var(--sage); }
+.m2-card--marigold { border-left-color: var(--marigold); }
+
+.m2-num-cell {
+  display: table-cell;
+  width: 34px;
+  vertical-align: top;
+  padding-top: 1px;
+}
+
+.m2-num {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--white);
+  background: var(--navy);
+  width: 24px;
+  height: 24px;
+  line-height: 24px;
+  text-align: center;
+  border-radius: 3px;
+}
+
+.m2-text-cell {
+  display: table-cell;
+  vertical-align: top;
+}
+
+.m2-card-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 3px;
+  line-height: 1.2;
+}
+
+.m2-card-desc {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 11.8px;
+  line-height: 1.38;
+  color: var(--muted);
+}
+
+/* ==================== MODULE 3: 7 CHAPTERS OVERVIEW BANNER ==================== */
+.m3 {
+  background: var(--cream);
+  padding: 28px 40px 28px;
+  display: block;
+}
+
+.m3-header {
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.m3-title {
+  font-size: 30px;
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+
+.m3-sub {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.m3-grid {
+  display: table;
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: separate;
+  border-spacing: 14px 0;
+  margin: 0 -14px;
+  width: calc(100% + 28px);
+}
+
+.m3-col {
+  display: table-cell;
+  vertical-align: top;
+  background: var(--white);
+  border: 1px solid rgba(27, 31, 59, 0.16);
+  border-top: 4px solid var(--coral);
+  padding: 14px 14px 16px;
+  height: 416px;
+}
+
+.m3-col--sage { border-top-color: var(--sage); }
+.m3-col--marigold { border-top-color: var(--marigold); }
+.m3-col--navy { border-top-color: var(--navy); }
+
+.m3-tag {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 9.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
+.m3-art-box {
+  width: 100%;
+  height: 162px;
+  text-align: center;
+  background: var(--white);
+  margin-bottom: 14px;
+}
+
+.m3-art-box img {
+  max-width: 100%;
+  max-height: 162px;
+  object-fit: contain;
+  display: inline-block;
+}
+
+.m3-col-title {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 16.5px;
+  font-weight: 700;
+  line-height: 1.22;
+  color: var(--navy);
+  margin-bottom: 10px;
+  min-height: 40px;
+}
+
+.m3-col-desc {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 12.2px;
+  line-height: 1.46;
+  color: var(--muted);
+}
+
+/* ==================== MODULE 3 INDIVIDUAL SQUARE CARDS (300 x 300 px -> 600 x 600 px) ==================== */
+.sq-card {
+  background: var(--cream);
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sq-inner {
+  flex: 1;
+  background: var(--white);
+  border: 1.5px solid rgba(27, 31, 59, 0.18);
+  border-top: 5px solid var(--coral);
+  padding: 12px 14px 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+}
+
+.sq-inner--sage { border-top-color: var(--sage); }
+.sq-inner--marigold { border-top-color: var(--marigold); }
+.sq-inner--navy { border-top-color: var(--navy); }
+
+.sq-pill {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 9.5px;
+  font-weight: 500;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--navy);
+  background: var(--cream);
+  padding: 4px 10px;
+  border-radius: 3px;
+}
+
+.sq-art {
+  width: 224px;
+  height: 176px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sq-art img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.sq-label {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--navy);
+  line-height: 1.18;
+}
+
+/* ==================== MODULE 4: ANTI-TOXIC-POSITIVITY COMPARISON ==================== */
+.m4 {
+  background: var(--cream);
+  padding: 32px 44px 34px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.m4-header {
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.m4-title {
+  font-size: 31px;
+  margin-top: 5px;
+}
+
+.m4-columns {
+  display: flex;
+  gap: 24px;
+  flex: 1;
+  align-items: stretch;
+}
+
+.m4-box {
+  flex: 1;
+  padding: 20px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.m4-box--skip {
+  background: var(--cream-deep);
+  border: 1px solid rgba(27, 31, 59, 0.15);
+}
+
+.m4-box--get {
+  background: var(--white);
+  border: 2px solid var(--navy);
+  box-shadow: 0 8px 20px rgba(27, 31, 59, 0.08);
+}
+
+.m4-box-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 11px;
+  margin-bottom: 14px;
+  border-bottom: 1.5px solid rgba(27, 31, 59, 0.18);
+}
+
+.m4-box--get .m4-box-head {
+  border-bottom-color: var(--coral);
+}
+
+.m4-box-title {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 11.5px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.m4-box--get .m4-box-title {
+  color: var(--navy);
+  font-weight: 700;
+}
+
+.m4-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.m4-item {
+  display: flex;
+  gap: 11px;
+  align-items: flex-start;
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 14px;
+  line-height: 1.44;
+  color: var(--navy-soft);
+}
+
+.m4-box--get .m4-item {
+  color: var(--navy);
+}
+
+.m4-mark {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.m4-mark--no {
+  background: rgba(27, 31, 59, 0.12);
+  color: var(--muted);
+}
+
+.m4-mark--yes {
+  background: var(--sage);
+  color: var(--white);
+}
+
+.m4-art-strip {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.m4-art-card {
+  width: 118px;
+  height: 78px;
+  background: var(--white);
+  border: 1px solid rgba(27, 31, 59, 0.14);
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.m4-art-card img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.m4-art-note {
+  font-size: 11.5px;
+  line-height: 1.4;
+  color: var(--muted);
+}
+
+.m4-art-note strong {
+  color: var(--navy);
+}
+
+/* ==================== MODULE 5: GIFT-READY INTERACTIVE CLOSING BANNER ==================== */
+.m5 {
+  background: var(--navy);
+  color: var(--cream);
+  padding: 34px 46px 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.m5-frame {
+  position: absolute;
+  inset: 16px;
+  border: 1px solid rgba(250, 242, 231, 0.2);
+  pointer-events: none;
+}
+
+.m5-top {
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+
+.m5-kicker {
+  color: var(--marigold);
+  margin-bottom: 6px;
+}
+
+.m5-title {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 34px;
+  font-weight: 700;
+  color: var(--cream);
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  margin-bottom: 8px;
+}
+
+.m5-sub {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 14.5px;
+  color: rgba(250, 242, 231, 0.86);
+  max-width: 760px;
+  margin: 0 auto;
+  line-height: 1.45;
+}
+
+.m5-pages-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  position: relative;
+  z-index: 2;
+  margin: 12px 0;
+}
+
+.m5-page-card {
+  width: 222px;
+  background: var(--white);
+  padding: 6px;
+  border-radius: 3px;
+  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.35);
+  text-align: center;
+}
+
+.m5-page-card--left { transform: rotate(-2.5deg); }
+.m5-page-card--center {
+  width: 242px;
+  border: 2px solid var(--marigold);
+}
+.m5-page-card--right { transform: rotate(2.5deg); }
+
+.m5-page-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.m5-page-lbl {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 9px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--navy);
+  background: var(--cream);
+  padding: 5px 4px;
+  margin-top: 4px;
+}
+
+.m5-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid rgba(250, 242, 231, 0.22);
+  padding-top: 12px;
+  position: relative;
+  z-index: 2;
+}
+
+.m5-stats {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 10.5px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--marigold);
+}
+
+.m5-author {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--cream);
+}
