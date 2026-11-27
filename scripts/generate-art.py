@@ -89,11 +89,20 @@ def fit_and_normalize(raw_img: Image.Image, asset: dict[str, Any], lut: list[int
     ch = int(round(th * 1.25))
 
     im = ImageOps.exif_transpose(raw_img).convert("RGB")
+    # Shave 2% outer raw border to discard any stray Gemini edge/corner specks before bbox centering
+    sw, sh = max(8, int(im.width * 0.02)), max(8, int(im.height * 0.02))
+    im = im.crop((sw, sh, im.width - sw, im.height - sh))
+
     if asset["color_mode"] == "grayscale_pure_bw":
         gray = im.convert("L")
         inv = ImageOps.invert(gray.point(lambda p: 255 if p >= 236 else p))
-        bbox = inv.getbbox()
+        # Remove tiny isolated dust specks (<3px) from bbox detection mask only
+        from PIL import ImageFilter
+        mask_clean = inv.filter(ImageFilter.MinFilter(3))
+        bbox = mask_clean.getbbox() or inv.getbbox()
         if bbox:
+            pad_b = 4
+            bbox = (max(0, bbox[0]-pad_b), max(0, bbox[1]-pad_b), min(im.width, bbox[2]+pad_b), min(im.height, bbox[3]+pad_b))
             im = im.crop(bbox)
         pad_x = int(cw * 0.06)
         pad_y = int(ch * 0.06)
