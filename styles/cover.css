@@ -254,7 +254,7 @@ html, body {
   height: 9.00in;
   margin-top: 0.125in;
   margin-left: 0;
-  padding: 0.44in 0.42in 0.36in;
+  padding: 0.34in 0.38in 0.34in;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -262,7 +262,7 @@ html, body {
   text-align: center;
 }
 
-/* Upper 42% Clean Vector Typography Zone */
+/* Upper Clean Vector Typography Zone — Tuned for Maximum Amazon Mobile Thumbnail CTR */
 .front-type-zone {
   width: 100%;
   display: flex;
@@ -275,17 +275,17 @@ html, body {
   border-top: 1.5pt solid var(--navy);
   border-bottom: 0.6pt solid var(--navy);
   height: 4.5pt;
-  margin-bottom: 16pt;
+  margin-bottom: 11pt;
 }
 
 .front-title {
   font-family: "Fraunces", Georgia, serif;
-  font-size: 34pt;
+  font-size: 44pt;
   font-weight: 700;
-  line-height: 1.04;
-  letter-spacing: -0.022em;
+  line-height: 1.02;
+  letter-spacing: -0.025em;
   color: var(--navy);
-  margin-bottom: 12pt;
+  margin-bottom: 10pt;
   hyphens: none;
 }
 
@@ -299,19 +299,19 @@ html, body {
 }
 
 .front-divider {
-  width: 72pt;
+  width: 78pt;
   height: 2.5pt;
   background: var(--coral);
-  margin-bottom: 12pt;
+  margin-bottom: 10pt;
 }
 
 .front-subtitle {
   font-family: "Plus Jakarta Sans", sans-serif;
-  font-size: 9.1pt;
+  font-size: 10.6pt;
   font-weight: 600;
-  line-height: 1.44;
+  line-height: 1.38;
   color: var(--navy);
-  max-width: 4.15in;
+  max-width: 4.88in;
   hyphens: none;
 }
 
