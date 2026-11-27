@@ -16,7 +16,7 @@
 }
 
 :root {
-  --cream: #FAF5EC;
+  --cream: #FAF2E7;
   --navy: #1B1F3B;
   --coral: #E85D4A;
   --marigold: #F2B84B;
@@ -234,13 +234,14 @@ html, body {
   overflow: hidden;
 }
 
-/* Full-bleed live artwork layer (6.125 x 9.25 in @ 300 DPI) */
+/* Live hero artwork layer centered on 6.00 in front trim, shifted down cleanly below subtitle */
 .front-bg-img {
   position: absolute;
-  inset: 0;
-  width: 6.125in;
-  height: 9.25in;
-  object-fit: cover;
+  left: 0.425in;
+  top: 1.28in;
+  width: 5.15in;
+  height: 7.775in;
+  object-fit: contain;
   display: block;
   z-index: 1;
 }

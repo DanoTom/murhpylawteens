@@ -9,22 +9,26 @@
 
 No tenés que tocar código ni remaquetar nada. Cada espacio de ilustración ya está bloqueado a sus pulgadas exactas: al guardar los PNGs con el nombre correcto en `assets/illustrations/`, el libro entero se actualiza solo sin mover un solo salto de página.
 
-### Paso 1 — Generar la Hoja de Referencia de Personaje (**Asset 0**, primero que nada)
-Antes de dibujar ninguna escena del libro, generá **`character_sheet_ref.png`** usando el prompt exacto de [`specs/02-art-direction-and-prompts.md`](specs/02-art-direction-and-prompts.md) (Sección 4).
-- Este archivo **NO va impreso dentro del libro**: sirve como tu *character reference* (`--cref` / imagen de referencia) para que la protagonista tenga siempre la misma cara, pelo negro con pinza, buzo y zapatillas en todas las demás ilustraciones.
+### Paso 1 — Hoja de Referencia de Personaje (**Asset 0**) ✅ COMPLETADO
+- `assets/illustrations/character_sheet_ref.png` (`2400 × 1600 px`, tinta negra pura `#000000` sobre `#FFFFFF`) ya está instalada y lista como referencia visual automática.
 
-### Paso 2 — Generar las 34 Ilustraciones del Libro y guardarlas en `assets/illustrations/`
-Usá `character_sheet_ref.png` como referencia + los **Prefijos Positivos y Prompts Negativos** de [`specs/02-art-direction-and-prompts.md`](specs/02-art-direction-and-prompts.md) (también en formato JSON en [`data/illustrations-manifest.json`](data/illustrations-manifest.json)).
-- **Regla de oro:** **CERO texto, letras, números ni globos de diálogo** dentro de las imágenes (todo el texto lo pone nuestra tipografía vectorial).
-- **Portada (2 archivos a color):** paleta limitada mate sobre fondo crema `#FAF5EC` (tinta azul marino `#1B1F3B` + coral `#E85D4A` + mostaza `#F2B84B` + salvia `#3D9A8B`). En `cover_front.png`, el **42% superior** y **8% inferior** deben quedar completamente limpios en crema `#FAF5EC` para el título y autora.
-- **Interior (32 archivos B&N):** tinta negra pura `#000000` sobre fondo blanco puro `#FFFFFF`, sin degradados grises.
-- Guardá cada archivo dentro de **`assets/illustrations/`** respetando **exactamente el nombre de archivo** de la checklist de abajo.
-
-### Paso 3 — Limpiar a 300 DPI y Recompilar los PDFs Finales KDP
-Cuando subas tus PNGs a `assets/illustrations/` (ya sea haciendo push a este repo o pasándomelos en el chat), se corren estos 4 comandos:
+### Paso 2 — Generar las 31 Ilustraciones Faltantes en Automático (`scripts/generate-art.py`)
+Ya montamos **`cover_front.png`** (portada real armada), **`intro_opener.png`** (p. 7) y **`ch01_spot01.png`** (p. 13) con consistencia validada a 375 DPI. Para generar automáticamente las **31 ilustraciones restantes** sin renombrar ni copiar prompts a mano:
 
 ```bash
-# 1. Verifica >= 300 DPI, limpia el velo gris del fondo B&N a #FFFFFF puro y refuerza tinta #000000
+pip install google-genai pillow
+export GEMINI_API_KEY="tu-api-key-de-aistudio.google.com"
+
+# 1. Completá el piloto con ch01_opener.png (o corré las 31 de una vez omitiendo --only)
+python3 scripts/generate-art.py --only ch01_opener
+python3 scripts/generate-art.py
+```
+
+El script lee `data/illustrations-manifest.json`, adjunta `character_sheet_ref.png` en cada interior (y `cover_front.png` en `cover_back_spot.png`), saltea automáticamente los archivos que ya existen, ajusta la proporción exacta a ~375 DPI, limpia el blanco puro `#FFFFFF` / tinta `#000000` y guarda cada archivo con su nombre exacto en `assets/illustrations/`.
+
+### Paso 3 — Validar y Recompilar los PDFs Finales KDP
+```bash
+# 1. Verifica >= 300 DPI, blanco #FFFFFF puro y tinta #000000 en los 34 activos
 python3 scripts/prep-illustrations.py --strict
 
 # 2. Recompila el interior completo (136 págs.) y la portada wraparound limpia (sin guías)
@@ -35,27 +39,22 @@ python3 scripts/build-cover.py
 python3 scripts/audit_kdp.py --pdf output/interior-kdp-final.pdf --expected-pages 136 --release
 ```
 
-### Paso 4 — Subir a Amazon KDP (EE. UU.)
-Con los PDFs definitivos (`output/interior-kdp-final.pdf` y `output/cover-kdp-wrap.pdf`), copiá y pegá directamente desde [`specs/01-teardown-and-strategy.md`](specs/01-teardown-and-strategy.md):
-- **Título y Subtítulo oficial** (180 chars exactos, 100% alineado con la portada)
-- **7 casillas de Backend Keywords**
-- **3 categorías BISAC ideales**
-- **Descripción HTML lista para KDP** + **Guion de 5 módulos A+**
-- **Configuración de impresión KDP:** `6 × 9 in` • **No Bleed** • **Black & White interior with White Paper** • **Matte Cover Finish** • **Precio lanzamiento \$13.99 → estable \$14.99 USD**.
+### Paso 4 — Subir a Amazon KDP (EE. UU.) + Módulos A+ en Canva
+Con los PDFs definitivos (`output/interior-kdp-final.pdf` y `output/cover-kdp-wrap.pdf`), copiá metadatos, descripción HTML y categorías desde [`specs/01-teardown-and-strategy.md`](specs/01-teardown-and-strategy.md), y armamos los **5 módulos de Contenido A+ en Canva** usando las ilustraciones reales.
 
 ---
 
-## Checklist Exacta de los 35 Archivos a Generar
+## Checklist Exacta de los 35 Archivos (4/35 Completados)
 
 ### Asset 0 — Referencia de Continuidad (NO va impreso en el libro)
-- [ ] `character_sheet_ref.png` — `2400 × 1600 px` (`3:2`) • Tinta B&N `#000000` sobre `#FFFFFF` *(frente, 3/4, perfil + 3 expresiones)*
+- [x] `character_sheet_ref.png` — `2400 × 1600 px` (`3:2`) • Tinta B&N `#000000` sobre `#FFFFFF` ✅
 
-### Tier A — Portada a Color Editorial (2 archivos)
-- [ ] `cover_front.png` — mínimo `1838 × 2775 px` (rec. `2048 × 3072 px`, `2:3`) • Color mate sobre `#FAF5EC` *(42% superior vacío)*
-- [ ] `cover_back_spot.png` — mínimo `600 × 600 px` (rec. `1024 × 1024 px`, `1:1`) • Color mate sobre `#FAF5EC` *(viñeta contraportada)*
+### Tier A — Portada a Color Editorial (1/2)
+- [x] `cover_front.png` — `1838 × 2775 px` (`2:3`, 300 DPI) • Color mate sobre `#FAF2E7` ✅ *(montada en portada)*
+- [ ] `cover_back_spot.png` — mínimo `600 × 600 px` (rec. `1024 × 1024 px`, `1:1`) • Color mate sobre `#FAF2E7` *(viñeta contraportada)*
 
-### Tier B — Aperturas de Sección y Capítulo B&N (9 archivos — mín. `1260 × 1050 px`, rec. `1536 × 1280 px`, `6:5`)
-- [ ] `intro_opener.png` — p. 7 (Introducción)
+### Tier B — Aperturas de Sección y Capítulo B&N (1/9 — mín. `1260 × 1050 px`, `6:5`)
+- [x] `intro_opener.png` — p. 7 (Introducción) ✅ *(375 DPI montada en libro)*
 - [ ] `ch01_opener.png` — p. 11 (Cap. 1: School, Deadlines & Classroom Disasters)
 - [ ] `ch02_opener.png` — p. 27 (Cap. 2: Friendships, Group Chats & Social Static)
 - [ ] `ch03_opener.png` — p. 43 (Cap. 3: Crushes, Awkwardness & Hallway Physics)
@@ -65,12 +64,12 @@ Con los PDFs definitivos (`output/interior-kdp-final.pdf` y `output/cover-kdp-wr
 - [ ] `ch07_opener.png` — p. 107 (Cap. 7: Overthinking, Panic & 2 A.M. Brain Spirals)
 - [ ] `toolkit_opener.png` — p. 125 (Part II: The Pocket Emergency Toolkit)
 
-### Tier C — Banner de Bingo y Viñeta de Cierre B&N (2 archivos)
-- [ ] `bingo_header.png` — p. 10 • mínimo `1260 × 420 px` (rec. `1800 × 600 px`, `3:1`)
-- [ ] `closing_vignette.png` — p. 133 • mínimo `1080 × 720 px` (rec. `1536 × 1024 px`, `3:2`)
+### Tier C — Banner de Bingo y Viñeta de Cierre B&N (0/2)
+- [ ] `bingo_header.png` — p. 10 • mínimo `1260 × 420 px` (`3:1`)
+- [ ] `closing_vignette.png` — p. 133 • mínimo `1080 × 720 px` (`3:2`)
 
-### Tier D — Spots Interiores de Leyes B&N (21 archivos — mín. `1080 × 720 px`, rec. `1536 × 1024 px`, `3:2`)
-- [ ] `ch01_spot01.png` — p. 13 (Law 01: Impresora atascada)
+### Tier D — Spots Interiores de Leyes B&N (1/21 — mín. `1080 × 720 px`, `3:2`)
+- [x] `ch01_spot01.png` — p. 13 (Law 01: Impresora atascada) ✅ *(375 DPI montada en libro)*
 - [ ] `ch01_spot02.png` — p. 19 (Law 04: Gruñido en examen silencioso)
 - [ ] `ch01_spot03.png` — p. 23 (Law 06: Página no estudiada en el libro)
 - [ ] `ch02_spot01.png` — p. 29 (Law 08: Chat mudo con planta rodadora)
