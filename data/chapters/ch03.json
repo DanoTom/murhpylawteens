@@ -19,7 +19,7 @@
       ],
       "brain_check": {
         "concept": "SOCIAL EMBARRASSMENT PEAK & FAST SELF-COMPASSION",
-        "body": "Embarrassment hits like a sudden adrenaline wave, peaking hard for about ninety seconds before dropping off if you stop feeding it. Researcher Kristin Neff's work on self-compassion shows that treating a harmless public blunder like a universal human glitch (instead of proof that you're weird) cuts recovery time in half."
+        "body": "Embarrassment hits like a quick adrenaline wave, peaking hard for about ninety seconds before dropping off if you stop feeding it. Researcher Kristin Neff's work on self-compassion shows that treating a harmless public blunder like a universal human glitch (instead of proof that you're weird) cuts recovery time in half."
       },
       "recto_anchor": {
         "type": "illustration",
@@ -53,34 +53,16 @@
       "category": "CRUSH MECHANICS",
       "headline": "Gravity Doubles in Strength the Exact Second Your Crush Enters Your Field of Vision.",
       "scene": [
-        "You have walked successfully on two feet since toddlerhood. You navigate crowded stairs every single morning without incident. Then the person you have been quietly thinking about for three months walks through the cafeteria doors, and suddenly your brain forgets how knees operate.",
+        "You have walked successfully on two feet since toddlerhood. You navigate crowded stairs every single morning without incident. Then the person you have been quietly thinking about for three months walks through the cafeteria doors, and your brain completely forgets how knees operate.",
         "Your sneaker catches on flat tile. Your water bottle clatters like a dropped cymbal. Or you attempt a casual smile and somehow produce a stiff, panicked grimace that looks like you are bracing for dental work."
       ],
       "brain_check": {
         "concept": "EXPLICIT MONITORING (CHOKING UNDER PRESSURE)",
-        "body": "Psychologist Sian Beilock showed that automatic physical skills fall apart the second we start micromanaging them. Normally, walking and talking happen on smooth autopilot. When someone you want to impress walks by, your brain switches to manual control over every step and syllable, causing instant clumsiness."
+        "body": "Psychologist Sian Beilock showed that automatic physical skills fall apart the second we start micromanaging them. Normally, walking and talking happen on smooth autopilot. When someone you want to impress walks by, your brain switches to manual control over every step and syllable, causing rapid clumsiness."
       },
       "recto_anchor": {
-        "type": "card",
-        "title": "MICROMANAGING VS. NORMAL HUMAN ENERGY",
-        "columns": [
-          {
-            "heading": "MANUAL OVERTHINKING",
-            "items": [
-              "\"Walk normally. Where do my arms go? Look breezy.\"",
-              "Monitoring your own face instead of listening.",
-              "Treating one stumble like a ruined romance."
-            ]
-          },
-          {
-            "heading": "OUTWARD FOCUS",
-            "items": [
-              "Put attention on the room, your friend, or where you're headed.",
-              "Remember the Pratfall Effect: tiny harmless flaws make people more likable.",
-              "Laugh once and keep your stride."
-            ]
-          }
-        ]
+        "type": "illustration",
+        "illustration_id": "ch03_spot04"
       },
       "reset_steps": [
         {
@@ -118,24 +100,8 @@
         "body": "Humans rely on fast verbal scripts (\"have a good one\" paired with \"you too\") to save mental energy during hundreds of daily micro-interactions. Service workers hear \"you too!\" twenty times every shift; to them, it doesn't register as weird at all. It simply translates to \"polite customer.\""
       },
       "recto_anchor": {
-        "type": "card",
-        "title": "WHAT YOU HEAR VS. WHAT THEY HEAR",
-        "columns": [
-          {
-            "heading": "INSIDE YOUR HEAD",
-            "items": [
-              "\"I just wished the server an enjoyable dinner while they're working. I must leave town.\"",
-              "\"They're definitely laughing about me in the kitchen.\""
-            ]
-          },
-          {
-            "heading": "IN ACTUAL REALITY",
-            "items": [
-              "\"Nice teenager. Table 4 needs napkins.\"",
-              "Zero memory of the exchange twelve seconds later."
-            ]
-          }
-        ]
+        "type": "illustration",
+        "illustration_id": "ch03_spot05"
       },
       "reset_steps": [
         {
@@ -144,11 +110,11 @@
         },
         {
           "title": "Smile briefly and enjoy your food.",
-          "detail": "Warm energy always overrides imperfect wording."
+          "detail": "Warm energy always overrides imperfect wording. Nobody remembers the exchange twelve seconds later."
         },
         {
           "title": "Laugh about it with whoever is at your table.",
-          "detail": "Turning a tiny slip into shared humor dissolves embarrassment instantly."
+          "detail": "Turning a tiny slip into shared humor takes all the sting out of it."
         }
       ],
       "bottom_block": {
@@ -218,7 +184,7 @@
           {
             "heading": "40-MINUTE DRAFT",
             "items": [
-              "\"Hey! Hope you're having a great Tuesday. Quick question regarding the bio worksheet, no worries if not!!\"",
+              "\"Hey! Hope you're having a great Monday. Quick question regarding the bio worksheet, no worries if not!!\"",
               "Three drafts deleted over one emoji choice."
             ]
           },
@@ -260,7 +226,7 @@
       "category": "CRUSH REALITY CHECK",
       "headline": "Mixed Signals Are Almost Always a Clear Signal You Just Don't Like.",
       "scene": [
-        "On Tuesday, they walk you to your locker, laugh at every joke, and text you until midnight. On Wednesday, they walk straight past you in the hallway staring at their shoes and leave your message unopened for nineteen hours. You spend Thursday decoding every comma with your friends like you're cracking ancient hieroglyphics.",
+        "On Thursday, they walk you to your locker, laugh at every joke, and text you until midnight. On Friday, they walk straight past you in the hallway staring at their shoes and leave your message unopened for nineteen hours. You spend Saturday decoding every comma with your friends like you're cracking ancient hieroglyphics.",
         "It is exhausting, and somehow the inconsistency makes you think about them ten times more than someone who is simply warm and reliable."
       ],
       "brain_check": {
@@ -274,7 +240,7 @@
       "reset_steps": [
         {
           "title": "Judge the pattern, not the single highlight reel.",
-          "detail": "One sweet Tuesday night doesn't cancel out two weeks of confusing coldness."
+          "detail": "One sweet Thursday night doesn't cancel out two weeks of confusing coldness."
         },
         {
           "title": "Stop auditioning to earn consistency.",
@@ -307,29 +273,13 @@
         "body": "We fake-laugh when we miss a sentence because our brains fear looking rude or slow if we ask for a third repeat. Ironically, smiling through an unheard question creates far more awkwardness than simply admitting the room is loud. People genuinely appreciate when you care enough to actually hear them."
       },
       "recto_anchor": {
-        "type": "card",
-        "title": "GRACEFUL COURSE-CORRECTION",
-        "columns": [
-          {
-            "heading": "THE DOUBLE-DOWN TRAP",
-            "items": [
-              "Keep nodding blindly and hope context saves you.",
-              "Freeze in silent panic when they stare back."
-            ]
-          },
-          {
-            "heading": "THE CLEAN RESET",
-            "items": [
-              "Stop immediately, laugh lightly at yourself, and admit you missed it.",
-              "Lean in closer so they know you actually want to hear them."
-            ]
-          }
-        ]
+        "type": "illustration",
+        "illustration_id": "ch03_spot06"
       },
       "reset_steps": [
         {
           "title": "Catch it within two seconds and own it honestly.",
-          "detail": "Honesty instantly flips an awkward moment into a warm, human one."
+          "detail": "Honesty flips an awkward moment straight into a warm, human one."
         },
         {
           "title": "Blame the noise level, not your brain.",
@@ -357,7 +307,7 @@
       { "crisis": "Waved at a non-waver", "move": "Drop your hand casually, grin lightly, keep walking without weird disguises." },
       { "crisis": "Tripped near your crush", "move": "Pick up your stuff calmly; remember small flaws raise likability." },
       { "crisis": "Said \"You too!\" weirdly", "move": "Smile and move on; service workers forget it in twelve seconds." },
-      { "crisis": "Forgot a name instantly", "move": "Ask cleanly within ten minutes and repeat their name once out loud." },
+      { "crisis": "Forgot a name right away", "move": "Ask cleanly within ten minutes and repeat their name once out loud." },
       { "crisis": "Caught in mixed signals", "move": "Stop decoding texts; measure steady consistency over highlight nights." }
     ],
     "desk_resets_title": "2. THE 90-SECOND EMBARRASSMENT RULE",

@@ -57,8 +57,8 @@ Despite selling ~300 units/month, **the book is a textbook example of rapid AI-s
 | **Jordan Lawson** (`6264474916`, #2) | $14.99 | 126 | "101 Lessons and 3-Step Resets" | 101 lessons squeezed into 126 pages = rushed ~1-page snippets with shallow psychology and repetition fatigue. |
 | **Lily Wilder** (`B0H1M5XLLX`, #8) | $14.99 | 214 | "60 Simple Ways" (Ages 10–14) | Skews tween (10–14); leaves high-school girls (13–17) underserved. |
 | **GRIT BUILT** (`B0GWTGSP55`, #17) | $15.99 | 122 | "100+ Smart Strategies" | Brand name sounds like a boys' sports/productivity brand; dense listicle format. |
-| **Isabelle Webster** (`B0H2F4CJYP`, Ref) | $9.99 (Kindle) | — | "Interactive Workbook & Anti-Toxic-Positivity (Illustrated Guide Series)" — BSR 2,689 | Proves massive appetite for **illustrated + anti-toxic-positivity + interactive**; our print paperback captures the physical gifting market at $14.99. |
-| **Emily J. Winters (OUR BOOK)** | **$13.99 launch → $14.99** | **136** | **50 Real-Life Murphy's Laws (Facing Spreads) + Bespoke Indie Ink Art + Zero-Cringe Scripts + Real Brain Science** | **Traditional-publisher craft, cohesive recurring character art, zero typos, zero toxic positivity, built specifically for ages 13–17.** |
+| **Isabelle Webster** (`B0H2F4CJYP`, Ref) | $9.99 (Kindle) | — | "Interactive Workbook & Anti-Toxic-Positivity (Illustrated Guide Series)" — BSR 2,689 | Proves massive appetite for **illustrated + anti-toxic-positivity + interactive**; our print paperback captures the physical gifting market at $11.99–$12.99. |
+| **Emily J. Winters (OUR BOOK)** | **$11.99 launch → $12.99** | **136** | **50 Real-Life Murphy's Laws (Facing Spreads) + 51 Bespoke Indie Ink Illustrations + Zero-Cringe Scripts + Real Brain Science** | **Traditional-publisher craft, cohesive recurring character art, zero typos, zero toxic positivity, built specifically for ages 13–17.** |
 
 ---
 
@@ -128,13 +128,13 @@ On Amazon.com mobile search, shoppers see the **first ~60–75 characters** clea
   - `6 × 9 in` reads as a **modern trade bookstore gift paperback** (fits in a backpack or nightstand; never looks like a school workbook to a 15-year-old).
   - `55 lb White Paper` yields razor-sharp black-ink contrast for pure black editorial illustrations and clean writing lines (avoiding muddy gray shift).
   - **Matte Laminated Cover** gives tactile indie-publisher sophistication (Chronicle Books / Abrams feel) and eliminates cheap glossy glare on warm cream artwork.
-- **Exact Page Count:** **136 pages** (+28% richer than Veda Sharp's 106 pp., comfortably above the 124-page niche median, zero padded filler).
+- **Exact Page Count:** **136 pages** (+28% richer than Veda Sharp's 106 pp., comfortably above the 124-page niche median, zero padded filler, **51 interior illustrations** covering 80% of all 50 Laws).
 - **Unit Economics & Pricing Plan (US Amazon.com — 60% Royalty):**
-  - Estimated KDP B&W print cost (136 pp., regular trim): **`~$2.65 USD`**.
-  - **Launch Price (Weeks 1–4 — Review Velocity & Rank Capture):** **`$13.99 USD`** → Net royalty: `$13.99 × 0.60 − $2.65 = $5.74/copy` (undercuts niche median `$14.47` and Jordan Lawson/Lily Wilder at `$14.99` while signaling dramatically superior craft over Veda Sharp's `$11.99`).
-  - **Steady-State Price (Post-25 Reviews / 4.8★+):** **`$14.99 USD`** → Net royalty: `$14.99 × 0.60 − $2.65 = $6.34/copy` (gives ~$1.45/copy higher PPC bidding cushion than Veda Sharp!).
-  - **Future Kindle eBook Companion:** **`$7.99–$8.99 USD`** (70% royalty = `~$5.50–$6.20/copy`; undercuts Isabelle Webster's `$9.99`).
-  - **Optional Q4 Gift Hardcover SKU:** **`$19.99 USD`** (case laminate matte — high gift AOV for holidays).
+  - Estimated KDP B&W print cost (136 pp., regular `6 × 9 in` trim, 55 lb white paper): **`~$2.63–$2.65 USD`**.
+  - **Aggressive Launch Price (Weeks 1–4 — Matching #1 Leader `B0GWHHP5NQ` for Max Conversion & Review Velocity):** **`$11.99 USD`** → Net royalty: `$11.99 × 0.60 − $2.63 = ~$4.56/copy`. Matches Veda Sharp's exact price point while delivering a visibly superior bookstore cover, 30 more pages, 51 real ink illustrations, and zero AI errors.
+  - **Post-Traction Scale Price (After First 10–15 Verified Reviews / 4.8★+):** **`$12.99 USD`** → Net royalty: `$12.99 × 0.60 − $2.63 = ~$5.16/copy` (still $1.48 under the $14.47 niche median and $2.00 under Jordan Lawson / Lily Wilder at $14.99, maximizing conversion velocity while expanding PPC headroom).
+  - **Future Kindle eBook Companion:** **`$7.99–$8.99 USD`** (70% royalty = `~$5.50–$6.20/copy`; undercuts Isabelle Webster's $9.99).
+  - **Optional Q4 Gift Hardcover SKU:** **`$18.99–$19.99 USD`** (case laminate matte — high gift AOV for holidays).
 
 ---
 
@@ -203,7 +203,7 @@ On Amazon.com mobile search, shoppers see the **first ~60–75 characters** clea
 ### Module 5 — Gift-Ready Closing Banner (`Standard Image & Dark Text Overlay` — 970 × 300 px)
 - **Visual:** Clean crisp graphic grid showing our **Field Bingo** + **Interactive Reset Lab** + **Quick-Find Crisis Index** pages fanned neatly on warm cream stock.
 - **Headline:** *A Thoughtful Gift She'll Actually Keep on Her Nightstand.*
-- **Subcopy:** *136 crisp pages • 50 real-life laws • 30+ bespoke ink illustrations • Built for high school girls (ages 13–17) who are done letting bad timing win.*
+- **Subcopy:** *136 crisp pages • 50 real-life laws • 51 bespoke ink illustrations • Built for high school girls (ages 13–17) who are done letting bad timing win.*
 
 ---
 
@@ -217,7 +217,7 @@ Instead of Veda Sharp's thin 10-chapter video-game gimmick or Jordan Lawson's cr
   2. **The Real-Life Scene (~115–135 words):** Sharp, hyper-relatable, dry-humored validation of the exact moment.
   3. **THE BRAIN CHECK (~75–95 words):** Distinct editorial callout box naming one real psychological mechanism (e.g., *Planning Fallacy*, *Spotlight Effect*, *Rejection Sensitivity*, *Ironic Process Theory*) in clean, non-clinical language.
 - **Right Page (Recto) — *The Action & The Visual Anchor*:**
-  4. **Bespoke Ink Spot Illustration** *(on 21 flagship spreads — 3 per chapter)* **OR Tactile Micro-Prompt / Visual Reality Check Card** *(on alternating spreads for rhythmic editorial variety so no two adjacent spreads feel identical!)*.
+  4. **Bespoke Ink Spot Illustration** *(on 40 flagship spreads = 80% of all Laws)* **OR Tactile Visual Reality Check Card** *(on 10 high-value comparative spreads for rhythmic editorial variety)*.
   5. **THE PLOT-TWIST RESET (3 Numbered Steps, ~75–90 words):** Ultra-concrete 60-second sequence (`01. Pause / Interrupt` → `02. Reframe / Reality-Test` → `03. Move / Next Step`).
   6. **EMERGENCY SCRIPT (`SAY THIS / TEXT THIS`):** A crisp monospace/editorial card with an authentic, non-cringe spoken line or text message — OR a **2-line tactile "Your Plot-Twist Note"** ruled prompt where the reader writes her own comeback.
 

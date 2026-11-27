@@ -41,7 +41,7 @@
         "num": "05",
         "name": "The 5-4-3-2-1 Outward Scan",
         "when": "Overthinking spiral or crowded-room overwhelm",
-        "how": "Silently spot 5 colors around you, 4 textures you can feel (denim, desk, backpack strap), 3 real sounds, 2 scents, and 1 steady breath. Pulls focus out of your head instantly."
+        "how": "Silently spot 5 colors around you, 4 textures you can feel (denim, desk, backpack strap), 3 real sounds, 2 scents, and 1 steady breath. Pulls focus out of your head fast."
       },
       {
         "num": "06",
@@ -71,25 +71,25 @@
       {
         "category": "GROUP CHATS & LEFT ON READ",
         "scripts": [
-          "\"Hey, circling back on Saturday plans so I can figure out my ride. Still on for 4:00?\"",
-          "\"No rush at all, just bumping this up in case it got buried.\"",
-          "\"Honestly I'm totally wiped tonight and staying off my phone to recharge. Catch you tomorrow!\""
+          "\"Hey, are we still on for 4:00 Saturday? My mom's asking about rides.\"",
+          "\"Hey, no rush, just checking in on this so I know if I should grab tickets.\"",
+          "\"I'm super tired tonight, so I'm putting my phone away early. Catch you tomorrow!\""
         ]
       },
       {
         "category": "AWKWARD SLIPS & PUBLIC BLUNDERS",
         "scripts": [
-          "\"Haha, clearly I need more sleep today. Thanks, Ms. Parker.\"",
-          "\"Just testing the floor gravity. Still working.\"",
+          "\"Haha, okay, I definitely need more sleep. Thanks, Ms. Parker.\"",
+          "\"Just testing the floor gravity. Still works.\"",
           "\"I'm terrible with names on the first try, remind me yours one more time so it sticks?\""
         ]
       },
       {
         "category": "SETTING BOUNDARIES WITHOUT GUILT",
         "scripts": [
-          "\"I really wish I could, but my week is packed and I need tonight to catch up on sleep.\"",
-          "\"I hear why you're upset, and I care about you both too much to be the messenger in the middle.\"",
-          "\"That joke actually landed a little rough for me, can we switch topics?\""
+          "\"I wish I could, I'm just wiped from this week and need to crash early tonight.\"",
+          "\"Ugh, that really sucks, I'm sorry. I'm close with both of you though, so I can't get in the middle of this one.\"",
+          "\"Hey, that joke actually stung a little, can we drop it?\""
         ]
       }
     ],
@@ -97,16 +97,16 @@
       {
         "category": "CLASSROOM & DEADLINE RESCUES",
         "scripts": [
-          "\"Sorry, I lost the last part of the question. Could you repeat which section we're looking at?\"",
-          "\"My home printer died right before leaving, so I emailed you the finished PDF to lock the timestamp.\"",
-          "\"Quick check-in: I wrapped slides 1 to 4. If everyone drops their parts in by 8:00 tonight I'll format the final deck.\""
+          "\"Sorry, I missed the end of that question. Which section are we looking at?\"",
+          "\"My printer died right before I left, so I emailed you the PDF to show it was done on time.\"",
+          "\"Hey guys, I finished slides 1 to 4. Can everyone add their part by 8 tonight? Otherwise I'll turn in what's done with our names on our slides.\""
         ]
       },
       {
         "category": "PARENTS, CURFEWS & HOLIDAY TABLES",
         "scripts": [
-          "\"Can I vent for five minutes? I don't need advice yet, I just need to get today off my chest.\"",
-          "\"I just finished my math packet, so I'm taking a ten-minute phone break before starting English.\"",
+          "\"Can I vent for five minutes? I don't need advice yet, I just want to get today off my chest.\"",
+          "\"I just finished my math packet, so I'm taking a ten-minute phone break before English.\"",
           "\"School's keeping me busy, all good! Wait, how did your trip turn out?\""
         ]
       },
@@ -115,7 +115,7 @@
         "scripts": [
           "\"Quarter 1 was messy. Quarter 2 starts right now with a clean scoreboard.\"",
           "\"If I feel confused more often than I feel comfortable, that's already my answer.\"",
-          "\"Office hours are closed until 8:00 a.m. Nothing gets solved at two in the morning.\""
+          "\"We're closed until 8:00 a.m. Nothing gets solved at two in the morning.\""
         ]
       }
     ]
@@ -141,7 +141,7 @@
       "Keep this field guide somewhere easy to grab: on your nightstand, tossed inside your backpack, or loaned out to a friend having a domino-effect week. Scribble in the margins. Dog-ear the scripts you actually use. Add your own ridiculous laws when new ones strike.",
       "Murphy's Law is going to keep showing up uninvited from time to time. Let it. Every single plot twist you walk through makes you sharper, funnier, kinder to yourself, and far steadier than you realize right now."
     ],
-    "signoff": "Rooting for you on every messy Tuesday,",
+    "signoff": "Rooting for you on every messy week,",
     "signature": "Emily J. Winters"
   },
   "support_resources": {
@@ -198,7 +198,7 @@
       { "crisis": "Stuck in the middle of friends' fight", "target_id": "law14" },
       { "crisis": "Waved at someone waving behind me", "target_id": "law15" },
       { "crisis": "Tripped right in front of my crush", "target_id": "law16" },
-      { "crisis": "Forgot someone's name instantly", "target_id": "law18" },
+      { "crisis": "Forgot someone's name right away", "target_id": "law18" },
       { "crisis": "Decoding hot-and-cold mixed signals", "target_id": "law20" },
       { "crisis": "Parent walked in the second I sat down", "target_id": "law22" },
       { "crisis": "Negotiating a stricter curfew", "target_id": "law23" },
@@ -213,7 +213,7 @@
       { "crisis": "2:00 a.m. seventh-grade cringe replay", "target_id": "law43" },
       { "crisis": "Heart racing / \"calm down\" backfiring", "target_id": "law44" },
       { "crisis": "Perfectionism blank-page freeze", "target_id": "law46" },
-      { "crisis": "Domino-effect awful Tuesday", "target_id": "law50" }
+      { "crisis": "Domino-effect awful day", "target_id": "law50" }
     ]
   },
   "about_author": {
@@ -221,7 +221,7 @@
     "name": "Emily J. Winters",
     "paragraphs": [
       "Emily J. Winters writes candid, research-backed nonfiction for teenagers and young adults who are tired of advice books that either lecture them or tell them to \"just smile through it.\" Drawing from behavioral psychology, real high-school stories, and a healthy respect for everyday awkwardness, her work turns evidence-based CBT and DBT skills into practical tools readers actually want to keep on their nightstands.",
-      "She has personally waved at multiple non-wavers, printed essays at 7:41 a.m. on dying toner, and survived more domino-effect Tuesdays than she cares to count. When she isn't writing, she can usually be found drinking iced coffee in freezing weather and losing track of her favorite pen."
+      "She has personally waved at multiple non-wavers, printed essays at 7:41 a.m. on dying toner, and survived more domino-effect Mondays than she cares to count. When she isn't writing, she can usually be found drinking iced coffee in freezing weather and losing track of her favorite pen."
     ],
     "colophon_title": "EDITION COLOPHON",
     "colophon_lines": [

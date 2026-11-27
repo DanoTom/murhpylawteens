@@ -1,8 +1,8 @@
 # Murphy's Law for Teen Girls — Emily J. Winters (KDP Release Ready)
 
-**Estado actual:** **100% COMPLETADO Y AUDITADO PARA AMAZON KDP (`--release PASSED`).**
-- **Interior KDP:** [`output/interior-kdp-final.pdf`](output/interior-kdp-final.pdf) — **136 páginas exactas** (`6.00 × 9.00 in`, No Bleed, 55 lb White Paper, 50 Leyes + 7 Reset Labs + Part II Toolkit, `32/32` ilustraciones B&N reales a 375 DPI con fondo `#FFFFFF` puro, `10/10` fuentes TrueType embebidas, `0` errores, `0` warnings).
-- **Portada Wraparound KDP:** [`output/cover-kdp-wrap.pdf`](output/cover-kdp-wrap.pdf) — **`12.556 × 9.250 in`** (lomo `0.306 in`, sangrado `0.125 in`, `cover_front.png` + `cover_back_spot.png` reales a 300+ DPI, zona de código de barras `2.00 × 1.20 in` despejada).
+**Estado actual:** **100% COMPLETADO, PULIDO Y AUDITADO PARA AMAZON KDP (`--release PASSED`).**
+- **Interior KDP:** [`output/interior-kdp-final.pdf`](output/interior-kdp-final.pdf) — **136 páginas exactas** (`6.00 × 9.00 in`, No Bleed, 55 lb White Paper, 50 Leyes + 7 Reset Labs + Part II Toolkit, **`51/51` ilustraciones B&N reales a 375 DPI** — **80% de las 50 Leyes ilustradas** + 10 tarjetas comparativas clave — fondo `#FFFFFF` puro, `10/10` fuentes TrueType embebidas, **`0` guiones largos**, `0` errores, `0` warnings).
+- **Portada Wraparound KDP:** [`output/cover-kdp-wrap.pdf`](output/cover-kdp-wrap.pdf) — **`12.556 × 9.250 in`** (lomo `0.306 in`, sangrado `0.125 in`, título frontal `44 pt` + subtítulo `10.4 pt` en pirámide balanceada para máxima conversión móvil, `cover_front.png` + `cover_back_spot.png` reales a 300+ DPI, zona de código de barras `2.00 × 1.20 in` despejada).
 - **Siguiente paso opcional:** Armar los **5 módulos de Contenido A+ en Canva** siguiendo el guion de [`specs/01-teardown-and-strategy.md`](specs/01-teardown-and-strategy.md) (Sección 6) y subir a Amazon KDP.
 
 ---
@@ -16,14 +16,14 @@
 3. **Metadatos, Keywords, Categorías y Descripción HTML:** copiar y pegar directo desde [`specs/01-teardown-and-strategy.md`](specs/01-teardown-and-strategy.md):
    - **Title:** `Murphy's Law for Teen Girls`
    - **Subtitle:** `An Illustrated Field Guide to 50 Real-Life Plot Twists, Zero-Cringe Scripts, and Practical Brain Resets for Overthinking, Confidence, and Everyday Chaos`
-   - **Pricing:** Lanzamiento **$13.99 USD** → estado estable **$14.99 USD**.
+   - **Pricing:** Lanzamiento agresivo **$11.99 USD** (~$4.56 netos, empatando al líder `B0GWHHP5NQ`) → escalar a **$12.99 USD** (~$5.16 netos) al superar las primeras 10–15 reseñas.
 
 ---
 
 ## Comandos de Recompilación (si querés regenerar o ajustar cualquier imagen)
 
 ```bash
-# Regenerar una ilustración puntual (opcional, con tu GEMINI_API_KEY en memoria)
+# Regenerar una ilustración puntual (opcional, con tu GEMINI_API_KEY solo en memoria)
 GEMINI_API_KEY="TU_KEY" python3 scripts/generate-art.py --only ch03_spot01 --force
 
 # Validar 300+ DPI, limpiar blanco #FFFFFF puro y tinta #000000
@@ -40,7 +40,7 @@ python3 scripts/audit_kdp.py --pdf output/interior-kdp-final.pdf --expected-page
 
 ---
 
-## Checklist Completa de los 35 Activos Visuales (35/35 Completados)
+## Checklist Completa de los 54 Activos Visuales (54/54 Completados — 53 en el Libro + Asset 0)
 
 ### Asset 0 — Referencia de Continuidad (NO va impreso)
 - [x] `character_sheet_ref.png` — `2400 × 1600 px` (`3:2`, 300 DPI)
@@ -50,28 +50,22 @@ python3 scripts/audit_kdp.py --pdf output/interior-kdp-final.pdf --expected-page
 - [x] `cover_back_spot.png` — `750 × 750 px` (`1:1`, 375 DPI)
 
 ### Tier B — Aperturas de Sección y Capítulo B&N (9/9 — `1575 × 1312 px`, 375 DPI)
-- [x] `intro_opener.png` (p. 7)
-- [x] `ch01_opener.png` (p. 11)
-- [x] `ch02_opener.png` (p. 27)
-- [x] `ch03_opener.png` (p. 43)
-- [x] `ch04_opener.png` (p. 59)
-- [x] `ch05_opener.png` (p. 75)
-- [x] `ch06_opener.png` (p. 91)
-- [x] `ch07_opener.png` (p. 107)
-- [x] `toolkit_opener.png` (p. 125)
+- [x] `intro_opener.png` (p. 7) • [x] `ch01_opener.png` (p. 11) • [x] `ch02_opener.png` (p. 27)
+- [x] `ch03_opener.png` (p. 43) • [x] `ch04_opener.png` (p. 59) • [x] `ch05_opener.png` (p. 75)
+- [x] `ch06_opener.png` (p. 91) • [x] `ch07_opener.png` (p. 107) • [x] `toolkit_opener.png` (p. 125)
 
 ### Tier C — Banner de Bingo y Viñeta de Cierre B&N (2/2 — 375 DPI)
 - [x] `bingo_header.png` (p. 10 — `1575 × 525 px`)
 - [x] `closing_vignette.png` (p. 133 — `1350 × 900 px`)
 
-### Tier D — Spots Interiores de Leyes B&N (21/21 — `1350 × 900 px`, 375 DPI)
-- [x] `ch01_spot01.png` (p. 13) • [x] `ch01_spot02.png` (p. 19) • [x] `ch01_spot03.png` (p. 23)
-- [x] `ch02_spot01.png` (p. 29) • [x] `ch02_spot02.png` (p. 35) • [x] `ch02_spot03.png` (p. 39)
-- [x] `ch03_spot01.png` (p. 45) • [x] `ch03_spot02.png` (p. 51) • [x] `ch03_spot03.png` (p. 55)
-- [x] `ch04_spot01.png` (p. 61) • [x] `ch04_spot02.png` (p. 67) • [x] `ch04_spot03.png` (p. 71)
-- [x] `ch05_spot01.png` (p. 77) • [x] `ch05_spot02.png` (p. 83) • [x] `ch05_spot03.png` (p. 87)
-- [x] `ch06_spot01.png` (p. 93) • [x] `ch06_spot02.png` (p. 99) • [x] `ch06_spot03.png` (p. 103)
-- [x] `ch07_spot01.png` (p. 109) • [x] `ch07_spot02.png` (p. 115) • [x] `ch07_spot03.png` (p. 121)
+### Tier D — Spots Interiores de Leyes B&N (40/40 = 80% de las 50 Leyes — `1350 × 900 px`, 375 DPI)
+- **Cap. 1 (5 spots; tarjetas en Leyes 02 y 03):** `ch01_spot01.png` (p. 13) • `ch01_spot02.png` (p. 19) • `ch01_spot04.png` (p. 21) • `ch01_spot03.png` (p. 23) • `ch01_spot05.png` (p. 25)
+- **Cap. 2 (6 spots; tarjeta en Ley 10):** `ch02_spot01.png` (p. 29) • `ch02_spot04.png` (p. 31) • `ch02_spot02.png` (p. 35) • `ch02_spot05.png` (p. 37) • `ch02_spot03.png` (p. 39) • `ch02_spot06.png` (p. 41)
+- **Cap. 3 (6 spots; tarjeta en Ley 19):** `ch03_spot01.png` (p. 45) • `ch03_spot04.png` (p. 47) • `ch03_spot05.png` (p. 49) • `ch03_spot02.png` (p. 51) • `ch03_spot03.png` (p. 55) • `ch03_spot06.png` (p. 57)
+- **Cap. 4 (5 spots; tarjetas en Leyes 23 y 26):** `ch04_spot01.png` (p. 61) • `ch04_spot04.png` (p. 65) • `ch04_spot02.png` (p. 67) • `ch04_spot03.png` (p. 71) • `ch04_spot05.png` (p. 73)
+- **Cap. 5 (6 spots; tarjeta en Ley 33):** `ch05_spot01.png` (p. 77) • `ch05_spot04.png` (p. 79) • `ch05_spot05.png` (p. 81) • `ch05_spot02.png` (p. 83) • `ch05_spot03.png` (p. 87) • `ch05_spot06.png` (p. 89)
+- **Cap. 6 (5 spots; tarjetas en Leyes 40 y 42):** `ch06_spot01.png` (p. 93) • `ch06_spot04.png` (p. 95) • `ch06_spot05.png` (p. 97) • `ch06_spot02.png` (p. 99) • `ch06_spot03.png` (p. 103)
+- **Cap. 7 (7 spots; tarjeta en Ley 45):** `ch07_spot01.png` (p. 109) • `ch07_spot04.png` (p. 111) • `ch07_spot02.png` (p. 115) • `ch07_spot05.png` (p. 117) • `ch07_spot06.png` (p. 119) • `ch07_spot03.png` (p. 121) • `ch07_spot07.png` (p. 123)
 
 ---
 

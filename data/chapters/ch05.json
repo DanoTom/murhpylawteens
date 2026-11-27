@@ -14,8 +14,8 @@
       "category": "DIGITAL MISHAPS",
       "headline": "Your Thumb Will Double-Tap a Three-Year-Old Photo While Deep-Scrolling Someone's Profile.",
       "scene": [
-        "It is 11:42 p.m. You are harmlessly scrolling down a classmate's or crush's profile, forty-seven posts deep into their eighth-grade summer vacation. Your thumb slips two millimeters to adjust your grip, and suddenly a crisp heart flashes bright across a photo from three years ago.",
-        "Pure adrenaline shoots straight through your fingertips. You frantically smash unlike in half a second, stare at the ceiling in silent dread, and immediately wonder whether push notifications still delivered the evidence straight to their lock screen."
+        "It is 11:42 p.m. You are harmlessly scrolling down a classmate's or crush's profile, forty-seven posts deep into their eighth-grade summer vacation. Your thumb slips two millimeters to adjust your grip, and a crisp heart flashes bright across a photo from three years ago.",
+        "Pure adrenaline shoots straight through your fingertips. You frantically smash unlike in half a second, stare at the ceiling in silent dread, and wonder whether push notifications still delivered the evidence straight to their lock screen."
       ],
       "brain_check": {
         "concept": "PANIC IMPULSE & RADICAL NONCHALANCE",
@@ -54,36 +54,20 @@
       "headline": "Your Phone Holds at 4% for Two Hours, Then Dies the Second You Need a Ride.",
       "scene": [
         "All afternoon during boring errands? That final four percent stretches like a miracle of modern engineering. The exact minute practice runs late, rain starts falling, and you walk outside to text your parent for pickup, the screen flashes black and displays a tiny dead battery icon.",
-        "Without a working screen in your hand, modern teenage brains immediately spike into helpless panic, as if civilization just collapsed around the school parking lot."
+        "Without a working screen in your hand, modern teenage brains spike into helpless panic, as if civilization just collapsed around the school parking lot."
       ],
       "brain_check": {
         "concept": "DIGITAL DEPENDENCE ANXIETY",
         "body": "Researchers have documented a measurable stress spike (sometimes called nomophobia) when a phone dies unexpectedly, because we outsource our entire sense of safety, maps, and contact lists to one device. Having two analog backup habits drops that panic to almost zero."
       },
       "recto_anchor": {
-        "type": "card",
-        "title": "THE 2-MINUTE ANALOG BACKUP KIT",
-        "columns": [
-          {
-            "heading": "MEMORIZE TODAY",
-            "items": [
-              "Two real emergency phone numbers (not just saved contacts).",
-              "Your parent's work or main cell digits by heart."
-            ]
-          },
-          {
-            "heading": "KEEP IN YOUR BACKPACK",
-            "items": [
-              "One tiny $10 backup charging cord or pocket battery.",
-              "A folded $10 emergency bill tucked inside a zipper pocket."
-            ]
-          }
-        ]
+        "type": "illustration",
+        "illustration_id": "ch05_spot04"
       },
       "reset_steps": [
         {
           "title": "Switch on Low Power Mode at twenty percent, not two.",
-          "detail": "Waiting until the red bar blinks turns every afternoon into a gamble."
+          "detail": "Waiting until the red bar blinks turns every afternoon into a gamble. Keep two family phone numbers memorized by heart too."
         },
         {
           "title": "Use normal real-world resources without embarrassment.",
@@ -98,7 +82,7 @@
         "type": "script",
         "label": "BORROWING A PHONE CALMLY",
         "lines": [
-          "\"Hey, my phone completely died. Could I send my mom one quick text from yours so she knows I'm ready by the front entrance?\""
+          "\"Hey, my phone completely died. Could I send my mom one quick text from yours so she knows I'm ready by the front doors?\""
         ]
       }
     },
@@ -108,7 +92,7 @@
       "category": "CAMERA REALITY",
       "headline": "Opening the Front-Facing Camera by Accident Never Catches Your Good Angle.",
       "scene": [
-        "You meant to snap a quick photo of a funny sign or a dog walking past the coffee shop. Instead, the camera flips straight onto selfie mode from waist height, unveiling a fluorescent-lit, double-chinned goblin angle that makes you immediately question everything you saw in the mirror an hour ago.",
+        "You meant to snap a quick photo of a funny sign or a dog walking past the coffee shop. Instead, the camera flips straight onto selfie mode from waist height, unveiling a fluorescent-lit, double-chinned goblin angle that makes you question everything you saw in the mirror an hour ago.",
         "Even though you logically know it was an accidental downward shot, one bad front-camera flash can quietly sour your mood for the next three hours."
       ],
       "brain_check": {
@@ -116,26 +100,8 @@
         "body": "Optical physics matters here: smartphone front cameras use ultra-wide short-focal-length lenses that mathematically stretch features closest to the glass (like noses and chins) by up to thirty percent when held close. That startled image isn't your real face; it is pure wide-angle geometry."
       },
       "recto_anchor": {
-        "type": "card",
-        "title": "WIDE-ANGLE GLASS VS. REAL HUMAN EYES",
-        "columns": [
-          {
-            "heading": "FRONT PHONE LENS",
-            "items": [
-              "Flattens motion into one stiff frozen millisecond.",
-              "Distorts proportions dramatically at arm's length.",
-              "Freezes harsh overhead lighting nobody notices in motion."
-            ]
-          },
-          {
-            "heading": "HOW PEOPLE ACTUALLY SEE YOU",
-            "items": [
-              "In living 3D motion, with voice, warmth, and expressions.",
-              "From natural conversation distance, with zero lens warp.",
-              "Noticing your laugh and energy, never your chin angle."
-            ]
-          }
-        ]
+        "type": "illustration",
+        "illustration_id": "ch05_spot05"
       },
       "reset_steps": [
         {
@@ -144,7 +110,7 @@
         },
         {
           "title": "Remember basic optical physics.",
-          "detail": "Even professional models look bizarre from an accidental wide-angle lap camera."
+          "detail": "Even professional models look bizarre from an accidental wide-angle lap camera. Real people see you in living motion, never frozen from waist level."
         },
         {
           "title": "Step back into your actual surroundings.",
@@ -178,7 +144,7 @@
       "reset_steps": [
         {
           "title": "Turn off your own read receipts if they stress you out.",
-          "detail": "Lowering the pressure around instant replies makes texting healthier for both sides."
+          "detail": "Lowering the pressure around quick replies makes texting healthier for both sides."
         },
         {
           "title": "Apply the 24-hour chill rule.",
@@ -193,7 +159,7 @@
         "type": "script",
         "label": "IF YOU ACTUALLY NEED A LOGISTICS REPLY LATER",
         "lines": [
-          "\"Hey! No rush at all, just bumping this in case it got buried so I know whether to grab tickets.\""
+          "\"Hey, no rush, just checking in on this so I know if I should grab tickets.\""
         ]
       }
     },
@@ -208,7 +174,7 @@
       ],
       "brain_check": {
         "concept": "CURATED HIGHLIGHT REELS & ALGORITHMIC ENVY",
-        "body": "Social feeds optimize strictly for watch time, not truth. Lifestyle creators shoot thirty-second \"effortless\" routines over four hours with ring lights, tripods, and sponsorships, cutting out every messy bedroom corner, bad skin day, and missed alarm. Comparing your unedited Tuesday to someone's commercial production always distorts reality."
+        "body": "Social feeds optimize strictly for watch time, not truth. Lifestyle creators shoot thirty-second \"effortless\" routines over four hours with ring lights, tripods, and sponsorships, cutting out every messy bedroom corner, bad skin day, and missed alarm. Comparing your unedited Monday to someone's commercial production always distorts reality."
       },
       "recto_anchor": {
         "type": "card",
@@ -259,7 +225,7 @@
       "headline": "Posting Something You Loved Triggers an Immediate Urge to Delete Everything.",
       "scene": [
         "Ten minutes ago, you genuinely liked that photo carousel, art sketch, or funny caption. You hit Post feeling great. Five minutes later, while staring at the screen waiting to see how people react, a weird wave of secondhand cringe washes over you: \"Wait, is that caption try-hard? Why did I post this? Should I archive it right now?\"",
-        "Suddenly you are hovering over the Delete button on something you were proud of three hundred seconds earlier."
+        "Now you are hovering over the Delete button on something you were proud of three hundred seconds earlier."
       ],
       "brain_check": {
         "concept": "THE VULNERABILITY HANGOVER",
@@ -297,7 +263,7 @@
       "category": "TYPING BUBBLES",
       "headline": "The Three Typing Dots Will Appear, Disappear, and Vanish Forever.",
       "scene": [
-        "You send a slightly vulnerable or important text. Immediately, the three little pulsing dots pop up at the bottom of the screen. Your heart speeds up. They type for twenty full seconds. Then the dots vanish. Two minutes later they pop back up for five seconds, disappear again, and nothing arrives.",
+        "You send a slightly vulnerable or important text. Right away, the three little pulsing dots pop up at the bottom of the screen. Your heart speeds up. They type for twenty full seconds. Then the dots vanish. Two minutes later they pop back up for five seconds, disappear again, and nothing arrives.",
         "Watching phantom typing bubbles feels like waiting for a verdict from a jury that just walked out of the building."
       ],
       "brain_check": {
@@ -305,34 +271,17 @@
         "body": "Neuroscience studies show humans experience higher cortisol spikes during unpredictable waiting than when receiving definite bad news. Those three bouncing dots were literally engineered by app designers to keep your eyes glued to the glass in high-alert suspense."
       },
       "recto_anchor": {
-        "type": "card",
-        "title": "WHY THE DOTS DISAPPEAR (REALITY CHECK)",
-        "columns": [
-          {
-            "heading": "WHAT ANXIETY GUESSES",
-            "items": [
-              "\"They wrote a harsh message and are hiding it.\"",
-              "\"They're secretly furious at me right now.\""
-            ]
-          },
-          {
-            "heading": "WHAT USUALLY HAPPENS",
-            "items": [
-              "They opened the keyboard, then their mom called them downstairs.",
-              "They started replying, realized it needs a thoughtful answer, and paused.",
-              "They accidentally tapped the reply bar while pocketing their phone."
-            ]
-          }
-        ]
+        "type": "illustration",
+        "illustration_id": "ch05_spot06"
       },
       "reset_steps": [
         {
-          "title": "Break eye contact with the typing bubble immediately.",
+          "title": "Break eye contact with the typing bubble right away.",
           "detail": "Close the thread and lock the screen. Watching dots bounce never makes the reply arrive one second faster."
         },
         {
           "title": "Give your hands a physical reset task.",
-          "detail": "Grab a glass of water, put on music, or text a totally different friend about something light."
+          "detail": "Grab a glass of water, put on music, or text a different friend about something light. Usually their mom just called them downstairs."
         },
         {
           "title": "Refuse to pre-panic over a message that doesn't exist yet.",

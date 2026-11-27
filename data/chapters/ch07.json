@@ -14,7 +14,7 @@
       "category": "NOCTURNAL RUMINATION",
       "headline": "The Second Your Head Hits the Pillow, Your Brain Replays Something from Seventh Grade.",
       "scene": [
-        "You are finally cozy under your blanket, lights off, completely ready for eight uninterrupted hours of sleep. Instantly, your brain's internal projection booth fires up a crystal-clear, surround-sound replay of one weirdly awkward comment you made in seventh-grade science, followed immediately by every future mistake you might possibly make next month.",
+        "You are finally cozy under your blanket, lights off, completely ready for eight uninterrupted hours of sleep. Right on cue, your brain's internal projection booth fires up a crystal-clear, surround-sound replay of one weirdly awkward comment you made in seventh-grade science, followed right after by every future mistake you might possibly make next month.",
         "Trying to force yourself to sleep faster only leaves you wide awake at 1:47 a.m., furiously calculating how many hours remain before your alarm goes off."
       ],
       "brain_check": {
@@ -43,7 +43,7 @@
         "type": "script",
         "label": "TELL YOUR BRAIN AT 2 A.M.",
         "lines": [
-          "\"Thanks for the unsolicited seventh-grade documentary, brain. Office hours are closed until 8:00 a.m.\""
+          "\"Thanks for the unsolicited seventh-grade replay, brain. We're closed until 8:00 a.m.\""
         ]
       }
     },
@@ -51,7 +51,7 @@
       "number": 44,
       "badge": "LAW 44",
       "category": "PANIC PHYSIOLOGY",
-      "headline": "Telling Yourself \"Just Calm Down\" Instantly Makes Your Heart Beat Twice as Fast.",
+      "headline": "Telling Yourself \"Just Calm Down\" Only Makes Your Heart Beat Twice as Fast.",
       "scene": [
         "Your chest feels tight before a big test, a tough conversation, or for seemingly no reason at all. You order yourself sternly: \"Stop panicking! Just calm down! Why am I freaking out?\" Somehow, trying to force calmness flips your pulse even higher, like telling someone not to think about a pink elephant.",
         "Fighting an anxious wave with pure willpower almost always makes you feel doubly frustrated: first anxious, then mad at yourself for being anxious."
@@ -61,30 +61,13 @@
         "body": "Psychologist Daniel Wegner's Ironic Process Theory proved that actively trying to suppress a thought or emotion keeps your brain monitoring for it constantly, making it louder. Because anxiety lives physically in your nervous system, bottom-up body signals (temperature, slower exhales, relaxed muscles) calm your brain far faster than mental lectures."
       },
       "recto_anchor": {
-        "type": "card",
-        "title": "TOP-DOWN ARGUING VS. BOTTOM-UP CALMING",
-        "columns": [
-          {
-            "heading": "DOESN'T WORK MID-SPIKE",
-            "items": [
-              "Commanding yourself to \"just chill out right now.\"",
-              "Debating worst-case scenarios while adrenaline is peaking."
-            ]
-          },
-          {
-            "heading": "WORKS IN 60 SECONDS",
-            "items": [
-              "Splash cold water on wrists or face (triggers mammalian dive reflex).",
-              "Physiological sigh: two quick inhales through nose, one long slow exhale.",
-              "Drop shoulders away from ears and unclench jaw."
-            ]
-          }
-        ]
+        "type": "illustration",
+        "illustration_id": "ch07_spot04"
       },
       "reset_steps": [
         {
           "title": "Stop arguing with adrenaline and speak to your body first.",
-          "detail": "A racing heart isn't danger; it is just your nervous system pressing the gas pedal by mistake."
+          "detail": "Run cold tap water over your wrists or splash your face to trigger your calm dive reflex. A racing heart isn't danger; it's just a false alarm."
         },
         {
           "title": "Use the double-inhale physiological sigh three times.",
@@ -99,7 +82,7 @@
         "type": "script",
         "label": "SILENT RESET PHRASE",
         "lines": [
-          "\"My body is running an adrenaline drill. I'm safe, I'm exhaling slower, and this wave always peaks and drops.\""
+          "\"My body is just running a false alarm. I'm safe, I'm breathing out slower, and this wave always passes.\""
         ]
       }
     },
@@ -107,7 +90,7 @@
       "number": 45,
       "badge": "LAW 45",
       "category": "COGNITIVE TRAPS",
-      "headline": "One Minor Mistake on Tuesday Morning Convinces You the Entire Week Is Ruined.",
+      "headline": "One Minor Mistake on Monday Morning Convinces You the Entire Week Is Ruined.",
       "scene": [
         "You spill iced coffee on your sleeve at 8:05 a.m., forget your gym shorts, or snap briefly at your mom before school. Before second period even begins, a loud voice inside your head bangs a gavel and announces: \"Great. Today is completely trash, and this whole week is already a write-off.\"",
         "Once you label an entire day ruined at 8:30 a.m., your brain actively hunts for every tiny annoyance until dinner just to prove itself right."
@@ -139,7 +122,7 @@
       "reset_steps": [
         {
           "title": "Zoom down from \"bad week\" to \"bad fifteen minutes.\"",
-          "detail": "Accurate labels shrink stress instantly. Fifteen chaotic minutes do not own your afternoon."
+          "detail": "Accurate labels shrink stress fast. Fifteen chaotic minutes do not own your afternoon."
         },
         {
           "title": "Declare a fresh Quarter starting right now.",
@@ -202,32 +185,16 @@
       "category": "EMOTIONAL OVERFLOW",
       "headline": "You Will Cry Over a Dropped Fork After Holding It Together Through Three Real Crises.",
       "scene": [
-        "You survived a tough math exam, smoothed over a weird friend text, and handled a tense morning at home without blinking. Then at 6:30 p.m., you accidentally drop a clean fork on the kitchen floor or misplace your hairbrush, and tears suddenly pour down your face like a movie finale.",
-        "Instantly you feel ridiculous, thinking, \"What is wrong with me? Why am I sobbing over silverware?\""
+        "You survived a tough math exam, smoothed over a weird friend text, and handled a tense morning at home without blinking. Then at 6:30 p.m., you accidentally drop a clean fork on the kitchen floor or misplace your hairbrush, and tears pour down your face like a movie finale.",
+        "You feel completely ridiculous, thinking, \"What is wrong with me? Why am I sobbing over silverware?\""
       ],
       "brain_check": {
         "concept": "ALLOSTATIC LOAD (THE FULL CUP EFFECT)",
         "body": "Neuroscientists call cumulative daily stress allostatic load. Holding everything together all week fills your emotional cup right to the rim; the dropped fork isn't the cause of the tears, it is simply the final drop that tips the cup over. Emotional tears literally release built-up stress hormones and activate your parasympathetic rest response."
       },
       "recto_anchor": {
-        "type": "card",
-        "title": "WHAT THE TEARS ACTUALLY MEAN",
-        "columns": [
-          {
-            "heading": "WHAT SHAME SAYS",
-            "items": [
-              "\"I'm overly sensitive and losing it over nothing.\"",
-              "\"Swallow it down and act tougher right now.\""
-            ]
-          },
-          {
-            "heading": "WHAT BIOLOGY SAYS",
-            "items": [
-              "\"I carried a heavy load all week and hit my pressure valve.\"",
-              "\"A five-minute release + food + sleep will reset my entire battery.\""
-            ]
-          }
-        ]
+        "type": "illustration",
+        "illustration_id": "ch07_spot05"
       },
       "reset_steps": [
         {
@@ -236,7 +203,7 @@
         },
         {
           "title": "Run the basic human maintenance check (HALT).",
-          "detail": "Ask quietly: am I Hungry, Angry/Overstimulated, Lonely, or Tired? Fix the simplest physical need immediately."
+          "detail": "Ask quietly: am I Hungry, Angry/Overstimulated, Lonely, or Tired? Fix the simplest physical need right away."
         },
         {
           "title": "Do one quiet comfort ritual afterward.",
@@ -247,7 +214,7 @@
         "type": "script",
         "label": "IF SOMEONE ASKS \"WHY ARE YOU CRYING OVER A FORK?\"",
         "lines": [
-          "\"Honestly, it wasn't the fork. I've had a long week and my brain just hit full capacity. Give me five minutes and a snack and I'll be good.\""
+          "\"Honestly, it wasn't the fork. I've had a long week and hit my limit. Give me five minutes and a snack and I'll be good.\""
         ]
       }
     },
@@ -265,24 +232,8 @@
         "body": "Social psychologists coined pluralistic ignorance for a wild group illusion: every single person privately feels unsure and anxious, yet stays quiet and puts on a smooth face because they assume nobody else feels that way. The result? An entire school of nervous teenagers quietly convincing one another that everyone else has life figured out."
       },
       "recto_anchor": {
-        "type": "card",
-        "title": "PUBLIC HALLWAY VS. PRIVATE BACKSTAGE",
-        "columns": [
-          {
-            "heading": "WHAT YOU SEE IN OTHERS",
-            "items": [
-              "Calm posture, cute outfit, easy laugh by the lockers.",
-              "Confident class answers and curated weekend photos."
-            ]
-          },
-          {
-            "heading": "WHAT THEY CARRY TOO",
-            "items": [
-              "Exact same 2 a.m. cringes, group-chat worries, and grade stress.",
-              "Exact same secret suspicion that everyone else got the manual."
-            ]
-          }
-        ]
+        "type": "illustration",
+        "illustration_id": "ch07_spot06"
       },
       "reset_steps": [
         {
@@ -302,7 +253,7 @@
         "type": "script",
         "label": "HONEST CONVERSATION OPENER",
         "lines": [
-          "\"Okay, real talk: does it feel like everyone else somehow figured out high school except us, or are we all just winging it?\""
+          "\"Okay, real talk: does it feel like everyone else figured out high school except us, or are we all just winging it?\""
         ]
       }
     },
@@ -356,32 +307,16 @@
       ],
       "brain_check": {
         "concept": "STRESS STACKING & SINGLE-ANCHOR GROUNDING",
-        "body": "Psychologists note that stacked micro-stressors overwhelm your prefrontal cortex because your brain tries to solve all five problems simultaneously. Breaking the pile back down into one single tiny, doable anchor immediately restores a measurable sense of agency and halts the domino effect."
+        "body": "Psychologists note that stacked micro-stressors overwhelm your prefrontal cortex because your brain tries to solve all five problems simultaneously. Breaking the pile back down into one single tiny, doable anchor restores a measurable sense of agency and halts the domino effect."
       },
       "recto_anchor": {
-        "type": "card",
-        "title": "UNSTACKING A DOMINO DAY",
-        "columns": [
-          {
-            "heading": "THE OVERWHELMED PILE",
-            "items": [
-              "\"Literally everything in my life is falling apart at once!\"",
-              "Tries to fix five things simultaneously and burns out."
-            ]
-          },
-          {
-            "heading": "THE ONE-ANCHOR MOVE",
-            "items": [
-              "Unbundle: \"These are 4 annoying Tuesday hiccups, not a life curse.\"",
-              "Pick ONE tiny control step right now (dry socks, warm tea, 10-minute reset)."
-            ]
-          }
-        ]
+        "type": "illustration",
+        "illustration_id": "ch07_spot07"
       },
       "reset_steps": [
         {
           "title": "Unbundle the dominoes out loud.",
-          "detail": "Separate them clearly: wet shoes have nothing to do with a math quiz. Bad timing is a coincidence, not a personal prophecy."
+          "detail": "Separate them clearly: wet shoes have nothing to do with a math quiz. Four annoying hiccups are bad timing, never a life curse."
         },
         {
           "title": "Lower the bar cleanly for the rest of today.",
@@ -389,7 +324,7 @@
         },
         {
           "title": "Choose one tiny grounding anchor before bed.",
-          "detail": "Hot shower, favorite comfort show, clean sheets, and a fresh sunrise tomorrow. You have survived one hundred percent of your worst Tuesdays so far."
+          "detail": "Dry socks, hot shower, favorite comfort show, and a fresh sunrise tomorrow. You have survived one hundred percent of your worst weeks so far."
         }
       ],
       "bottom_block": {

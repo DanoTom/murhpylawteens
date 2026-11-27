@@ -22,7 +22,7 @@
       "Copyright © 2026 by Emily J. Winters",
       "All rights reserved. Brief passages may be quoted for reviews, classroom discussion, or honest late-night group chats with proper credit. No other part of this book may be reproduced or transmitted in any form without written permission from the publisher."
     ],
-    "disclaimer": "This book draws on evidence-based concepts from cognitive behavioral therapy (CBT), dialectical behavior therapy (DBT), and social psychology to offer practical everyday tools. It is an educational guide—not a substitute for licensed medical or mental health care. If you are experiencing persistent anxiety, depression, or thoughts of self-harm, please reach out to a trusted adult or the free, confidential US resources listed on page 134.",
+    "disclaimer": "This book draws on evidence-based concepts from cognitive behavioral therapy (CBT), dialectical behavior therapy (DBT), and social psychology to offer practical everyday tools. It is an educational guide, not a substitute for licensed medical or mental health care. If you are experiencing persistent anxiety, depression, or thoughts of self-harm, please reach out to a trusted adult or the free, confidential US resources listed on page 134.",
     "production_notes": [
       "Interior Design & Typography: Northstar Field Editions",
       "Illustrations: Original Hand-Drawn Editorial Ink Series",
@@ -31,7 +31,7 @@
   },
   "dedication": {
     "text": "For every girl whose phone died at two percent right when she needed a ride, who waved back at someone waving behind her, and who still showed up to first period anyway.",
-    "epigraph": "Anything that can go wrong will go wrong—usually on a Tuesday, ten minutes before the bell, while you are wearing white jeans.",
+    "epigraph": "Anything that can go wrong will go wrong, usually on a Tuesday, ten minutes before the bell, while you are wearing white jeans.",
     "epigraph_credit": "Unofficial Addendum to Edward A. Murphy Jr."
   },
   "toc_entries": [
@@ -52,15 +52,15 @@
     "illustration_id": "intro_opener",
     "page1_paragraphs": [
       "In 1949, an aerospace engineer named Edward Murphy noticed that if there are two ways to wire a sensor, someone will inevitably wire it backward right before a major test. He coined the rule we all know by heart: anything that can go wrong will go wrong.",
-      "He was talking about rocket sleds. Somehow, the universe decided to apply his exact math to teenage girls—from the printer that dies five minutes before first period to the hair that only behaves on Sundays when you never leave the house."
+      "He was talking about rocket sleds. Somehow, the universe decided to apply his exact math to teenage girls, from the printer that dies five minutes before first period to the hair that only behaves on Sundays when you never leave the house."
     ],
     "page2_heading": "Why Everything Feels Ten Times Louder at Fifteen",
     "page2_paragraphs": [
       "Most advice books for teenagers make one of two mistakes. Either they talk to you in bright pastel slogans as if you are nine years old, or they hand you empty clichés like \"just be confident!\" and \"don't care what anybody thinks!\" Anyone who tells a high schooler not to care what people think has clearly forgotten what it feels like to walk past a crowded lunch table.",
-      "Here is the honest biological reason small disasters feel huge right now: your brain is mid-upgrade. Between ages thirteen and twenty-two, your amygdala—the brain's threat and social-alarm detector—fires faster and louder than an adult's, while your prefrontal cortex (the calmer planner that puts awkward moments into perspective) is still under construction.",
-      "When you trip on flat hallway linoleum or send a text to a group chat that suddenly goes quiet, your nervous system doesn't register a minor hiccup. It fires the same ancient alarm humans once felt when excluded from the tribe.",
+      "Here is the honest biological reason small disasters feel huge right now: your brain is mid-upgrade. Between ages thirteen and twenty-two, your amygdala (the brain's threat and social-alarm detector) fires faster and louder than an adult's, while your prefrontal cortex (the calmer planner that puts awkward moments into perspective) is still under construction.",
+      "When you trip on flat hallway linoleum or send a text to a group chat that goes dead quiet, your nervous system doesn't register a minor hiccup. It fires the same ancient alarm humans once felt when excluded from the tribe.",
       "Knowing that changes everything. You aren't weak, overly dramatic, or cursed with uniquely bad luck. You're a normal human carrying a high-sensitivity social radar through an environment practically built for awkward timing.",
-      "You can't stop Murphy's Law from crashing a Tuesday morning. What you can build is a faster recovery system—grounded in real cognitive behavioral tools, quick nervous-system resets, and exact words you can actually say out loud."
+      "You can't stop Murphy's Law from crashing a Monday morning. What you can build is a faster recovery system grounded in real cognitive behavioral tools, quick nervous-system resets, and exact words you can actually say out loud."
     ]
   },
   "how_to_use": {
@@ -70,7 +70,7 @@
     "anatomy": [
       {
         "tag": "01 · THE LAW & THE SCENE",
-        "text": "Every law gets a dedicated two-page spread. On the left, we name the exact everyday plot twist—no sugarcoating, no lectures."
+        "text": "Every law gets a dedicated two-page spread. On the left, we name the exact everyday plot twist, with no sugarcoating and no lectures."
       },
       {
         "tag": "02 · THE BRAIN CHECK",
@@ -82,14 +82,14 @@
       },
       {
         "tag": "04 · EMERGENCY SCRIPT OR YOUR TURN",
-        "text": "Word-for-word texts and spoken lines written in actual human English—plus short ruled prompts so you can save the comebacks that fit your voice."
+        "text": "Word-for-word texts and spoken lines written in actual human English, plus short ruled prompts so you can save the comebacks that fit your voice."
       }
     ],
     "pledge_title": "OUR ANTI-TOXIC-POSITIVITY GROUND RULES",
     "pledge_items": [
       "You are allowed to be annoyed when bad luck hits before you laugh about it later.",
       "Awkwardness is not a character flaw; it is the tax humans pay for showing up in public.",
-      "Confidence does not mean never messing up—it means trusting that you can handle the five seconds after you do."
+      "Confidence does not mean never messing up. It means trusting that you can handle the five seconds after you do."
     ]
   },
   "bingo": {
@@ -111,12 +111,12 @@
       "Group chat went silent right after your text",
       "Spotted spinach or mascara six hours too late",
       "Printer jammed ten minutes before leaving",
-      "Laughed at something you didn't hear—and it wasn't a joke",
+      "Laughed at something you didn't hear, and it wasn't a joke",
       "Parent walked in the exact second you picked up your phone",
       "Brain replayed seventh grade at 2:00 a.m."
     ],
     "score_key": [
-      { "range": "0–3", "label": "Suspiciously lucky (keep reading anyway—Murphy takes notes)." },
+      { "range": "0–3", "label": "Suspiciously lucky (keep reading anyway, Murphy takes notes)." },
       { "range": "4–9", "label": "Certified High School Field Veteran." },
       { "range": "10–16", "label": "Hall of Fame Plot-Twist Survivor. You belong here." }
     ]

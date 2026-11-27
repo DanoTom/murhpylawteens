@@ -19,7 +19,7 @@
       ],
       "brain_check": {
         "concept": "BODY SHAME CONDITIONING & MATTER-OF-FACT PROTOCOL",
-        "body": "Periods feel weirdly secretive in high school strictly because of outdated cultural stigma, not because anything shameful happened. Shifting immediately from panic into matter-of-fact problem solving signals safety to your nervous system and reminds you that female solidarity in school bathrooms is unmatched."
+        "body": "Periods feel weirdly secretive in high school strictly because of outdated cultural stigma, not because anything shameful happened. Shifting right away from panic into matter-of-fact problem solving signals safety to your nervous system and reminds you that female solidarity in school bathrooms is unmatched."
       },
       "recto_anchor": {
         "type": "illustration",
@@ -28,11 +28,11 @@
       "reset_steps": [
         {
           "title": "Deploy the classic waist-tied layer without hesitation.",
-          "detail": "Tying a sweatshirt, flannel, or cardigan around your waist looks totally intentional and buys effortless cover immediately."
+          "detail": "Tying a sweatshirt, flannel, or cardigan around your waist looks totally intentional and buys effortless cover right away."
         },
         {
           "title": "Ask literally any girl or the school nurse.",
-          "detail": "Even a total stranger in the bathroom will hand over a pad or tampon instantly with zero judgment. The nurse's office also stocks spares and clean sweats."
+          "detail": "Even a total stranger in the bathroom will hand over a pad or tampon on the spot with zero judgment. The nurse's office also stocks spares and clean sweats."
         },
         {
           "title": "Stock a permanent mini zip pouch in your backpack.",
@@ -44,7 +44,7 @@
         "label": "SAY THIS TO ANY GIRL OR THE NURSE",
         "lines": [
           "\"Hey, total emergency, do you happen to have an extra pad or tampon?\"",
-          "\"Hi, I had a period leak and need to call home for a change of pants (or borrow a pair from the nurse's office).\""
+          "\"Hi, I leaked through my pants and need to call home for a spare pair (or borrow sweats from the nurse).\""
         ]
       }
     },
@@ -62,26 +62,8 @@
         "body": "When you stare closely at one flaw in a mirror, your brain magnifies its visual share until it feels like ninety percent of your appearance. Meanwhile, people talking to you from four feet away take in your whole expression, eyes, and voice, barely registering a single blemish (and half of them have one too)."
       },
       "recto_anchor": {
-        "type": "card",
-        "title": "SMART SKIN TRIAGE VS. MAKING IT ANGRIER",
-        "columns": [
-          {
-            "heading": "WHAT MAKES IT TWICE AS RED",
-            "items": [
-              "Squeezing or picking at 11:00 p.m. before a big morning.",
-              "Piling on harsh toothpaste or five drying scrubs.",
-              "Checking it every twenty minutes in compact mirrors."
-            ]
-          },
-          {
-            "heading": "WHAT ACTUALLY CALMS IT",
-            "items": [
-              "Wrap an ice cube in a clean cloth for 60 seconds to shrink swelling.",
-              "Pop on a hydrocolloid pimple patch overnight (or wear a cute star patch proudly).",
-              "Light dab of concealer in the morning, then hands off."
-            ]
-          }
-        ]
+        "type": "illustration",
+        "illustration_id": "ch06_spot04"
       },
       "reset_steps": [
         {
@@ -90,7 +72,7 @@
         },
         {
           "title": "Ice it, patch it, and refuse to pick.",
-          "detail": "An untouched spot fades cleanly in days; a squeezed one stays swollen and shiny all week."
+          "detail": "Wrap ice in a clean cloth for 60 seconds and pop on a pimple patch overnight. An untouched spot fades cleanly; a squeezed one stays swollen all week."
         },
         {
           "title": "Show up and smile like normal anyway.",
@@ -119,30 +101,13 @@
         "body": "Physical irritation quietly eats up mental bandwidth all day. Psychologists call this embodied cognition: when your clothes restrict your breathing or pinch your shoulders, your brain interprets the physical tightness as social unease. Real confidence almost always starts with feeling physically comfortable in your own skin."
       },
       "recto_anchor": {
-        "type": "card",
-        "title": "THE 10-SECOND MIRROR STRESS TEST",
-        "columns": [
-          {
-            "heading": "BEFORE LEAVING HOME",
-            "items": [
-              "Sit down in a hard chair to check waistband comfort.",
-              "Raise both arms to see if straps slip or hems ride up.",
-              "Walk briskly down the hall to test shoes for heel rub."
-            ]
-          },
-          {
-            "heading": "IF IT ALREADY BETRAYED YOU",
-            "items": [
-              "Throw on your backup locker hoodie or sneakers without guilt.",
-              "Prioritize comfort over commitment to a miserable trend."
-            ]
-          }
-        ]
+        "type": "illustration",
+        "illustration_id": "ch06_spot05"
       },
       "reset_steps": [
         {
           "title": "Run the sit-and-reach check before leaving your bedroom.",
-          "detail": "Ten seconds of testing saves six miserable hours of tugging at a hem."
+          "detail": "Sit in a hard chair, raise both arms, and walk down the hall. Ten seconds of testing saves six miserable hours of tugging at a hem."
         },
         {
           "title": "Keep one trusty backup layer in your locker or backpack.",
@@ -184,7 +149,7 @@
         },
         {
           "title": "Master two foolproof 30-second rescue styles.",
-          "detail": "A clean claw clip twist, sleek low bun, simple braid, or baseball cap turns a bad hair morning into an intentional look instantly."
+          "detail": "A clean claw clip twist, sleek low bun, simple braid, or baseball cap turns a bad hair morning into an intentional look."
         },
         {
           "title": "Refuse to let hair dictate your volume or smile.",
@@ -195,7 +160,7 @@
         "type": "script",
         "label": "INNER MORNING RESET",
         "lines": [
-          "\"Claw clip it is. My hair is not the boss of my Tuesday.\""
+          "\"Claw clip it is. My hair is not the boss of my morning.\""
         ]
       }
     },
@@ -206,7 +171,7 @@
       "headline": "Spinach, Mascara, or an Untucked Tag Survives Six Hours Before Anyone Tells You.",
       "scene": [
         "You laughed enthusiastically through lunch, gave a presentation in fifth period, and chatted cheerfully with four friends by the lockers. Then you step into your bathroom at 3:45 p.m., glance in the mirror, and spot a bold fleck of pesto on your front tooth, a wild mascara smudge under one eye, or your shirt tag flying proudly outside your collar.",
-        "Your immediate thought is, \"How could NOBODY tell me?! Did everyone just stare at it silently all afternoon?\""
+        "Your first thought is, \"How could NOBODY tell me?! Did everyone just stare at it silently all afternoon?\""
       ],
       "brain_check": {
         "concept": "BYSTANDER AWKWARDNESS (NOT SECRET CRUELTY)",
@@ -239,7 +204,7 @@
         },
         {
           "title": "Adopt the 5-Second Kindness Rule for others.",
-          "detail": "Be the dependable girl who whispers \"hey, quick smudge under your left eye\" and instantly earns lifelong respect."
+          "detail": "Be the dependable girl who whispers \"hey, quick smudge under your left eye\" and earns lifelong respect."
         },
         {
           "title": "Make a mutual honesty pact with your closest friends.",
@@ -262,11 +227,11 @@
       "headline": "A Wardrobe Malfunction Always Happens Maximum Distance from Your Locker.",
       "scene": [
         "Your backpack zipper splits wide open across the gym bleachers. A sneaker lace snaps cleanly in half before PE. A shirt button pops off during lunch, or iced coffee jumps straight onto the front of a cream sweater while you are parked on the opposite side of campus from your locker.",
-        "An unexpected spill or rip in public sets off an instant wave of panic, convincing you everyone in the building is staring straight at the disaster."
+        "An unexpected spill or rip in public sets off a wave of panic, convincing you everyone in the building is staring straight at the disaster."
       ],
       "brain_check": {
         "concept": "ADRENALINE SPIKE & IMPROVISATIONAL POISE",
-        "body": "Sudden wardrobe mishaps feel huge because we expect clothes to stay invisible in the background. Treating a popped button or coffee splash like a tiny engineering puzzle switches your brain out of emotional panic and back into calm problem solving within seconds."
+        "body": "Unexpected wardrobe mishaps feel huge because we expect clothes to stay invisible in the background. Treating a popped button or coffee splash like a tiny engineering puzzle switches your brain out of emotional panic and back into calm problem solving within seconds."
       },
       "recto_anchor": {
         "type": "illustration",
@@ -278,7 +243,7 @@
           "detail": "Cold water (never hot!) blots fresh coffee or juice stains cleanly without setting them."
         },
         {
-          "title": "Use classic McGyver rescue moves.",
+          "title": "Use classic MacGyver rescue moves.",
           "detail": "A spare hair tie loops a broken zipper pull together, a safety pin rescues any popped button or strap, and an angled scarf or hoodie covers almost any spill."
         },
         {
@@ -300,7 +265,7 @@
       "category": "BODY NEUTRALITY",
       "headline": "Checking Your Reflection in Every Glass Door Only Makes You Feel Worse.",
       "scene": [
-        "Walking past a storefront window, a dark car door, a hallway display case, or a shiny elevator panel, your eyes automatically flick sideways for a split-second body check. Somehow, even on days you felt totally fine five minutes earlier, a warped reflection in tinted hallway glass instantly triggers a harsh list of imaginary flaws.",
+        "Walking past a storefront window, a dark car door, a hallway display case, or a shiny elevator panel, your eyes automatically flick sideways for a split-second body check. Somehow, even on days you felt totally fine five minutes earlier, a warped reflection in tinted hallway glass sets off a harsh list of imaginary flaws.",
         "Instead of reassuring you, the quick check makes you pull at your shirt and hunt for the very next mirror to \"double check,\" locking you in an exhausting loop."
       ],
       "brain_check": {

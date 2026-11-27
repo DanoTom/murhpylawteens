@@ -15,7 +15,7 @@
       "headline": "A Parent Only Walks Into Your Room During the Exact Four Minutes You Aren't Studying.",
       "scene": [
         "For two uninterrupted hours, you crushed an algebra packet, color-coded biology flash cards, and outlined a history essay. Zero witnesses. The exact second you finally collapse onto your bed and pick up your phone to answer one text, the bedroom door swings open.",
-        "Your parent takes one look at the glowing screen, sighs heavily, and drops the classic line: \"Have you been on that phone all afternoon?\" Instantly, all two hours of invisible effort vanish, and your anger spikes from zero to ninety."
+        "Your parent takes one look at the glowing screen, sighs heavily, and drops the classic line: \"Have you been on that phone all afternoon?\" All two hours of invisible effort vanish in a blink, and your anger spikes from zero to ninety."
       ],
       "brain_check": {
         "concept": "THE AVAILABILITY HEURISTIC",
@@ -28,22 +28,22 @@
       "reset_steps": [
         {
           "title": "Take one slow breath before firing back.",
-          "detail": "Escalating with \"You NEVER see when I study!\" flips the conversation immediately from homework to tone."
+          "detail": "Escalating with \"You NEVER see when I study!\" flips the conversation right away from homework to tone."
         },
         {
           "title": "Hand them the concrete snapshot they missed.",
-          "detail": "Calmly state what you already finished and how long your quick break is. Facts disarm suspicion faster than volume."
+          "detail": "Calmly state what you already finished and how long your break is. Taking a quick visible lap to grab water before resting prevents this clash half the time."
         },
         {
-          "title": "Take a two-second visible lap before resting.",
-          "detail": "Grabbing water in the kitchen and casually mentioning \"just wrapped math, taking a ten-minute break\" prevents this clash half the time."
+          "title": "Don't take the bait if they stay skeptical.",
+          "detail": "If they still don't buy it and stay annoyed, drop the argument instead of shouting back; letting your finished homework speak for itself wins faster than arguing."
         }
       ],
       "bottom_block": {
         "type": "script",
         "label": "SAY THIS CALMLY",
         "lines": [
-          "\"I actually just finished my math packet and bio review, so I'm taking a ten-minute break before starting English. Want to see the outline?\""
+          "\"I actually just finished my math packet and bio notes, so I'm taking a ten-minute break before English. Want to see?\""
         ]
       }
     },
@@ -92,8 +92,8 @@
           "detail": "Name who is going, exact address, who is driving (or ask if they'll pick you up), and offer one quick text check-in."
         },
         {
-          "title": "Negotiate a middle step instead of all-or-nothing.",
-          "detail": "If 11:30 is a hard no, ask for 10:45 as a one-time trust test, and show up two minutes early."
+          "title": "Offer a middle step, and handle a flat no cleanly.",
+          "detail": "If 11:30 is out, ask for 10:45 as a test run. And if the answer is still a flat no, take it calmly this time; handling a no without blowing up wins a yes next month."
         }
       ],
       "bottom_block": {
@@ -111,32 +111,15 @@
       "headline": "Dinner-Table Questions About Your Future Always Arrive When Your Mouth Is Full.",
       "scene": [
         "You are peacefully chewing pasta on a random Wednesday night when someone across the table asks casually, \"So, have you figured out what you want to major in and which colleges you're applying to?\" You are fifteen. You haven't even figured out what you want for breakfast tomorrow.",
-        "Feeling cornered about the next ten years of your life while holding a fork triggers instant shutdown: you mumble \"I don't know,\" sound annoyed, and suddenly dinner turns into a lecture about planning ahead."
+        "Feeling cornered about the next ten years of your life while holding a fork triggers total shutdown: you mumble \"I don't know,\" sound annoyed, and dinner turns into a lecture about planning ahead."
       ],
       "brain_check": {
         "concept": "AUTONOMY THREAT & COGNITIVE OVERLOAD",
         "body": "When huge, open-ended life questions hit out of nowhere, your brain reads the pressure as a threat to your independence and locks up. Most adults ask future questions because they're excited to connect with you, not because they expect a binding legal contract before dessert."
       },
       "recto_anchor": {
-        "type": "card",
-        "title": "BUYING BREATHING ROOM AT THE TABLE",
-        "columns": [
-          {
-            "heading": "CONVERSATION STALLERS",
-            "items": [
-              "Shrugging and muttering \"idk\" while staring at your plate.",
-              "Inventing a fake career just to end the quiz."
-            ]
-          },
-          {
-            "heading": "CONFIDENT PIVOTS",
-            "items": [
-              "Name one small subject you genuinely enjoy right now.",
-              "Admit you're exploring without sounding apologetic.",
-              "Flip the question back onto their teenage years."
-            ]
-          }
-        ]
+        "type": "illustration",
+        "illustration_id": "ch04_spot04"
       },
       "reset_steps": [
         {
@@ -156,7 +139,7 @@
         "type": "script",
         "label": "SAY THIS AT DINNER",
         "lines": [
-          "\"I'm still testing things out, honestly. I've really liked psychology and design this year, so I'm keeping my options open. Did you know what you wanted to do when you were my age?\""
+          "\"I'm still figuring it out, honestly. I've really liked psych and art this year, so I'm keeping my options open. Did you know what you wanted to do at my age?\""
         ]
       }
     },
@@ -164,10 +147,10 @@
       "number": 25,
       "badge": "LAW 25",
       "category": "FAMILY COMPARISONS",
-      "headline": "Being Compared to a Sibling or Cousin Instantly Erases Every Good Thing You Did.",
+      "headline": "Being Compared to a Sibling or Cousin Erases Every Good Thing You Just Did.",
       "scene": [
         "You pulled your chemistry grade up an entire letter and kept your cool through a brutal week. Then someone casually remarks, \"Look how organized your sister's study schedule is,\" or \"Your cousin just made varsity AND honors choir.\"",
-        "One casual comparison hits like a bucket of cold water. Suddenly your real progress feels invisible, resentment flares toward a sibling who didn't even ask to be brought up, and you feel tempted to quit trying altogether."
+        "One casual comparison hits like a bucket of cold water. Your real progress feels invisible, resentment flares toward a sibling who didn't even ask to be brought up, and you feel tempted to quit trying altogether."
       ],
       "brain_check": {
         "concept": "UPWARD SOCIAL COMPARISON",
@@ -187,15 +170,15 @@
           "detail": "Calmly naming that you two have different strengths interrupts the habit far better than slamming a door."
         },
         {
-          "title": "Track your own baseline privately.",
-          "detail": "Compare yourself only against where you stood six months ago. That is the only fair scoreboard."
+          "title": "Count your own wins even if they don't.",
+          "detail": "Compare yourself only against six months ago. If your family still brushes past your progress or keeps comparing, stop waiting for their applause to count what you earned."
         }
       ],
       "bottom_block": {
         "type": "script",
         "label": "SAY THIS TO RESET THE LANE",
         "lines": [
-          "\"I'm really proud of her too, and we definitely work differently. Right now I'm proud that I brought my chem grade up this month.\""
+          "\"Yeah, she's really good at that. We just work differently, though. I'm honestly pretty glad I pulled my chem grade up this month.\""
         ]
       }
     },
@@ -206,7 +189,7 @@
       "headline": "When You Finally Want to Vent Without Advice, Your Parent Switches Into Lecture Mode.",
       "scene": [
         "You decide to open up on the car ride home about an annoying friend situation or a rough practice. You aren't looking for a ten-step strategic action plan; you just want someone to say \"ugh, that really stinks.\"",
-        "Three sentences in, your parent shifts into full problem-solving mode: \"Well, what you should have done is...\" followed by a fifteen-minute speech about responsibility. You instantly regret speaking and resolve to stick to \"school was fine\" for the rest of the semester."
+        "Three sentences in, your parent shifts into full problem-solving mode: \"Well, what you should have done is...\" followed by a fifteen-minute speech about responsibility. You regret opening your mouth and resolve to stick to \"school was fine\" for the rest of the semester."
       ],
       "brain_check": {
         "concept": "THE PARENTAL FIXER REFLEX",
@@ -241,18 +224,18 @@
         },
         {
           "title": "Gently pause the lecture if it sneaks in anyway.",
-          "detail": "A polite reminder mid-car-ride works way better than going completely silent and stewing."
+          "detail": "A polite reminder mid-car-ride (\"Can we pause the fixes for tonight?\") works way better than going silent and stewing."
         },
         {
-          "title": "Save actual brainstorming for after you cool down.",
-          "detail": "Once you feel heard, their perspective might actually be useful tomorrow."
+          "title": "Wrap up cleanly if they still won't switch gears.",
+          "detail": "Some parents can't turn fixer-mode off in the moment. If they keep lecturing anyway, say \"thanks, I'll think about it,\" end the vent, and call a friend who just listens."
         }
       ],
       "bottom_block": {
         "type": "script",
         "label": "SAY THIS FIRST",
         "lines": [
-          "\"Hey, can I tell you about something annoying from today? I don't need advice yet, I just really need to vent for five minutes.\""
+          "\"Hey, can I tell you about something annoying from today? I don't need advice yet, I just want to vent for five minutes.\""
         ]
       }
     },
@@ -267,7 +250,7 @@
       ],
       "brain_check": {
         "concept": "GRAY-ROCK & POLITE PIVOT TECHNIQUES",
-        "body": "Communication coaches use the polite pivot when someone asks a nosy question: give a boring, two-word non-answer (gray-rock) so there is zero fuel to grab, then immediately steer the spotlight right back onto the other person's favorite topic."
+        "body": "Communication coaches use the polite pivot when someone asks a nosy question: give a boring, two-word non-answer (gray-rock) so there is zero fuel to grab, then right away steer the spotlight back onto the other person's favorite topic."
       },
       "recto_anchor": {
         "type": "illustration",
@@ -279,12 +262,12 @@
           "detail": "Being polite does not mean handing over your private life on demand."
         },
         {
-          "title": "Use the two-beat formula: boring answer, instant redirect.",
+          "title": "Use the two-beat formula: boring answer, clean redirect.",
           "detail": "People love talking about their own pets, trips, or recipes. Hand them the microphone and take a peaceful sip of water."
         },
         {
-          "title": "Take five-minute hallway or kitchen resets.",
-          "detail": "Volunteering to refill drinks or check on a pet gives you clean breathing room whenever the table gets loud."
+          "title": "Walk away politely if they push past the pivot.",
+          "detail": "If a relative repeats the nosy question anyway, smile lightly, say \"Still figuring it out!\" and head to the kitchen to refill drinks or grab a five-minute breather."
         }
       ],
       "bottom_block": {
@@ -292,7 +275,7 @@
         "label": "POLITE PIVOTS THAT END THE QUIZ",
         "lines": [
           "\"School's keeping me busy, all good! Wait, how did your trip to Colorado turn out?\"",
-          "\"Not really focusing on dating right now. Did you make those rolls from scratch?\""
+          "\"Not really worried about dating right now. Did you make those rolls from scratch?\""
         ]
       }
     },
@@ -302,7 +285,7 @@
       "category": "HOUSEHOLD TENSION",
       "headline": "An Argument Starting Over a Dirty Dish in the Sink Is Never Actually About the Dish.",
       "scene": [
-        "One cereal bowl sits un-rinsed beside the faucet for twenty minutes. Suddenly everybody's voice jumps three octaves, old grievances from last Tuesday get dragged back in, and you are somehow in a full-scale kitchen standoff over ceramic dishware.",
+        "One cereal bowl sits un-rinsed beside the faucet for twenty minutes. Before you know it, everybody's voice jumps three octaves, old grievances from last week get dragged back in, and you are somehow in a full-scale kitchen standoff over ceramic dishware.",
         "Ten minutes later you are sitting in your room exhausted, wondering how a single bowl turned into an argument about respect, chores, and your entire attitude."
       ],
       "brain_check": {
@@ -310,24 +293,8 @@
         "body": "Psychologists call it displaced stress: when someone (a parent or you) arrives home already maxed out from work, bills, or school pressure, the tiniest household friction acts like a match hitting dry grass. Matching the other person's volume feeds emotional contagion and guarantees nobody feels heard."
       },
       "recto_anchor": {
-        "type": "card",
-        "title": "DE-ESCALATING WITHOUT SURRENDERING",
-        "columns": [
-          {
-            "heading": "FUEL ON THE FIRE",
-            "items": [
-              "Sarcastic eye rolls or raising your volume to match.",
-              "Bringing up five unrelated complaints from last month."
-            ]
-          },
-          {
-            "heading": "COOLING THE ROOM",
-            "items": [
-              "Drop your voice slightly lower than theirs.",
-              "Handle the tiny task cleanly, then ask for a real pause if voices are heated."
-            ]
-          }
-        ]
+        "type": "illustration",
+        "illustration_id": "ch04_spot05"
       },
       "reset_steps": [
         {
@@ -339,8 +306,8 @@
           "detail": "Speaking steadily and quietly makes it surprisingly hard for someone else to keep yelling."
         },
         {
-          "title": "Call a brief, respectful timeout when needed.",
-          "detail": "Stepping away for fifteen minutes to cool down is mature communication, not disrespect."
+          "title": "Step out cleanly even if they keep shouting.",
+          "detail": "If lowering your voice doesn't cool the kitchen down, say calmly, \"I'll rinse the bowl, and I'm taking fifteen minutes in my room so we don't yell,\" and walk away."
         }
       ],
       "bottom_block": {
@@ -360,8 +327,8 @@
       { "crisis": "\"Always on that phone!\"", "move": "Subtext: I only saw this 10 seconds. Fix: Share what you finished first." },
       { "crisis": "\"Be home by 9:30.\"", "move": "Subtext: Late driving worries me. Fix: Bring exact rides + check-in early." },
       { "crisis": "\"What's your major?\"", "move": "Subtext: I want to connect. Fix: Share one current interest and flip it back." },
-      { "crisis": "Instant lecture mode", "move": "Subtext: I hate seeing you upset. Fix: Say \"Vent mode, no advice yet.\"" },
-      { "crisis": "Nosy holiday relative", "move": "Subtext: Clumsy small talk. Fix: Boring answer + immediate topic redirect." }
+      { "crisis": "Sudden lecture mode", "move": "Subtext: I hate seeing you upset. Fix: Say \"Vent mode, no advice yet.\"" },
+      { "crisis": "Nosy holiday relative", "move": "Subtext: Clumsy small talk. Fix: Boring answer + quick topic redirect." }
     ],
     "desk_resets_title": "2. THREE HABITS THAT EARN FASTER INDEPENDENCE",
     "desk_resets": [

@@ -6,7 +6,7 @@
   "subtitle": "The Screenshot Sent to the Wrong Chat",
   "running_header": "CH. 02 · FRIENDSHIPS & GROUP CHATS",
   "opener_illustration_id": "ch02_opener",
-  "opener_hook": "Teenage friendships are one of the best parts of high school, right up until a three-word text lands weird, a group chat goes dead silent, or everyone suddenly plans a weekend without checking your calendar. Here is how to handle social static with real boundaries and zero spiraling.",
+  "opener_hook": "Teenage friendships are one of the best parts of high school, right up until a three-word text lands weird, a group chat goes dead silent, or everyone plans a weekend without checking your calendar. Here is how to handle social static with real boundaries and zero spiraling.",
   "laws": [
     {
       "number": 8,
@@ -14,7 +14,7 @@
       "category": "GROUP CHATS",
       "headline": "A Group Chat That Goes Quiet Right After Your Message Wasn't Plotting Against You.",
       "scene": [
-        "The chat was flying at forty messages a minute. Memes, voice notes, weekend logistics, pure chaos. You finally jump in with a funny observation or a quick question, hit send, and instantly trigger an eerie digital silence. Ten minutes pass. Then forty. Your phone sits on your comforter like a brick.",
+        "The chat was flying at forty messages a minute. Memes, voice notes, weekend logistics, pure chaos. You finally jump in with a funny observation or a quick question, hit send, and trigger an eerie digital silence. Ten minutes pass. Then forty. Your phone sits on your comforter like a brick.",
         "By minute forty-five, your brain has already drafted an entire conspiracy theory: they opened a secret side chat without you, your joke was deeply unfunny, and Monday lunch is going to be glacial."
       ],
       "brain_check": {
@@ -43,7 +43,7 @@
         "type": "script",
         "label": "IF YOU ACTUALLY NEEDED AN ANSWER",
         "lines": [
-          "\"Hey, circling back on Saturday so I can tell my mom about a ride. Are we still thinking 4:00?\""
+          "\"Hey, are we still on for 4:00 Saturday? My mom's asking about rides.\""
         ]
       }
     },
@@ -61,26 +61,8 @@
         "body": "When we feel caught in a social slip, acute shame pushes us toward absurd cover stories. Social psychology research on trust repair is clear: clumsy lies damage friendships far worse than the original mistake, while brief, direct ownership restores respect surprisingly fast."
       },
       "recto_anchor": {
-        "type": "card",
-        "title": "CLEAN DAMAGE CONTROL VS. MAKING IT WORSE",
-        "columns": [
-          {
-            "heading": "WHAT MAKES IT WORSE",
-            "items": [
-              "Blaming a hacked phone or a mystery sibling.",
-              "Sending seven frantic paragraphs of over-explaining.",
-              "Going totally silent and pretending nothing happened."
-            ]
-          },
-          {
-            "heading": "WHAT SAVES YOUR DIGNITY",
-            "items": [
-              "Own the slip honestly in two calm sentences.",
-              "State what you were actually feeling without cruelty.",
-              "Give the other person space to react like a human."
-            ]
-          }
-        ]
+        "type": "illustration",
+        "illustration_id": "ch02_spot04"
       },
       "reset_steps": [
         {
@@ -88,19 +70,19 @@
           "detail": "Everybody knows the \"my little brother took my phone\" excuse is fiction. Skipping the lie protects your credibility."
         },
         {
-          "title": "Address the real issue cleanly.",
-          "detail": "If you were venting because something bothered you, say so gently instead of hiding behind the screenshot."
+          "title": "Address the real issue cleanly, then use the 2-second rule.",
+          "detail": "If you were venting because something bothered you, say so honestly. From now on, check the top contact name before sending any screenshot."
         },
         {
-          "title": "Adopt the permanent two-second rule.",
-          "detail": "From now on, read the contact name at the top of the screen out loud in your head before sending any photo or voice note."
+          "title": "Give them space if they stay mad anyway.",
+          "detail": "Even a clean apology doesn't erase hurt in five minutes. If they go quiet or need a couple days, let them cool off instead of spamming more texts."
         }
       ],
       "bottom_block": {
         "type": "script",
         "label": "TEXT THIS IF IT ACTUALLY SENT",
         "lines": [
-          "\"Well, that was clearly meant for someone else, and I'm really sorry. I was confused about what happened earlier and venting instead of just asking you directly. Can we talk for a minute?\""
+          "\"Okay, that was obviously meant for someone else, and I'm really sorry. I was confused about earlier and venting instead of just asking you. Can we talk for a minute?\""
         ]
       }
     },
@@ -111,7 +93,7 @@
       "headline": "Finding Out Your Friends Hung Out Without You Hits Like a Plot Betrayal.",
       "scene": [
         "You are casually tapping through stories on a Friday night in oversized sweats when a group photo pops up: three of your friends smiling over iced drinks at the exact spot you always go together. Nobody mentioned it in the main chat. Nobody texted you to see if you were free.",
-        "Instantly, your chest tightens and a heavy, lonely static floods the room. Even if you honestly had homework and might have stayed home anyway, not being asked stings in a deeply specific, miserable way."
+        "Your chest tightens, and a heavy, lonely static fills the room. Even if you honestly had homework and might have stayed home anyway, not being asked stings in a deeply specific, miserable way."
       ],
       "brain_check": {
         "concept": "REJECTION SENSITIVITY & CHECKING THE FACTS",
@@ -141,7 +123,7 @@
       },
       "reset_steps": [
         {
-          "title": "Close the app immediately.",
+          "title": "Close the app right away.",
           "detail": "Rewatching the story four times to inspect who sat next to whom only pours salt directly onto the sting."
         },
         {
@@ -149,8 +131,8 @@
           "detail": "Look at the whole month, not one Friday photo. Have these friends been genuinely warm to you overall, or is exclusion becoming a habit?"
         },
         {
-          "title": "Ask directly instead of posting a vague sub-tweet.",
-          "detail": "If it's a close friend and the pattern keeps repeating, one calm, honest conversation beats weeks of silent resentment."
+          "title": "Ask calmly, and believe their reaction.",
+          "detail": "Skip vague sub-tweets. If you ask a close friend directly and they brush you off or keep leaving you out, believe the pattern and invest in friends who want you there."
         }
       ],
       "bottom_block": {
@@ -168,11 +150,11 @@
       "headline": "The Moment You Finally Say No, Someone Acts Like You're Being \"Dramatic.\"",
       "scene": [
         "For months, you have been the dependable friend: the one who always agrees to the last-minute ride, lends out her favorite sweater, stays up on FaceTime until midnight listening to someone else's crisis, and reshuffles her Sunday plans whenever asked. Then one tired Friday, you politely say you need a quiet night at home.",
-        "Instead of \"totally get it, rest up,\" you get a frosty \"wow, okay\" or a guilt-trip about how you never make time anymore. Suddenly you feel guilty for needing basic sleep."
+        "Instead of \"totally get it, rest up,\" you get a frosty \"wow, okay\" or a guilt-trip about how you never make time anymore. Out of nowhere, you feel guilty for needing basic sleep."
       ],
       "brain_check": {
         "concept": "EXTINCTION BURST IN RELATIONSHIPS",
-        "body": "When people grow accustomed to you always saying yes, your first firm no disrupts their expectation. Behavioral psychologists call the sudden pushback an extinction burst: people temporarily turn up the guilt to see if you will cave back into the old habit. Staying warm and steady teaches them your boundary is real."
+        "body": "When people grow accustomed to you always saying yes, your first firm no disrupts their expectation. Behavioral psychologists call the pushback an extinction burst: people temporarily turn up the guilt to see if you will cave back into the old habit. Staying warm and steady teaches them your boundary is real."
       },
       "recto_anchor": {
         "type": "illustration",
@@ -188,15 +170,15 @@
           "detail": "Your friend is allowed to be briefly bummed you can't come, and you are still allowed to stay home."
         },
         {
-          "title": "Offer an alternative only if you genuinely want to.",
-          "detail": "Suggesting coffee next week shows warmth without surrendering tonight's boundary."
+          "title": "Hold your ground if they keep guilt-tripping.",
+          "detail": "Suggest next week only if you genuinely want to. If they stay cold after a polite no, don't cave; real friends adjust once they see your no actually means no."
         }
       ],
       "bottom_block": {
         "type": "script",
         "label": "TEXT THIS CLEAN BOUNDARY",
         "lines": [
-          "\"I'm completely wiped from this week and staying in tonight to recharge. Have fun, and let's grab food next week.\""
+          "\"I'm dead tired from this week, so I'm staying in tonight. Have fun though, let's grab food next week.\""
         ]
       }
     },
@@ -214,26 +196,8 @@
         "body": "Sunk cost thinking tricks us into holding onto something purely because of the years we already invested, even when it no longer fits who we are becoming. Between thirteen and seventeen, values and identities evolve fast. Outgrowing a friendship isn't a moral failure; it is normal human development."
       },
       "recto_anchor": {
-        "type": "card",
-        "title": "HEALTHY DRIFT VS. UNNECESSARY DRAMA",
-        "columns": [
-          {
-            "heading": "YOU DON'T HAVE TO",
-            "items": [
-              "Manufacture a big fight to justify needing space.",
-              "Trash-talk old memories to prove you moved on.",
-              "Force weekly hangouts out of pure obligation."
-            ]
-          },
-          {
-            "heading": "YOU ARE ALLOWED TO",
-            "items": [
-              "Shift a close friend gently into an outer circle.",
-              "Stay polite, warm, and thankful for what you shared.",
-              "Invest energy in people who fit who you are today."
-            ]
-          }
-        ]
+        "type": "illustration",
+        "illustration_id": "ch02_spot05"
       },
       "reset_steps": [
         {
@@ -246,7 +210,7 @@
         },
         {
           "title": "Keep the memories without locking yourself in the past.",
-          "detail": "A chapter can be wonderful and still be finished."
+          "detail": "A chapter can be wonderful and still be finished. You're allowed to shift someone into an outer circle without drama."
         }
       ],
       "bottom_block": {
@@ -280,7 +244,7 @@
         },
         {
           "title": "Use light humor if it keeps happening.",
-          "detail": "A breezy joke immediately snaps oblivious friends awake without sounding salty or needy."
+          "detail": "A breezy joke snaps oblivious friends awake fast without sounding salty or needy."
         },
         {
           "title": "Notice who naturally turns around to include you.",
@@ -291,7 +255,7 @@
         "type": "script",
         "label": "SAY THIS LIGHTLY",
         "lines": [
-          "\"Hold on, I'm losing my official curb-walking balance back here. Tell me the rest of that story when we hit the corner.\""
+          "\"Wait up, I'm stuck walking on the grass back here. Hold that story till we get past this bush.\""
         ]
       }
     },
@@ -309,46 +273,28 @@
         "body": "Psychiatrist Stephen Karpman mapped how conflicts trap people into three rotating roles: Victim, Persecutor, and Rescuer. When you volunteer as the Rescuer for two friends who refuse to speak directly, the triangle almost always flips and leaves the Rescuer holding the blame."
       },
       "recto_anchor": {
-        "type": "card",
-        "title": "LISTENING VS. PLAYING MESSENGER",
-        "columns": [
-          {
-            "heading": "THE RESCUER TRAP",
-            "items": [
-              "Repeating what one friend said to the other.",
-              "Taking sides while emotions are still nuclear.",
-              "Treating someone else's conflict as your assignment."
-            ]
-          },
-          {
-            "heading": "THE STEADY FRIEND",
-            "items": [
-              "Validate feelings without trashing the absent friend.",
-              "Refuse to carry messages back and forth.",
-              "Encourage them kindly to talk straight to each other."
-            ]
-          }
-        ]
+        "type": "illustration",
+        "illustration_id": "ch02_spot06"
       },
       "reset_steps": [
         {
           "title": "Listen with empathy, then decline the messenger badge.",
-          "detail": "You can say \"that sounds really frustrating\" without agreeing to negotiate peace treaties by text."
+          "detail": "You can say \"ugh, that really sucks\" without agreeing to carry messages back and forth by text."
         },
         {
           "title": "Never say anything in a vent session you wouldn't repeat calmly.",
           "detail": "Screenshots live forever. Keep your own words clean even when someone else is venting hot."
         },
         {
-          "title": "Step out of the triangle early.",
-          "detail": "Hand the responsibility back to the two people actually involved in the disagreement."
+          "title": "Step out early, even if one friend gets annoyed.",
+          "detail": "Hand the problem back to the two people fighting. If someone pouts because you won't take sides, repeat your line once; refusing to gossip still protects your peace."
         }
       ],
       "bottom_block": {
         "type": "script",
         "label": "SAY THIS TO STAY OUT OF THE MIDDLE",
         "lines": [
-          "\"I hear why you're upset, and I care about both of you too much to get in the middle. I really think you two need to hash this out directly.\""
+          "\"Ugh, that really sucks, I'm sorry. I'm close with both of you though, so I can't get in the middle of this one. You two should really talk directly.\""
         ]
       }
     }

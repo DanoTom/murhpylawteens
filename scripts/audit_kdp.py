@@ -46,8 +46,10 @@ def main() -> int:
     if n_pages != args.expected_pages:
         errors.append(f"Page count mismatch: expected {args.expected_pages}, got {n_pages}")
 
-    # 2. Per-page geometry, blanks, margin safety, placeholders & image DPI
+    # 2. Per-page geometry, blanks, margin safety, placeholders, em-dashes & image DPI
     placeholder_pages: list[int] = []
+    em_dash_pages: list[int] = []
+    em_dash_total = 0
     unembedded_fonts: set[str] = set()
     embedded_fonts: set[str] = set()
     embedded_image_count = 0
@@ -63,6 +65,13 @@ def main() -> int:
 
         text = page.get_text("text").strip()
         images = page.get_images(full=True)
+
+        # Em-dash hygiene audit
+        em_cnt = text.count("\u2014")
+        if em_cnt > 0:
+            em_dash_total += em_cnt
+            em_dash_pages.append(pno)
+            errors.append(f"p.{pno}: Found {em_cnt} em-dash(es) (—) — zero em-dashes required!")
 
         # Blank page check
         if not text and not images:
@@ -164,7 +173,8 @@ def main() -> int:
     print(f"  Pages            : {n_pages} (expected {args.expected_pages})")
     print(f"  Trim Size        : 6.00 x 9.00 in (432 x 648 pt)")
     print(f"  Embedded Fonts   : {len(embedded_fonts)} ({', '.join(sorted(embedded_fonts))})")
-    print(f"  Live Images      : {embedded_image_count} | Placeholder Pages: {placeholder_pages}")
+    print(f"  Live Images      : {embedded_image_count} | Placeholder Pages: {len(placeholder_pages)} {placeholder_pages}")
+    print(f"  Em-dashes        : {em_dash_total} (pages: {em_dash_pages})")
     print(f"  Warnings         : {len(warnings)}")
     for w in warnings:
         print(f"    [WARN] {w}")

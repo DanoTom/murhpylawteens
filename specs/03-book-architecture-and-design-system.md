@@ -56,9 +56,9 @@
 | **14–15** | L + R | **Law 02:** The Teacher Only Calls on You the Exact Second You Stop Listening | *(Typographic Reality Card)* |
 | **16–17** | L + R | **Law 03:** In Every Group Project, One Person Does 80% of the Work (and It's Usually You) | *(Typographic Script Focus)* |
 | **18–19** | L + R | **Law 04:** Your Stomach Will Wait for the Dead Silence of a Standardized Test to Roar | `ch01_spot02.png` (p. 19) |
-| **20–21** | L + R | **Law 05:** The Slide Deck That Worked Perfectly at Home Will Freeze in Front of 28 People | *(Typographic Recovery Card)* |
+| **20–21** | L + R | **Law 05:** The Slide Deck That Worked Perfectly at Home Will Freeze in Front of 28 People | `ch01_spot04.png` (p. 21) |
 | **22–23** | L + R | **Law 06:** The One Concept You Skipped Studying Will Be Worth 40% of the Exam | `ch01_spot03.png` (p. 23) |
-| **24–25** | L + R | **Law 07:** You Will Accidentally Call a Teacher "Mom" at Least Once Before Graduation | *(Tactile Micro-Prompt)* |
+| **24–25** | L + R | **Law 07:** You Will Accidentally Call a Teacher "Mom" at Least Once Before Graduation | `ch01_spot05.png` (p. 25) |
 | **26** | L | **Chapter 1 Reset Lab:** *The Classroom Disaster Triage Card* (Interactive Checklist & 10-Sec Scripts) | — |
 
 #### Chapter 2: Friendships, Group Chats & Social Static (pp. 27–42 — 16 Pages)
@@ -66,12 +66,12 @@
 | :-: | :-: | :--- | :--- |
 | **27** | R | **Chapter 2 Opener:** *Friendships, Group Chats & Social Static — The Screenshot Sent to the Wrong Chat* | `ch02_opener.png` |
 | **28–29** | L + R | **Law 08:** A Group Chat That Goes Quiet Right After Your Message Wasn't Plotting Against You | `ch02_spot01.png` (p. 29) |
-| **30–31** | L + R | **Law 09:** The Screenshot You Meant for Your Best Friend Hovers One Millimeter from Its Subject | *(Typographic Damage Control)* |
+| **30–31** | L + R | **Law 09:** The Screenshot You Meant for Your Best Friend Hovers One Millimeter from Its Subject | `ch02_spot04.png` (p. 31) |
 | **32–33** | L + R | **Law 10:** Finding Out Your Friends Hung Out Without You Hits Like a Plot Betrayal | *(DBT Fact-Check Card)* |
 | **34–35** | L + R | **Law 11:** The Moment You Finally Say No, Someone Acts Like You're Being "Dramatic" | `ch02_spot02.png` (p. 35) |
-| **36–37** | L + R | **Law 12:** Outgrowing a Childhood Best Friend Happens Quietly—Until One Weekend Makes It Loud | *(Tactile Micro-Prompt)* |
+| **36–37** | L + R | **Law 12:** Outgrowing a Childhood Best Friend Happens Quietly, Until One Weekend Makes It Loud | `ch02_spot05.png` (p. 37) |
 | **38–39** | L + R | **Law 13:** Being the Third Wheel on a Sidewalk Automatically Turns You Into the Curb Walker | `ch02_spot03.png` (p. 39) |
-| **40–41** | L + R | **Law 14:** Trying to Fix Everyone Else's Drama Always Makes You the Villain by Friday | *(Drama Triangle Card)* |
+| **40–41** | L + R | **Law 14:** Trying to Fix Everyone Else's Drama Always Makes You the Villain by Friday | `ch02_spot06.png` (p. 41) |
 | **42** | L | **Chapter 2 Reset Lab:** *The Group Chat & Friendship Boundary Matrix* | — |
 
 #### Chapter 3: Crushes, Awkwardness & Hallway Physics (pp. 43–58 — 16 Pages)
@@ -79,12 +79,12 @@
 | :-: | :-: | :--- | :--- |
 | **43** | R | **Chapter 3 Opener:** *Crushes, Awkwardness & Hallway Physics — The Phantom Wave & Other Gravity Failures* | `ch03_opener.png` |
 | **44–45** | L + R | **Law 15:** You Will Enthusiastically Wave Back at Someone Waving at the Person Behind You | `ch03_spot01.png` (p. 45) |
-| **46–47** | L + R | **Law 16:** Gravity Doubles in Strength the Exact Second Your Crush Enters Your Field of Vision | *(Typographic Reality Card)* |
-| **48–49** | L + R | **Law 17:** You Will Reply "You Too!" When the Waiter Says "Enjoy Your Meal" | *(Autopilot Reset Card)* |
+| **46–47** | L + R | **Law 16:** Gravity Doubles in Strength the Exact Second Your Crush Enters Your Field of Vision | `ch03_spot04.png` (p. 47) |
+| **48–49** | L + R | **Law 17:** You Will Reply "You Too!" When the Waiter Says "Enjoy Your Meal" | `ch03_spot05.png` (p. 49) |
 | **50–51** | L + R | **Law 18:** Forgetting Someone's Name Happens 1.4 Seconds After They Say It | `ch03_spot02.png` (p. 51) |
 | **52–53** | L + R | **Law 19:** The More You Rehearse a "Casual" Text, the More It Reads Like a Business Email | *(Before/After Text Card)* |
 | **54–55** | L + R | **Law 20:** Mixed Signals Are Almost Always a Clear Signal You Just Don't Like | `ch03_spot03.png` (p. 55) |
-| **56–57** | L + R | **Law 21:** Laughing at a Joke You Didn't Hear Guarantees It Was Actually a Serious Question | *(Tactile Micro-Prompt)* |
+| **56–57** | L + R | **Law 21:** Laughing at a Joke You Didn't Hear Guarantees It Was Actually a Serious Question | `ch03_spot06.png` (p. 57) |
 | **58** | L | **Chapter 3 Reset Lab:** *The 10-Second Awkwardness Recovery Card* | — |
 
 #### Chapter 4: Family, Curfews & Household Drama (pp. 59–74 — 16 Pages)
@@ -93,11 +93,11 @@
 | **59** | R | **Chapter 4 Opener:** *Family, Curfews & Household Drama — Mom Walks In the Exact Second You Sit Down* | `ch04_opener.png` |
 | **60–61** | L + R | **Law 22:** A Parent Only Walks Into Your Room During the Exact Four Minutes You Aren't Studying | `ch04_spot01.png` (p. 61) |
 | **62–63** | L + R | **Law 23:** The One Night Everyone Else's Curfew Is Midnight, Yours Is 9:30 P.M. | *(DEAR MAN Pitch Card)* |
-| **64–65** | L + R | **Law 24:** Dinner-Table Questions About Your Future Always Arrive When Your Mouth Is Full | *(Typographic Pivot Card)* |
-| **66–67** | L + R | **Law 25:** Being Compared to a Sibling or Cousin Instantly Erases Every Good Thing You Did | `ch04_spot02.png` (p. 67) |
-| **68–69** | L + R | **Law 26:** When You Finally Want to Vent Without Advice, Your Parent Switches Into Lecture Mode | *(Script Opener Card)* |
+| **64–65** | L + R | **Law 24:** Dinner-Table Questions About Your Future Always Arrive When Your Mouth Is Full | `ch04_spot04.png` (p. 65) |
+| **66–67** | L + R | **Law 25:** Being Compared to a Sibling or Cousin Erases Every Good Thing You Just Did | `ch04_spot02.png` (p. 67) |
+| **68–69** | L + R | **Law 26:** When You Finally Want to Vent Without Advice, Your Parent Switches Into Lecture Mode | *(Vent vs. Advice Card)* |
 | **70–71** | L + R | **Law 27:** Holiday Gatherings Come With Unsolicited Commentary on Your Grades, Face, or Dating Life | `ch04_spot03.png` (p. 71) |
-| **72–73** | L + R | **Law 28:** An Argument Starting Over a Dirty Dish in the Sink Is Never Actually About the Dish | *(Tactile Micro-Prompt)* |
+| **72–73** | L + R | **Law 28:** An Argument Starting Over a Dirty Dish in the Sink Is Never Actually About the Dish | `ch04_spot05.png` (p. 73) |
 | **74** | L | **Chapter 4 Reset Lab:** *The Parent-Translation Phrasebook* | — |
 
 #### Chapter 5: Phones, Social Media & Digital Chaos (pp. 75–90 — 16 Pages)
@@ -105,12 +105,12 @@
 | :-: | :-: | :--- | :--- |
 | **75** | R | **Chapter 5 Opener:** *Phones, Social Media & Digital Chaos — The Accidental 3 A.M. Like from 2023* | `ch05_opener.png` |
 | **76–77** | L + R | **Law 29:** Your Thumb Will Double-Tap a Three-Year-Old Photo While Deep-Scrolling Someone's Profile | `ch05_spot01.png` (p. 77) |
-| **78–79** | L + R | **Law 30:** Your Phone Holds at 4% for Two Hours—Then Dies the Second You Need a Ride | *(Offline Backup Checklist)* |
-| **80–81** | L + R | **Law 31:** Opening the Front-Facing Camera by Accident Never Catches Your Good Angle | *(Lens-Distortion Fact Card)* |
+| **78–79** | L + R | **Law 30:** Your Phone Holds at 4% for Two Hours, Then Dies the Second You Need a Ride | `ch05_spot04.png` (p. 79) |
+| **80–81** | L + R | **Law 31:** Opening the Front-Facing Camera by Accident Never Catches Your Good Angle | `ch05_spot05.png` (p. 81) |
 | **82–83** | L + R | **Law 32:** Being Left on "Read" Turns Five Minutes Into a Full Courtroom Trial Inside Your Head | `ch05_spot02.png` (p. 83) |
 | **84–85** | L + R | **Law 33:** The Algorithm Serves a "Perfect Morning Routine" on the Exact Day You Can Barely Get Up | *(Algorithm Reality Check)* |
 | **86–87** | L + R | **Law 34:** Posting Something You Loved Triggers an Immediate Urge to Delete Everything | `ch05_spot03.png` (p. 87) |
-| **88–89** | L + R | **Law 35:** The Three Typing Dots Will Appear, Disappear, and Vanish Forever | *(Tactile Micro-Prompt)* |
+| **88–89** | L + R | **Law 35:** The Three Typing Dots Will Appear, Disappear, and Vanish Forever | `ch05_spot06.png` (p. 89) |
 | **90** | L | **Chapter 5 Reset Lab:** *The Digital Spiral Circuit Breaker* | — |
 
 #### Chapter 6: Bodies, Periods, Outfits & Bad Hair Days (pp. 91–106 — 16 Pages)
@@ -118,8 +118,8 @@
 | :-: | :-: | :--- | :--- |
 | **91** | R | **Chapter 6 Opener:** *Bodies, Periods, Outfits & Bad Hair Days — White Jeans Guarantee a Plot Twist* | `ch06_opener.png` |
 | **92–93** | L + R | **Law 36:** Your Period Will Arrive Two Days Early Exclusively When You Wear Light-Colored Pants | `ch06_spot01.png` (p. 93) |
-| **94–95** | L + R | **Law 37:** A Massive Pimple Spawns in the Exact Center of Your Forehead Before Picture Day | *(Zoom-Out Reality Card)* |
-| **96–97** | L + R | **Law 38:** The Outfit That Felt Iconic in Your Mirror Will Betray You by Second Period | *(Sensory Comfort Audit)* |
+| **94–95** | L + R | **Law 37:** A Massive Pimple Spawns in the Exact Center of Your Forehead Before Picture Day | `ch06_spot04.png` (p. 95) |
+| **96–97** | L + R | **Law 38:** The Outfit That Felt Iconic in Your Mirror Will Betray You by Second Period | `ch06_spot05.png` (p. 97) |
 | **98–99** | L + R | **Law 39:** Your Hair Looks Like a Shampoo Commercial Exclusively When You Never Leave Home | `ch06_spot02.png` (p. 99) |
 | **100–101** | L + R | **Law 40:** Spinach, Mascara, or an Untucked Tag Survives Six Hours Before Anyone Tells You | *(5-Second Kindness Rule)* |
 | **102–103** | L + R | **Law 41:** A Wardrobe Malfunction Always Happens Maximum Distance from Your Locker | `ch06_spot03.png` (p. 103) |
@@ -131,13 +131,13 @@
 | :-: | :-: | :--- | :--- |
 | **107** | R | **Chapter 7 Opener:** *Overthinking, Panic & 2 A.M. Brain Spirals — Your Brain Remembers 2021 at Midnight* | `ch07_opener.png` |
 | **108–109** | L + R | **Law 43:** The Second Your Head Hits the Pillow, Your Brain Replays Something from Seventh Grade | `ch07_spot01.png` (p. 109) |
-| **110–111** | L + R | **Law 44:** Telling Yourself "Just Calm Down" Instantly Makes Your Heart Beat Twice as Fast | *(Bottom-Up Body Reset)* |
-| **112–113** | L + R | **Law 45:** One Minor Mistake on Tuesday Morning Convinces You the Entire Week Is Ruined | *(Clock-Reset Card)* |
+| **110–111** | L + R | **Law 44:** Telling Yourself "Just Calm Down" Only Makes Your Heart Beat Twice as Fast | `ch07_spot04.png` (p. 111) |
+| **112–113** | L + R | **Law 45:** One Minor Mistake on Monday Morning Convinces You the Entire Week Is Ruined | *(Four-Quarter Day Card)* |
 | **114–115** | L + R | **Law 46:** Procrastination Gets Worse the More You Care About Doing Something Well | `ch07_spot02.png` (p. 115) |
-| **116–117** | L + R | **Law 47:** You Will Cry Over a Dropped Fork After Holding It Together Through Three Real Crises | *(Overflow Valve Card)* |
-| **118–119** | L + R | **Law 48:** Everyone Else Looks Like They Received a Life Manual You Never Got | *(Pluralistic Ignorance Card)* |
+| **116–117** | L + R | **Law 47:** You Will Cry Over a Dropped Fork After Holding It Together Through Three Real Crises | `ch07_spot05.png` (p. 117) |
+| **118–119** | L + R | **Law 48:** Everyone Else Looks Like They Received a Life Manual You Never Got | `ch07_spot06.png` (p. 119) |
 | **120–121** | L + R | **Law 49:** The Disaster You Rehearsed for Three Days Will Take Ninety Seconds in Real Life | `ch07_spot03.png` (p. 121) |
-| **122–123** | L + R | **Law 50:** Bad Days Never Show Up One Thing at a Time—They Stack Like Falling Dominoes | *(Tiny Anchor Prompt)* |
+| **122–123** | L + R | **Law 50:** Bad Days Never Show Up One Thing at a Time; They Stack Like Falling Dominoes | `ch07_spot07.png` (p. 123) |
 | **124** | L | **Chapter 7 Reset Lab:** *The 2 A.M. Brain Dump & Reality Anchor* | — |
 
 ### 2.3 Back Matter — The Pocket Emergency Toolkit & Index (Pages 125–136 — 12 Pages)
@@ -222,8 +222,8 @@ Every component uses **pure typography, CSS borders, rules, and external high-re
      - **`.brain-check-box`**: Left `2.25pt solid #000000` accent rule, `Plus Jakarta Sans` uppercase kicker (`THE BRAIN CHECK · SPOTLIGHT EFFECT`), ~85 words of clear behavioral science.
    - **`.law-recto` (Right Page):**
      - **Top Visual Anchor Zone (`2.40 in` height budget):**
-       - *On the 21 illustrated spreads:* Locked `3.60 × 2.40 in` **`.art-slot--spot`** centering the external B&W ink PNG.
-       - *On the 29 alternating spreads:* A crisp, spacious **Typographic Anchor Card** (`.reality-card` — e.g., *"WHAT YOUR BRAIN SAYS vs. WHAT ACTUALLY HAPPENED"* two-column comparison table, OR *"BEFORE / AFTER TEXT"* comparison card, OR *"THE 10-SECOND FACT CHECK"* box) — giving rhythmic spread-to-spread visual variety without repetitive walls of text!
+       - *On the 40 illustrated spreads (80% of Laws):* Locked `3.60 × 2.40 in` **`.art-slot--spot`** centering the external B&W ink PNG.
+       - *On the 10 high-value comparative spreads:* A crisp, spacious **Typographic Anchor Card** (`.reality-card` — e.g., *"WHAT YOUR BRAIN SAYS vs. WHAT ACTUALLY HAPPENED"* two-column comparison table, OR *"BEFORE / AFTER TEXT"* comparison card, OR *"THE 10-SECOND FACT CHECK"* box) — giving rhythmic spread-to-spread visual variety without repetitive walls of text!
      - **`.reset-block` (`THE PLOT-TWIST RESET`):** 3 numbered steps (`01`, `02`, `03` set in bold `IBM Plex Mono` in a clean left gutter column with tight actionable prose on the right).
      - **`.script-card` (`SAY THIS` / `TEXT THIS` / `YOUR TURN`):** Clean bordered card (`0.75pt solid #000000`, subtle `#F4F4F4` tint, crisp monospace label tab on top border) containing either a ready-to-use zero-cringe spoken/text script OR 2–3 dotted writing lines (`border-bottom: 0.75pt dotted #555555; height: 20pt;`) for tactile interaction.
 3. **`.reset-lab`** *(Final Verso Page of Each Chapter)*
@@ -252,7 +252,7 @@ murhpylawteens/
 │   └── 03-book-architecture-and-design-system.md
 ├── data/
 │   ├── book-meta.json               # Title, subtitle, author, ISBN, copyright, front/back text
-│   ├── illustrations-manifest.json  # Single source of truth for all 34 external art assets
+│   ├── illustrations-manifest.json  # Single source of truth for all 53 book art assets (+ Asset 0)
 │   └── chapters/
 │       ├── ch01.json ... ch07.json  # Structured manuscript JSON (strict word budgets per field)
 │       └── toolkit.json             # Part II Emergency Toolkit, 18 scripts, helplines, index
@@ -289,7 +289,7 @@ To guarantee that replacing placeholders with final external illustrations **NEV
      - Required print & pixel spec (`4.20 × 3.50 in · 1260 × 1050 px @ 300 DPI`)
      - One-line scene cue (`Protagonist at midnight desk staring at frozen laptop spinner`)
    - **If `/assets/illustrations/<filename>` EXISTS (Production Mode):** Renders `<img src="../assets/illustrations/{{ asset.filename }}" class="art-img">` inside the **EXACT SAME locked `width × height` container** with `object-fit: contain; display: block; margin: 0 auto;`.
-3. Because both states occupy the **identical physical height to the hundredth of an inch**, swapping in all 32 interior illustrations requires **zero CSS tweaking and causes zero pagination drift**.
+3. Because both states occupy the **identical physical height to the hundredth of an inch**, swapping in all 51 interior illustrations requires **zero CSS tweaking and causes zero pagination drift**.
 
 ### 5.4 Manuscript Strict Word-Budget Guardrails (Enforced by `build.py`)
 To guarantee every single Law spread fits comfortably on **exactly 2 pages (Verso + Recto)** with luxurious ~28–35% breathing room and zero 3rd-page spillovers:
