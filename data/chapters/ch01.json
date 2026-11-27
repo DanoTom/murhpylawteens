@@ -1,0 +1,375 @@
+{
+  "chapter_number": 1,
+  "id": "ch01",
+  "kicker": "CHAPTER 01",
+  "title": "School, Deadlines & Classroom Disasters",
+  "subtitle": "The Wi-Fi Only Dies at 11:58 P.M.",
+  "running_header": "CH. 01 · SCHOOL & DEADLINES",
+  "opener_illustration_id": "ch01_opener",
+  "opener_hook": "High school runs on rigid bells, fluorescent lights, and an uncanny rule of physics: technology, memory, and digestion will behave flawlessly right up until the exact moment thirty people are watching. Here is how to survive classroom chaos with your pulse—and your GPA—intact.",
+  "laws": [
+    {
+      "number": 1,
+      "badge": "LAW 01",
+      "category": "SCHOOL & DEADLINES",
+      "headline": "The Printer Only Runs Out of Ink Five Minutes Before First Period.",
+      "scene": [
+        "You actually finished the essay. You proofread the citations, fixed the spacing, and went to sleep feeling like a functioning adult. Then at 7:38 a.m., with your backpack already on one shoulder, you hit Print—and the machine starts wheezing like a haunted toaster before spitting out three faint gray stripes and flashing an error light for \"Cyan Low\" on a black-and-white document.",
+        "Suddenly your heart jumps into your throat. One piece of cheap plastic hardware makes an entire night of real work feel completely erased, and your brain leaps straight to failing the quarter."
+      ],
+      "brain_check": {
+        "concept": "ACUTE TUNNEL VISION",
+        "body": "When a surprise obstacle hits under a tight clock, your sympathetic nervous system dumps adrenaline into your bloodstream. Adrenaline sharpens focus on the threat—the jammed printer—while temporarily dimming creative problem-solving. Psychologists call this cognitive tunneling: you stop seeing backup options that are literally sitting three feet away."
+      },
+      "recto_anchor": {
+        "type": "illustration",
+        "illustration_id": "ch01_spot01"
+      },
+      "reset_steps": [
+        {
+          "title": "Stop wrestling the machine after two tries.",
+          "detail": "Hitting Print six more times never scares a printer into working; it just burns the five minutes you need for Plan B."
+        },
+        {
+          "title": "Create a timestamped proof immediately.",
+          "detail": "Email the finished PDF to your teacher right now from your phone or export it to your school portal so the completion timestamp is locked before the bell."
+        },
+        {
+          "title": "Use the five-minute library or office detour.",
+          "detail": "Walk straight to the school library or main desk before class and print a clean copy—or hand your teacher a calm one-sentence heads-up as you walk in."
+        }
+      ],
+      "bottom_block": {
+        "type": "script",
+        "label": "EMAIL OR SAY THIS",
+        "lines": [
+          "\"Hi Ms. Alvarez—my home printer died right before I left, so I emailed you the finished PDF at 7:42 a.m. to lock the timestamp. I'll print a hard copy at lunch and drop it in your box if you still want paper.\""
+        ]
+      }
+    },
+    {
+      "number": 2,
+      "badge": "LAW 02",
+      "category": "CLASSROOM CHAOS",
+      "headline": "The Teacher Only Calls on You the Exact Second You Stop Listening.",
+      "scene": [
+        "You paid close, heroic attention for thirty-seven straight minutes. You nodded during the slides. You highlighted two dates. Then your eyes drifted out the window for four seconds to watch a squirrel sprint across the parking lot—and your teacher says your full government name into the quiet room.",
+        "Every classmate swivels slightly toward your desk. You have zero idea whether the question was about the Treaty of Versailles, page 142, or what someone ate for breakfast. The worst reflex is pretending you heard and guessing an answer that belongs to a completely different unit."
+      ],
+      "brain_check": {
+        "concept": "THE SPOTLIGHT EFFECT",
+        "body": "Social psychologist Thomas Gilovich found that people wildly overestimate how intensely others notice their slips—usually by roughly double. Your classmates aren't filing a permanent courtroom record of your blank stare; half of them are silently thanking the universe they weren't picked next."
+      },
+      "recto_anchor": {
+        "type": "card",
+        "title": "THE 4-SECOND FREEZE VS. CLEAN RECOVERY",
+        "columns": [
+          {
+            "heading": "PANIC REFLEX",
+            "items": [
+              "Mumble a random vocabulary word and hope it sticks.",
+              "Stare down at your notebook in dead silence until it gets weirder.",
+              "Replay the four seconds for the rest of the afternoon."
+            ]
+          },
+          {
+            "heading": "STEADY RECOVERY",
+            "items": [
+              "Own the miss in five calm words without over-apologizing.",
+              "Ask for a quick repeat so your brain has time to catch up.",
+              "Answer the piece you know—or pass cleanly and move on."
+            ]
+          }
+        ]
+      },
+      "reset_steps": [
+        {
+          "title": "Drop your shoulders and unfreeze your face.",
+          "detail": "A relaxed tone signals to the room that missing one sentence is totally ordinary—not a public emergency."
+        },
+        {
+          "title": "Buy four seconds with a direct reset line.",
+          "detail": "Teachers respect a clear, honest prompt far more than twenty seconds of awkward silence or a wild bluff."
+        },
+        {
+          "title": "Reconnect on the very next point.",
+          "detail": "Jot down the answer once it's shared. Within ninety seconds, every other student has already moved back to thinking about lunch."
+        }
+      ],
+      "bottom_block": {
+        "type": "script",
+        "label": "SAY THIS OUT LOUD",
+        "lines": [
+          "\"Sorry, I lost the last part of the question—could you repeat which paragraph we're looking at?\"",
+          "\"I'm blanking on the exact term, but I know it connects to [one related fact]—can someone jump in on the name?\""
+        ]
+      }
+    },
+    {
+      "number": 3,
+      "badge": "LAW 03",
+      "category": "GROUP PROJECTS",
+      "headline": "In Every Group Project, One Person Does 80% of the Work (and It's Usually You).",
+      "scene": [
+        "Day one looks promising. Everyone agrees on a shared doc, picks cute slide colors, and promises to finish their section by Wednesday night. By Thursday at 9:15 p.m., three slides are blank, one teammate hasn't opened the link since Monday, and another just left a single comment saying \"looks great!!\" under your six paragraphs.",
+        "If you care about your grade, you get trapped between two miserable options: stay up until 1:00 a.m. quietly absorbing everyone else's workload while simmering with resentment, or risk looking \"bossy\" by calling it out."
+      ],
+      "brain_check": {
+        "concept": "SOCIAL LOAFING & THE FAWN REFLEX",
+        "body": "Psychologists call the drop in individual effort inside a group social loafing: when accountability is vague, people unconsciously assume someone else will catch the ball. If you're wired to keep the peace (the fawn response), you step in silently to avoid conflict—which accidentally trains teammates to let you carry the whole grade."
+      },
+      "recto_anchor": {
+        "type": "card",
+        "title": "VAGUE NUDGE VS. CLEAN RECEIPT",
+        "columns": [
+          {
+            "heading": "WHAT DOESN'T WORK",
+            "items": [
+              "\"Hey guys!! Just checking in on the slides whenever you get a chance :)\"",
+              "Silently rewriting everyone's slides at midnight and stewing all Friday."
+            ]
+          },
+          {
+            "heading": "WHAT ACTUALLY WORKS",
+            "items": [
+              "Named tasks + clear deadlines + neutral tone (zero exclamation-mark guilt).",
+              "Built-in Google Docs revision history—facts speak louder than complaints."
+            ]
+          }
+        ]
+      },
+      "reset_steps": [
+        {
+          "title": "Assign names and clock times—never open-ended tasks.",
+          "detail": "\"Someone do slides 4–6\" dies on arrival. \"Maya: slides 1–3, Jordan: 4–6 by Thursday at 7 p.m.\" creates real visibility."
+        },
+        {
+          "title": "Set one calm cutoff boundary before midnight.",
+          "detail": "Send a neutral group check-in twenty-four hours before the deadline so nobody can claim they were blindsided."
+        },
+        {
+          "title": "Loop the teacher in factually—never dramatically.",
+          "detail": "If a teammate ghosts completely, share the edit history privately with your teacher before presentation day rather than venting afterward."
+        }
+      ],
+      "bottom_block": {
+        "type": "script",
+        "label": "TEXT THIS TO THE GROUP CHAT",
+        "lines": [
+          "\"Quick check-in: I wrapped slides 1–4. If everyone drops their parts in by 8:00 tonight I'll format the final deck; otherwise I'm submitting what's ready and noting who covered which slides.\""
+        ]
+      }
+    },
+    {
+      "number": 4,
+      "badge": "LAW 04",
+      "category": "TEST-DAY PHYSICS",
+      "headline": "Your Stomach Will Wait for the Dead Silence of a Standardized Test to Roar.",
+      "scene": [
+        "All morning in the noisy hallway? Totally quiet. During homeroom announcements? Silent as a monastery. The exact moment the proctor says \"You may begin,\" flips the timer, and twenty-nine pencils scratch across bubble sheets in a room so quiet you can hear fluorescent bulbs hum—your digestive tract delivers a low-frequency whale call loud enough to register on local seismographs.",
+        "Instantly your face catches fire. You press your forearm awkwardly across your ribcage, sit rigid as a statue, and spend the next three test questions convinced the entire row is mentally laughing at your internal organs."
+      ],
+      "brain_check": {
+        "concept": "THE ILLUSION OF TRANSPARENCY",
+        "body": "Research shows we assume our inner embarrassment leaks visibly onto our faces like neon ink. In reality, people sitting three feet away during a timed exam are overwhelmingly locked inside their own panic over Question 14. Even if someone heard a brief rumble, their brain files it under \"normal human stomach\" and deletes it in four seconds."
+      },
+      "recto_anchor": {
+        "type": "illustration",
+        "illustration_id": "ch01_spot02"
+      },
+      "reset_steps": [
+        {
+          "title": "Exhale slowly instead of clamping your core tight.",
+          "detail": "Tensing your abs traps air and practically guarantees an encore rumble thirty seconds later; a slow breath relaxes the muscles."
+        },
+        {
+          "title": "Skip the dramatic cover-up.",
+          "detail": "Fake coughing or furiously shuffling paper draws ten times more attention than simply keeping your eyes calmly on the test page."
+        },
+        {
+          "title": "Name it deadpan inside your own head.",
+          "detail": "Silently think, \"Cool, my organs are working,\" shift your posture slightly, and return your eyes straight to the next question."
+        }
+      ],
+      "bottom_block": {
+        "type": "prompt",
+        "label": "YOUR TURN · TEST-DAY INSURANCE",
+        "prompt_text": "What one quiet, zero-crinkle backup snack (granola bar, almonds, crackers) can you keep in your backpack before long morning exams?",
+        "lines": 2
+      }
+    },
+    {
+      "number": 5,
+      "badge": "LAW 05",
+      "category": "PRESENTATIONS",
+      "headline": "The Slide Deck That Worked Perfectly at Home Will Freeze in Front of 28 People.",
+      "scene": [
+        "You rehearsed every transition twice in your bedroom. Your embedded video loaded instantly. Then you step up beside the projector, click Next, and the screen turns pitch black—or worse, opens your deck in a bizarre default font that pushes half your bullet points right off the edge of the whiteboard while the spinning beach ball mocks you in silence.",
+        "Standing in front of a quiet class while tech malfunctions feels like stepping onto a stage in pajamas. Your instinct is to rush, mumble apologies at the laptop, and turn your back on the whole room."
+      ],
+      "brain_check": {
+        "concept": "CATASTROPHIZING VS. COMPETENT RECOVERY",
+        "body": "When public speaking glitches, your brain equates a technical snag with personal incompetence. Ironically, audience research shows the exact opposite: watching someone stay calm during a tech fail actually raises perceived confidence more than a flawless rehearsal, because poise under surprise looks unmistakably grown-up."
+      },
+      "recto_anchor": {
+        "type": "card",
+        "title": "TECH GLITCH SURVIVAL PROTOCOL",
+        "columns": [
+          {
+            "heading": "WHAT SINKS THE ROOM",
+            "items": [
+              "Turning your back to the class and frantically clicking the mouse.",
+              "Whispering \"I'm so sorry, this is terrible\" four times in a row."
+            ]
+          },
+          {
+            "heading": "WHAT MAKES YOU LOOK PRO",
+            "items": [
+              "Face the class, smile half an inch, and narrate the main point without the slide.",
+              "Keep a 3-bullet index card in your hand so you never rely 100% on Wi-Fi."
+            ]
+          }
+        ]
+      },
+      "reset_steps": [
+        {
+          "title": "Give the screen ten seconds—then pivot to your voice.",
+          "detail": "Never hold twenty-eight people hostage to a loading bar. Turn toward the room and start your opening point while the slide catches up."
+        },
+        {
+          "title": "Make one light, dry acknowledgment and drop it.",
+          "detail": "One relaxed sentence breaks the tension immediately and puts the audience quietly on your side."
+        },
+        {
+          "title": "Always export a static PDF backup before class.",
+          "detail": "Fonts never shift and videos never hang on a flat PDF—it takes ten seconds to save and rescues you every single semester."
+        }
+      ],
+      "bottom_block": {
+        "type": "script",
+        "label": "SAY THIS AT THE FRONT OF THE ROOM",
+        "lines": [
+          "\"Looks like the projector wanted a dramatic pause—while it catches up, here's the quick takeaway from this slide.\""
+        ]
+      }
+    },
+    {
+      "number": 6,
+      "badge": "LAW 06",
+      "category": "EXAMS & GRADES",
+      "headline": "The One Concept You Skipped Studying Will Be Worth 40% of the Exam.",
+      "scene": [
+        "You reviewed nine out of ten sections until you could recite them backward. At 10:45 p.m., exhausted, you glanced at one weird little side box on page 218 and thought, \"There is zero chance she puts an entire free-response essay on that.\" Next morning, you turn to Page 3 of the test—and there it sits, worth forty glorious points.",
+        "That cold stomach drop hits instantly. Worse than losing points on one question is what happens next: your brain declares the entire test ruined, floods with shame, and starts making careless mistakes on the nine topics you actually knew cold."
+      ],
+      "brain_check": {
+        "concept": "HINDSIGHT BIAS & THE SHAME SPIRAL",
+        "body": "The moment you see the surprise question, hindsight bias rewrites history and tells you, \"I should have known that would be on there!\" Self-criticism mid-exam burns working memory—the exact mental RAM you need to earn partial credit and nail the rest of the test."
+      },
+      "recto_anchor": {
+        "type": "illustration",
+        "illustration_id": "ch01_spot03"
+      },
+      "reset_steps": [
+        {
+          "title": "Skip the ambush question first and bank easy points.",
+          "detail": "Circle it, flip past it, and answer everything you know solidly first. Watching yourself answer questions well calms your nervous system."
+        },
+        {
+          "title": "Hunt for partial-credit scraps at the end.",
+          "detail": "Teachers grade on rubrics. Write down any adjacent concept, formula, or logical reasoning you do know—a blank box guarantees 0%, while smart partial work often saves half the credit."
+        },
+        {
+          "title": "Quarantine the grade from your identity.",
+          "detail": "One rough exam measures one Tuesday's study overlap—never your intelligence or your future."
+        }
+      ],
+      "bottom_block": {
+        "type": "prompt",
+        "label": "YOUR TURN · POST-TEST REALITY CHECK",
+        "prompt_text": "Write one thing that will still be completely fine a month from today, even if a tough test lands one letter grade lower than you hoped:",
+        "lines": 2
+      }
+    },
+    {
+      "number": 7,
+      "badge": "LAW 07",
+      "category": "CLASSROOM SLIPS",
+      "headline": "You Will Accidentally Call a Teacher \"Mom\" at Least Once Before Graduation.",
+      "scene": [
+        "You're tired. Your brain is running on lukewarm iced coffee and four hours of sleep. Your English teacher hands back your outline with a helpful note, and before your conscious mind can intercept your mouth, out floats a crystal-clear, affectionate, \"Thanks, Mom!\"—directly in front of two desks of classmates.",
+        "Time briefly stops. You consider climbing silently out a second-story window and transferring to a boarding school in another time zone."
+      ],
+      "brain_check": {
+        "concept": "AUTOMATIC ACTION SLIPS & HUMOR DEFUSION",
+        "body": "Cognitive scientists call verbal misfires like this schema-capture slips: when you're tired, your brain grabs the most frequently used neural shortcut for \"trusted adult helping me.\" Psychologically, laughing lightly at a harmless slip signals social safety—turning an awkward freeze into a forgettable three-second grin."
+      },
+      "recto_anchor": {
+        "type": "card",
+        "title": "THE EMBARRASSMENT HALF-LIFE",
+        "columns": [
+          {
+            "heading": "TIME ELAPSED",
+            "items": [
+              "0–10 seconds: Two nearby people smirk.",
+              "10 minutes: Everyone focuses on the bell.",
+              "Tomorrow: Literally nobody remembers except you."
+            ]
+          },
+          {
+            "heading": "THE SECRET",
+            "items": [
+              "Teachers hear this twenty times a year.",
+              "Owning it for two seconds kills the cringe instantly.",
+              "You just earned a top-tier story for lunch."
+            ]
+          }
+        ]
+      },
+      "reset_steps": [
+        {
+          "title": "Don't freeze or pretend it never happened.",
+          "detail": "A tiny two-second grin takes all the oxygen out of the awkwardness immediately."
+        },
+        {
+          "title": "Drop one breezy half-joke and keep moving.",
+          "detail": "If you aren't mortified, nobody else gets to make it weird."
+        },
+        {
+          "title": "Retire the replay by fifth period.",
+          "detail": "If your brain tries to bring it back up tonight while brushing your teeth, remind yourself: every functioning adult alive has done this at least once."
+        }
+      ],
+      "bottom_block": {
+        "type": "script",
+        "label": "SAY THIS & MOVE ON",
+        "lines": [
+          "\"Whoa—okay, clearly I need more sleep. Thanks, Ms. Parker.\"",
+          "\"My brain just went full autopilot—sorry about that!\""
+        ]
+      }
+    }
+  ],
+  "reset_lab": {
+    "kicker": "CHAPTER 01 · RESET LAB",
+    "title": "The Classroom Disaster Triage Card",
+    "intro": "When Murphy crashes first period, run this thirty-second checklist before letting one weird classroom moment dictate your whole day.",
+    "checklist_title": "1. PICK THE RIGHT RESCUE MOVE",
+    "checklist": [
+      { "crisis": "Tech or printer dies pre-class", "move": "Email PDF immediately for timestamp; print at library or lunch." },
+      { "crisis": "Cold-called mid-zone-out", "move": "Relax face; ask \"Could you repeat which section we're on?\"" },
+      { "crisis": "Group project teammate ghosts", "move": "Send named deadline text by 8 p.m.; keep edit-history receipt." },
+      { "crisis": "Presentation screen freezes", "move": "Wait 10 seconds max, face the class, talk off your 3-bullet card." },
+      { "crisis": "Ambush question on an exam", "move": "Skip first, bank easy points, harvest partial credit at the end." }
+    ],
+    "desk_resets_title": "2. INVISIBLE DESK CALM-DOWNS (NOBODY NOTICES)",
+    "desk_resets": [
+      "Press both feet flat and heavy against the floor for five seconds to interrupt adrenaline float.",
+      "Unclench your jaw and drop your tongue gently from the roof of your mouth.",
+      "Exhale two counts longer than you inhale (inhale 4, exhale 6) twice before picking up your pen."
+    ],
+    "prompt_title": "3. MY DEFAULT CLASSROOM RESCUE LINE",
+    "prompt_subtitle": "Write one calm sentence in your own words you can borrow the next time you freeze in class:",
+    "prompt_lines": 3
+  }
+}

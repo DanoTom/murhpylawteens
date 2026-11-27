@@ -1,0 +1,233 @@
+{
+  "id": "toolkit",
+  "kicker": "PART II",
+  "title": "The Pocket Emergency Toolkit",
+  "subtitle": "Fast Nervous-System Resets, Copy-Paste Scripts & Quick-Find Index",
+  "running_header": "PART II · POCKET EMERGENCY TOOLKIT",
+  "opener_illustration_id": "toolkit_opener",
+  "opener_hook": "When everything is actively going sideways in a school hallway, bathroom stall, or group chat, you do not have time to hunt through paragraphs. Bookmark this final toolkit for sixty-second body resets, eighteen real-world scripts, and a three-second crisis index.",
+  "physical_resets": {
+    "kicker": "TOOLKIT 01 · SOMATIC & DBT SKILLS",
+    "title": "The 60-Second Physical Reset Menu",
+    "intro": "You cannot always think your way out of an adrenaline spike, because panic happens in your nervous system first. Pick one physical signal below to flip your body back to calm.",
+    "page1_items": [
+      {
+        "num": "01",
+        "name": "The Physiological Sigh",
+        "when": "Before tests, speeches, or mid-panic spike",
+        "how": "Inhale deeply through your nose until lungs feel full, sneak in one quick extra sniff of air at the top, then exhale slowly and completely through your mouth. Repeat three times."
+      },
+      {
+        "num": "02",
+        "name": "The Cold-Water Dive Reflex (DBT TIPP)",
+        "when": "Crying overflow, racing heart, or intense anger",
+        "how": "Run cold tap water over the insides of your wrists or splash cool water on your cheeks for twenty seconds. Cold contact signals your vagus nerve to slow your heart rate fast."
+      },
+      {
+        "num": "03",
+        "name": "Heavy Feet Grounding",
+        "when": "Cold-called in class or dizzy with embarrassment",
+        "how": "Press both feet flat and firm into the floor under your desk for five full seconds, noticing the solid ground holding you up. Totally invisible to everyone around you."
+      },
+      {
+        "num": "04",
+        "name": "Jaw, Tongue & Shoulder Drop",
+        "when": "Tension headaches, scrolling spirals, or test freeze",
+        "how": "Unclench your back teeth, drop your tongue gently from the roof of your mouth, and let your shoulders fall two inches away from your ears while exhaling."
+      }
+    ],
+    "page2_items": [
+      {
+        "num": "05",
+        "name": "The 5-4-3-2-1 Outward Scan",
+        "when": "Overthinking spiral or crowded-room overwhelm",
+        "how": "Silently spot 5 colors around you, 4 textures you can feel (denim, desk, backpack strap), 3 real sounds, 2 scents, and 1 steady breath. Pulls focus out of your head instantly."
+      },
+      {
+        "num": "06",
+        "name": "Wall Push / Muscle Release",
+        "when": "Pent-up frustration or jittery pre-audition energy",
+        "how": "Press both palms firmly against a solid wall (or clench your fists tightly under your desk) for five seconds, then release completely. Discharges trapped fight-or-flight energy."
+      },
+      {
+        "num": "07",
+        "name": "Extended-Exhale 4-6 Count",
+        "when": "Can't fall asleep or stomach knots before school",
+        "how": "Inhale gently for a count of 4, pause one beat, and exhale smoothly for a count of 6. Making your exhale longer than your inhale switches your nervous system into rest mode."
+      },
+      {
+        "num": "08",
+        "name": "The Cognitive Shuffle (Midnight Mode)",
+        "when": "2:00 a.m. brain replays and insomnia loops",
+        "how": "Pick any neutral five-letter word (like RIVER) and picture three unrelated objects starting with each letter (rabbit, raincoat, rocket...). Keeps your brain too gently busy to ruminate."
+      }
+    ]
+  },
+  "script_bank": {
+    "kicker": "TOOLKIT 02 · COPY-PASTE HUMAN ENGLISH",
+    "title": "The Master Emergency Text & Comeback Bank",
+    "intro": "Exact, zero-cringe lines organized by real-life crisis. Borrow them word for word, or tweak two words so they sound effortlessly like you.",
+    "page1_groups": [
+      {
+        "category": "GROUP CHATS & LEFT ON READ",
+        "scripts": [
+          "\"Hey, circling back on Saturday plans so I can figure out my ride. Still on for 4:00?\"",
+          "\"No rush at all, just bumping this up in case it got buried.\"",
+          "\"Honestly I'm totally wiped tonight and staying off my phone to recharge. Catch you tomorrow!\""
+        ]
+      },
+      {
+        "category": "AWKWARD SLIPS & PUBLIC BLUNDERS",
+        "scripts": [
+          "\"Haha, clearly I need more sleep today. Thanks, Ms. Parker.\"",
+          "\"Just testing the floor gravity. Still working.\"",
+          "\"I'm terrible with names on the first try, remind me yours one more time so it sticks?\""
+        ]
+      },
+      {
+        "category": "SETTING BOUNDARIES WITHOUT GUILT",
+        "scripts": [
+          "\"I really wish I could, but my week is packed and I need tonight to catch up on sleep.\"",
+          "\"I hear why you're upset, and I care about you both too much to be the messenger in the middle.\"",
+          "\"That joke actually landed a little rough for me, can we switch topics?\""
+        ]
+      }
+    ],
+    "page2_groups": [
+      {
+        "category": "CLASSROOM & DEADLINE RESCUES",
+        "scripts": [
+          "\"Sorry, I lost the last part of the question. Could you repeat which section we're looking at?\"",
+          "\"My home printer died right before leaving, so I emailed you the finished PDF to lock the timestamp.\"",
+          "\"Quick check-in: I wrapped slides 1 to 4. If everyone drops their parts in by 8:00 tonight I'll format the final deck.\""
+        ]
+      },
+      {
+        "category": "PARENTS, CURFEWS & HOLIDAY TABLES",
+        "scripts": [
+          "\"Can I vent for five minutes? I don't need advice yet, I just need to get today off my chest.\"",
+          "\"I just finished my math packet, so I'm taking a ten-minute phone break before starting English.\"",
+          "\"School's keeping me busy, all good! Wait, how did your trip turn out?\""
+        ]
+      },
+      {
+        "category": "SELF-TALK FOR 2 A.M. & DOMINO DAYS",
+        "scripts": [
+          "\"Quarter 1 was messy. Quarter 2 starts right now with a clean scoreboard.\"",
+          "\"If I feel confused more often than I feel comfortable, that's already my answer.\"",
+          "\"Office hours are closed until 8:00 a.m. Nothing gets solved at two in the morning.\""
+        ]
+      }
+    ]
+  },
+  "write_your_own": {
+    "kicker": "TOOLKIT 03 · FIELD RESEARCHER LOG",
+    "title": "Write Your Own Murphy's Laws",
+    "intro": "Fifty laws are just the beginning. Document four original plot twists from your own life, plus the reset that helps you survive them.",
+    "page1_numbers": [51, 52],
+    "page2_numbers": [53, 54]
+  },
+  "closing_letter": {
+    "kicker": "CLOSING NOTE",
+    "title": "You Don't Need a Perfect Tuesday",
+    "illustration_id": "closing_vignette",
+    "page1_paragraphs": [
+      "If you made it all the way here (or skipped straight to the back while hiding out in a school bathroom stall), here is the honest truth nobody tells you loud enough during high school: you do not need to stop having awkward days to become a deeply confident person.",
+      "Somewhere along the way, people started pretending confidence looks like never tripping on stairs, never sending a weird text, never sweating through a presentation, and never crying over a dropped fork after a long week. That isn't confidence. That is a robot in a commercial.",
+      "Real confidence is quieter, warmer, and way more durable. Real confidence is realizing you waved enthusiastically at someone waving behind you, feeling your ears turn bright red for ninety seconds, laughing lightly at yourself, and continuing straight to lunch without letting five weird seconds rewrite your whole identity.",
+      "It is knowing your printer might jam, your friend group might get static, your period might ambush your favorite jeans, and your brain might replay seventh grade at midnight, and trusting completely that you can handle whatever lands in front of you next."
+    ],
+    "page2_paragraphs": [
+      "Keep this field guide somewhere easy to grab: on your nightstand, tossed inside your backpack, or loaned out to a friend having a domino-effect week. Scribble in the margins. Dog-ear the scripts you actually use. Add your own ridiculous laws when new ones strike.",
+      "Murphy's Law is going to keep showing up uninvited from time to time. Let it. Every single plot twist you walk through makes you sharper, funnier, kinder to yourself, and far steadier than you realize right now."
+    ],
+    "signoff": "Rooting for you on every messy Tuesday,",
+    "signature": "Emily J. Winters"
+  },
+  "support_resources": {
+    "kicker": "HONEST SUPPORT · UNITED STATES",
+    "title": "When It's Bigger Than a Bad Tuesday",
+    "intro": "Everyday awkwardness, bad timing, and occasional stress spirals are normal parts of growing up. If anxiety, sadness, bullying, relationship pressure, or dark thoughts feel heavy most days, you never have to carry that alone. Reaching out to a counselor, parent, coach, or one of these free, confidential 24/7 US resources is a smart, brave move.",
+    "resources": [
+      {
+        "name": "988 Suicide & Crisis Lifeline",
+        "contact": "Call or Text 988 (24/7, free, confidential)",
+        "detail": "Immediate, judgment-free support for emotional distress, panic, or mental health crises. Online chat also available at 988lifeline.org."
+      },
+      {
+        "name": "Crisis Text Line",
+        "contact": "Text HOME to 741741 (24/7, free, confidential)",
+        "detail": "Connects you straight by text with a trained live crisis counselor when talking out loud feels too hard."
+      },
+      {
+        "name": "Teen Line (Teens Helping Teens)",
+        "contact": "Text TEEN to 839863 or Call 800-852-8336 (6 p.m. to 10 p.m. PT)",
+        "detail": "Trained teen peer listeners supervised by mental health professionals for school stress, friendships, family friction, or feeling overwhelmed."
+      },
+      {
+        "name": "Love Is Respect (Healthy Relationships)",
+        "contact": "Text LOVEIS to 22522 or Call 866-331-9474 (24/7)",
+        "detail": "Confidential support for teens dealing with controlling, confusing, or unhealthy dating and friendship dynamics."
+      },
+      {
+        "name": "The Trevor Project (LGBTQ+ Youth Support)",
+        "contact": "Text START to 678-678 or Call 866-488-7386 (24/7)",
+        "detail": "Free, confidential crisis and support services specifically for LGBTQ+ young people."
+      }
+    ],
+    "note": "In an immediate physical or medical emergency, always call 911 or go to the nearest emergency room with a trusted adult."
+  },
+  "crisis_index": {
+    "kicker": "TOOLKIT 04 · 3-SECOND LOOKUP",
+    "title": "Quick-Find Crisis Index",
+    "intro": "Flip directly to the exact spread for whatever plot twist is happening right now.",
+    "entries": [
+      { "crisis": "Printer or Wi-Fi died before class", "target_id": "law01" },
+      { "crisis": "Cold-called while zoning out", "target_id": "law02" },
+      { "crisis": "Carrying a whole group project solo", "target_id": "law03" },
+      { "crisis": "Stomach roared during silent test", "target_id": "law04" },
+      { "crisis": "Presentation slides froze in front of class", "target_id": "law05" },
+      { "crisis": "Skipped topic took over the exam", "target_id": "law06" },
+      { "crisis": "Accidentally called a teacher \"Mom\"", "target_id": "law07" },
+      { "crisis": "Group chat went dead after my text", "target_id": "law08" },
+      { "crisis": "Sent a screenshot to the wrong chat", "target_id": "law09" },
+      { "crisis": "Friends hung out without asking me", "target_id": "law10" },
+      { "crisis": "Guilt-tripped for saying no", "target_id": "law11" },
+      { "crisis": "Outgrowing a longtime best friend", "target_id": "law12" },
+      { "crisis": "Third-wheeling / sidewalk curb walker", "target_id": "law13" },
+      { "crisis": "Stuck in the middle of friends' fight", "target_id": "law14" },
+      { "crisis": "Waved at someone waving behind me", "target_id": "law15" },
+      { "crisis": "Tripped right in front of my crush", "target_id": "law16" },
+      { "crisis": "Forgot someone's name instantly", "target_id": "law18" },
+      { "crisis": "Decoding hot-and-cold mixed signals", "target_id": "law20" },
+      { "crisis": "Parent walked in the second I sat down", "target_id": "law22" },
+      { "crisis": "Negotiating a stricter curfew", "target_id": "law23" },
+      { "crisis": "Compared to a sibling or cousin", "target_id": "law25" },
+      { "crisis": "Want to vent without a parent lecture", "target_id": "law26" },
+      { "crisis": "Accidental late-night old-photo like", "target_id": "law29" },
+      { "crisis": "Left on Read or vanished typing dots", "target_id": "law32" },
+      { "crisis": "Post-posting delete regret", "target_id": "law34" },
+      { "crisis": "Period surprise in light-colored pants", "target_id": "law36" },
+      { "crisis": "Picture-day pimple or bad hair morning", "target_id": "law37" },
+      { "crisis": "Checking my reflection in every window", "target_id": "law42" },
+      { "crisis": "2:00 a.m. seventh-grade cringe replay", "target_id": "law43" },
+      { "crisis": "Heart racing / \"calm down\" backfiring", "target_id": "law44" },
+      { "crisis": "Perfectionism blank-page freeze", "target_id": "law46" },
+      { "crisis": "Domino-effect awful Tuesday", "target_id": "law50" }
+    ]
+  },
+  "about_author": {
+    "kicker": "ABOUT THE AUTHOR",
+    "name": "Emily J. Winters",
+    "paragraphs": [
+      "Emily J. Winters writes candid, research-backed nonfiction for teenagers and young adults who are tired of advice books that either lecture them or tell them to \"just smile through it.\" Drawing from behavioral psychology, real high-school stories, and a healthy respect for everyday awkwardness, her work turns evidence-based CBT and DBT skills into practical tools readers actually want to keep on their nightstands.",
+      "She has personally waved at multiple non-wavers, printed essays at 7:41 a.m. on dying toner, and survived more domino-effect Tuesdays than she cares to count. When she isn't writing, she can usually be found drinking iced coffee in freezing weather and losing track of her favorite pen."
+    ],
+    "colophon_title": "EDITION COLOPHON",
+    "colophon_lines": [
+      "Typeset in Fraunces, Source Serif 4, Plus Jakarta Sans, and IBM Plex Mono.",
+      "Trim Size: 6 × 9 in Trade Paperback · 136 Pages · Pure B&W Editorial Ink Interior.",
+      "Northstar Field Editions · United States."
+    ]
+  }
+}

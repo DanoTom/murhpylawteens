@@ -1,0 +1,557 @@
+{% from "macros/art_slot.html.j2" import render_art_slot %}
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8" />
+  <title>{{ meta.title }} — {{ meta.author }}</title>
+  <link rel="stylesheet" href="../styles/tokens.css" />
+  <link rel="stylesheet" href="../styles/paged.css" />
+  <link rel="stylesheet" href="../styles/components.css" />
+</head>
+<body>
+
+  {# ==================== p. 1 (R): HALF-TITLE PAGE ==================== #}
+  <section class="page-front page-front--first half-title">
+    <div class="half-title__eyebrow">AN ILLUSTRATED FIELD GUIDE</div>
+    <h1 class="half-title__title">{{ meta.title }}</h1>
+    <div class="half-title__rule"></div>
+  </section>
+
+  {# ==================== p. 2 (L): BOOKPLATE ==================== #}
+  <section class="page-front bookplate">
+    <div class="bookplate__frame">
+      <div class="bookplate__inner">
+        <div class="bookplate__kicker">{{ meta.bookplate.kicker }}</div>
+        <h2 class="bookplate__heading">{{ meta.bookplate.heading }}</h2>
+        {% for field in meta.bookplate.fields %}
+          <div class="bookplate__field">
+            <div class="bookplate__label">{{ field }}</div>
+            <div class="bookplate__line"></div>
+          </div>
+        {% endfor %}
+        <p class="bookplate__note">{{ meta.bookplate.note }}</p>
+      </div>
+    </div>
+  </section>
+
+  {# ==================== p. 3 (R): FULL TITLE PAGE ==================== #}
+  <section class="page-front title-page">
+    <div>
+      <div class="title-page__eyebrow">AN ILLUSTRATED FIELD GUIDE</div>
+      <h1 class="title-page__title">{{ meta.title }}</h1>
+      <div class="title-page__divider"></div>
+      <p class="title-page__subtitle">{{ meta.subtitle }}</p>
+    </div>
+    <div class="title-page__author-block">
+      <div class="title-page__author">{{ meta.author }}</div>
+      <div class="title-page__imprint">{{ meta.imprint }}</div>
+    </div>
+  </section>
+
+  {# ==================== p. 4 (L): COPYRIGHT PAGE ==================== #}
+  <section class="page-front copyright-page">
+    <div class="copyright-page__title">{{ meta.title }}</div>
+    <p><em>{{ meta.subtitle }}</em></p>
+    {% for line in meta.copyright.lines %}
+      <p>{{ line }}</p>
+    {% endfor %}
+    <p>{{ meta.copyright.disclaimer }}</p>
+    <div class="copyright-page__meta">
+      <div>{{ meta.edition }} &middot; {{ meta.copyright_year }}</div>
+      <div>Paperback ISBN: {{ meta.isbn_placeholder }}</div>
+      {% for note in meta.copyright.production_notes %}
+        <div>{{ note }}</div>
+      {% endfor %}
+    </div>
+  </section>
+
+  {# ==================== p. 5 (R): TABLE OF CONTENTS ==================== #}
+  <section class="page-front toc-page">
+    <div class="toc-page__kicker">FIELD MAP</div>
+    <h2 class="toc-page__heading">Contents</h2>
+    <ul class="toc-list">
+      {% for item in meta.toc_entries %}
+        <li class="toc-item">
+          <div class="toc-item__left">
+            <span class="toc-item__label">{{ item.label }}</span>
+            <span class="toc-item__title">{{ item.title }}</span>
+            {% if item.subtitle %}
+              <span class="toc-item__sub">({{ item.subtitle }})</span>
+            {% endif %}
+          </div>
+          <div class="toc-item__page">
+            {% if item.target_id in present_ids %}
+              <a class="toc-item__link toc-item__link--live" href="#{{ item.target_id }}"></a>
+            {% else %}
+              {{ item.fallback_page }}
+            {% endif %}
+          </div>
+        </li>
+      {% endfor %}
+    </ul>
+    {% if prototype_mode %}
+      <div class="toc-footnote">Prototype Build: Pages 1–26 active (Front Matter, Intro, Bingo &amp; Complete Chapter 01). Planned final pages shown for Chapters 02–07 &amp; Part II.</div>
+    {% endif %}
+  </section>
+
+  {# ==================== p. 6 (L): DEDICATION & EPIGRAPH ==================== #}
+  <section class="page-front dedication-page">
+    <p class="dedication__text">{{ meta.dedication.text }}</p>
+    <div class="epigraph">
+      <p class="epigraph__quote">&ldquo;{{ meta.dedication.epigraph }}&rdquo;</p>
+      <div class="epigraph__credit">{{ meta.dedication.epigraph_credit }}</div>
+    </div>
+  </section>
+
+  {# ==================== p. 7 (R): INTRODUCTION OPENER ==================== #}
+  <section id="intro" class="page-opener">
+    <div class="running-title-setter" data-running-title="INTRODUCTION"></div>
+    <div class="intro-opener__kicker">{{ meta.introduction.kicker }}</div>
+    <h1 class="intro-opener__title">{{ meta.introduction.title }}</h1>
+    <div class="intro-opener__art">
+      {{ render_art_slot(meta.introduction.illustration_id, assets_map) }}
+    </div>
+    <div class="intro-prose">
+      {% for para in meta.introduction.page1_paragraphs %}
+        <p>{{ para }}</p>
+      {% endfor %}
+    </div>
+  </section>
+
+  {# ==================== p. 8 (L): INTRODUCTION (CONT.) ==================== #}
+  <section class="page-body">
+    <h2 class="section-subhead">{{ meta.introduction.page2_heading }}</h2>
+    <div class="intro-prose">
+      {% for para in meta.introduction.page2_paragraphs %}
+        <p>{{ para }}</p>
+      {% endfor %}
+    </div>
+  </section>
+
+  {# ==================== p. 9 (R): HOW TO USE THIS FIELD GUIDE ==================== #}
+  <section class="page-body">
+    <div class="running-title-setter" data-running-title="HOW TO USE THIS FIELD GUIDE"></div>
+    <div class="htu-kicker">{{ meta.how_to_use.kicker }}</div>
+    <h2 class="htu-title">{{ meta.how_to_use.title }}</h2>
+    <p class="htu-lead">{{ meta.how_to_use.lead }}</p>
+    {% for part in meta.how_to_use.anatomy %}
+      <div class="htu-card">
+        <div class="htu-card__tag">{{ part.tag }}</div>
+        <p class="htu-card__text">{{ part.text }}</p>
+      </div>
+    {% endfor %}
+    <div class="pledge-box">
+      <div class="pledge-box__title">{{ meta.how_to_use.pledge_title }}</div>
+      <ul>
+        {% for item in meta.how_to_use.pledge_items %}
+          <li>{{ item }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+  </section>
+
+  {# ==================== p. 10 (L): FIELD BINGO ==================== #}
+  <section id="bingo" class="page-special">
+    <div class="bingo-header-block">
+      <div class="bingo__kicker">{{ meta.bingo.kicker }}</div>
+      <h2 class="bingo__title">{{ meta.bingo.title }}</h2>
+      <div class="bingo__subtitle">{{ meta.bingo.subtitle }}</div>
+    </div>
+    <div class="bingo__banner">
+      {{ render_art_slot(meta.bingo.illustration_id, assets_map) }}
+    </div>
+    <table class="bingo-grid">
+      {% for row in meta.bingo.squares | batch(4) %}
+        <tr>
+          {% for cell in row %}
+            <td>
+              <span class="bingo-check"></span>
+              {{ cell }}
+            </td>
+          {% endfor %}
+        </tr>
+      {% endfor %}
+    </table>
+    <div class="bingo-score">
+      {% for row in meta.bingo.score_key %}
+        <div class="bingo-score__row">
+          <span class="bingo-score__range">{{ row.range }}:</span>{{ row.label }}
+        </div>
+      {% endfor %}
+    </div>
+  </section>
+
+  {# ==================== CHAPTERS 01–07 (pp. 11–124) ==================== #}
+  {% for chapter in chapters %}
+
+    {# --- CHAPTER OPENER (RECTO / ODD PAGE) --- #}
+    <section id="{{ chapter.id }}" class="page-opener chapter-opener">
+      <div class="running-title-setter" data-running-title="{{ chapter.running_header }}"></div>
+      <div class="chapter-opener__top">
+        <div class="chapter-opener__num">{{ chapter.kicker }}</div>
+        <h1 class="chapter-opener__title">{{ chapter.title }}</h1>
+        <div class="chapter-opener__subtitle">{{ chapter.subtitle }}</div>
+      </div>
+      <div class="chapter-opener__art">
+        {{ render_art_slot(chapter.opener_illustration_id, assets_map) }}
+      </div>
+      <div class="chapter-opener__hook">{{ chapter.opener_hook }}</div>
+    </section>
+
+    {# --- FACING-SPREAD LAWS (LEFT VERSO + RIGHT RECTO) --- #}
+    {% for law in chapter.laws %}
+
+      {# LEFT PAGE (VERSO): LAW HEADER + REAL-LIFE SCENE + BRAIN CHECK #}
+      <article id="law{{ '%02d'|format(law.number) }}" class="law-verso">
+        <div class="law-verso__top">
+          <div class="law-meta-bar">
+            <span class="law-badge">{{ law.badge }}</span>
+            <span class="law-category">{{ law.category }}</span>
+          </div>
+          <h2 class="law-headline">{{ law.headline }}</h2>
+          <div class="law-scene">
+            {% for para in law.scene %}
+              <p>{{ para }}</p>
+            {% endfor %}
+          </div>
+        </div>
+        <aside class="brain-check">
+          <div class="brain-check__header">
+            THE BRAIN CHECK &middot; <span class="brain-check__concept">{{ law.brain_check.concept }}</span>
+          </div>
+          <p class="brain-check__body">{{ law.brain_check.body }}</p>
+        </aside>
+      </article>
+
+      {# RIGHT PAGE (RECTO): VISUAL ANCHOR (ART OR CARD) + 3-STEP RESET + SCRIPT/PROMPT #}
+      <article class="law-recto">
+        <div>
+          {% if law.recto_anchor.type == "illustration" %}
+            <div class="recto-top-illustration">
+              {{ render_art_slot(law.recto_anchor.illustration_id, assets_map) }}
+            </div>
+          {% elif law.recto_anchor.type == "card" %}
+            <div class="reality-card">
+              <div class="reality-card__title">{{ law.recto_anchor.title }}</div>
+              <table class="reality-card__table">
+                <tr>
+                  {% for col in law.recto_anchor.columns %}
+                    <td>
+                      <div class="reality-card__colhead">{{ col.heading }}</div>
+                      <ul class="reality-card__list">
+                        {% for item in col['items'] %}
+                          <li>{{ item }}</li>
+                        {% endfor %}
+                      </ul>
+                    </td>
+                  {% endfor %}
+                </tr>
+              </table>
+            </div>
+          {% endif %}
+
+          <div class="reset-block">
+            <div class="reset-block__kicker">THE PLOT-TWIST RESET</div>
+            {% for step in law.reset_steps %}
+              <div class="reset-step">
+                <div class="reset-step__num">{{ "%02d"|format(loop.index) }}.</div>
+                <div class="reset-step__content">
+                  <span class="reset-step__title">{{ step.title }}</span>
+                  {{ step.detail }}
+                </div>
+              </div>
+            {% endfor %}
+          </div>
+        </div>
+
+        {% if law.bottom_block.type == "script" %}
+          <div class="script-card">
+            <span class="script-card__label">{{ law.bottom_block.label }}</span>
+            {% for line in law.bottom_block.lines %}
+              <p class="script-card__line">{{ line }}</p>
+            {% endfor %}
+          </div>
+        {% elif law.bottom_block.type == "prompt" %}
+          <div class="prompt-card">
+            <span class="prompt-card__label">{{ law.bottom_block.label }}</span>
+            <p class="prompt-card__text">{{ law.bottom_block.prompt_text }}</p>
+            {% for _ in range(law.bottom_block.lines) %}
+              <div class="writing-line"></div>
+            {% endfor %}
+          </div>
+        {% endif %}
+      </article>
+
+    {% endfor %}
+
+    {# --- CHAPTER RESET LAB (FINAL VERSO / EVEN PAGE) --- #}
+    <section class="page-special reset-lab">
+      <div>
+        <div class="reset-lab__kicker">{{ chapter.reset_lab.kicker }}</div>
+        <h2 class="reset-lab__title">{{ chapter.reset_lab.title }}</h2>
+        <p class="reset-lab__intro">{{ chapter.reset_lab.intro }}</p>
+
+        <div class="lab-section-head">{{ chapter.reset_lab.checklist_title }}</div>
+        <table class="triage-table">
+          {% for row in chapter.reset_lab.checklist %}
+            <tr>
+              <td class="triage-table__check"><span class="lab-checkbox"></span></td>
+              <td class="triage-table__crisis">{{ row.crisis }}</td>
+              <td>{{ row.move }}</td>
+            </tr>
+          {% endfor %}
+        </table>
+
+        <div class="lab-section-head">{{ chapter.reset_lab.desk_resets_title }}</div>
+        <div class="desk-resets">
+          <ul>
+            {% for item in chapter.reset_lab.desk_resets %}
+              <li>{{ item }}</li>
+            {% endfor %}
+          </ul>
+        </div>
+      </div>
+
+      <div class="lab-prompt-box">
+        <div class="lab-section-head">{{ chapter.reset_lab.prompt_title }}</div>
+        <p class="prompt-card__text">{{ chapter.reset_lab.prompt_subtitle }}</p>
+        {% for _ in range(chapter.reset_lab.prompt_lines) %}
+          <div class="writing-line"></div>
+        {% endfor %}
+      </div>
+    </section>
+
+  {% endfor %}
+
+  {# ==================== PART II: POCKET EMERGENCY TOOLKIT (pp. 125–136) ==================== #}
+  {% if toolkit %}
+
+    {# p. 125 (R): PART II OPENER #}
+    <section id="{{ toolkit.id }}" class="page-opener chapter-opener">
+      <div class="running-title-setter" data-running-title="{{ toolkit.running_header }}"></div>
+      <div class="chapter-opener__top">
+        <div class="chapter-opener__num">{{ toolkit.kicker }}</div>
+        <h1 class="chapter-opener__title">{{ toolkit.title }}</h1>
+        <div class="chapter-opener__subtitle">{{ toolkit.subtitle }}</div>
+      </div>
+      <div class="chapter-opener__art">
+        {{ render_art_slot(toolkit.opener_illustration_id, assets_map) }}
+      </div>
+      <div class="chapter-opener__hook">{{ toolkit.opener_hook }}</div>
+    </section>
+
+    {# p. 126 (L): PHYSICAL RESET MENU (01–04) #}
+    <section class="page-body tk-page">
+      <div class="tk-kicker">{{ toolkit.physical_resets.kicker }}</div>
+      <h2 class="tk-title">{{ toolkit.physical_resets.title }}</h2>
+      <p class="tk-intro">{{ toolkit.physical_resets.intro }}</p>
+      {% for item in toolkit.physical_resets.page1_items %}
+        <div class="reset-menu-card">
+          <div class="reset-menu-card__top">
+            <span class="reset-menu-card__num">{{ item.num }}</span>
+            <span class="reset-menu-card__name">{{ item.name }}</span>
+          </div>
+          <div class="reset-menu-card__when">USE WHEN: {{ item.when }}</div>
+          <p class="reset-menu-card__how">{{ item.how }}</p>
+        </div>
+      {% endfor %}
+    </section>
+
+    {# p. 127 (R): PHYSICAL RESET MENU (05–08) #}
+    <section class="page-body tk-page">
+      <div class="tk-kicker">{{ toolkit.physical_resets.kicker }} (CONTINUED)</div>
+      <h2 class="tk-title tk-title--compact">Four More 60-Second Resets</h2>
+      {% for item in toolkit.physical_resets.page2_items %}
+        <div class="reset-menu-card">
+          <div class="reset-menu-card__top">
+            <span class="reset-menu-card__num">{{ item.num }}</span>
+            <span class="reset-menu-card__name">{{ item.name }}</span>
+          </div>
+          <div class="reset-menu-card__when">USE WHEN: {{ item.when }}</div>
+          <p class="reset-menu-card__how">{{ item.how }}</p>
+        </div>
+      {% endfor %}
+    </section>
+
+    {# p. 128 (L): MASTER SCRIPT BANK (PART 1) #}
+    <section class="page-body tk-page">
+      <div class="tk-kicker">{{ toolkit.script_bank.kicker }}</div>
+      <h2 class="tk-title">{{ toolkit.script_bank.title }}</h2>
+      <p class="tk-intro">{{ toolkit.script_bank.intro }}</p>
+      {% for grp in toolkit.script_bank.page1_groups %}
+        <div class="script-bank-group">
+          <div class="script-bank-group__cat">{{ grp.category }}</div>
+          {% for line in grp.scripts %}
+            <p class="script-bank-group__line">{{ line }}</p>
+          {% endfor %}
+        </div>
+      {% endfor %}
+    </section>
+
+    {# p. 129 (R): MASTER SCRIPT BANK (PART 2) #}
+    <section class="page-body tk-page">
+      <div class="tk-kicker">{{ toolkit.script_bank.kicker }} (CONTINUED)</div>
+      <h2 class="tk-title tk-title--compact">More Ready-to-Use Scripts</h2>
+      {% for grp in toolkit.script_bank.page2_groups %}
+        <div class="script-bank-group">
+          <div class="script-bank-group__cat">{{ grp.category }}</div>
+          {% for line in grp.scripts %}
+            <p class="script-bank-group__line">{{ line }}</p>
+          {% endfor %}
+        </div>
+      {% endfor %}
+    </section>
+
+    {# p. 130 (L): WRITE YOUR OWN LAWS (51–52) #}
+    <section class="page-special wyo-page">
+      <div>
+        <div class="tk-kicker">{{ toolkit.write_your_own.kicker }}</div>
+        <h2 class="tk-title">{{ toolkit.write_your_own.title }}</h2>
+        <p class="tk-intro">{{ toolkit.write_your_own.intro }}</p>
+      </div>
+      {% for num in toolkit.write_your_own.page1_numbers %}
+        <div class="wyo-box">
+          <div class="wyo-box__header">
+            <span class="law-badge">LAW {{ num }}</span>
+            <span class="wyo-box__hint">ORIGINAL FIELD ENTRY</span>
+          </div>
+          <div class="wyo-field">
+            <div class="wyo-field__label">THE LAW (WHAT ALWAYS GOES SIDEWAYS):</div>
+            <div class="writing-line"></div>
+            <div class="writing-line"></div>
+          </div>
+          <div class="wyo-field">
+            <div class="wyo-field__label">MY 60-SECOND PLOT-TWIST RESET:</div>
+            <div class="writing-line"></div>
+            <div class="writing-line"></div>
+          </div>
+          <div class="wyo-field">
+            <div class="wyo-field__label">MY GO-TO COMEBACK OR REMINDER:</div>
+            <div class="writing-line"></div>
+          </div>
+        </div>
+      {% endfor %}
+    </section>
+
+    {# p. 131 (R): WRITE YOUR OWN LAWS (53–54) #}
+    <section class="page-special wyo-page">
+      <div>
+        <div class="tk-kicker">{{ toolkit.write_your_own.kicker }} (CONTINUED)</div>
+        <h2 class="tk-title tk-title--compact">More Field Entries</h2>
+      </div>
+      {% for num in toolkit.write_your_own.page2_numbers %}
+        <div class="wyo-box wyo-box--tall">
+          <div class="wyo-box__header">
+            <span class="law-badge">LAW {{ num }}</span>
+            <span class="wyo-box__hint">ORIGINAL FIELD ENTRY</span>
+          </div>
+          <div class="wyo-field">
+            <div class="wyo-field__label">THE LAW (WHAT ALWAYS GOES SIDEWAYS):</div>
+            <div class="writing-line"></div>
+            <div class="writing-line"></div>
+          </div>
+          <div class="wyo-field">
+            <div class="wyo-field__label">MY 60-SECOND PLOT-TWIST RESET:</div>
+            <div class="writing-line"></div>
+            <div class="writing-line"></div>
+          </div>
+          <div class="wyo-field">
+            <div class="wyo-field__label">MY GO-TO COMEBACK OR REMINDER:</div>
+            <div class="writing-line"></div>
+            <div class="writing-line"></div>
+          </div>
+        </div>
+      {% endfor %}
+    </section>
+
+    {# p. 132 (L): CLOSING LETTER PART 1 #}
+    <section class="page-body closing-page">
+      <div class="running-title-setter" data-running-title="CLOSING NOTE"></div>
+      <div class="tk-kicker">{{ toolkit.closing_letter.kicker }}</div>
+      <h2 class="tk-title">{{ toolkit.closing_letter.title }}</h2>
+      <div class="closing-prose">
+        {% for para in toolkit.closing_letter.page1_paragraphs %}
+          <p>{{ para }}</p>
+        {% endfor %}
+      </div>
+    </section>
+
+    {# p. 133 (R): CLOSING LETTER PART 2 + CLOSING VIGNETTE #}
+    <section class="page-body closing-page closing-page--end">
+      <div>
+        <div class="closing-prose">
+          {% for para in toolkit.closing_letter.page2_paragraphs %}
+            <p>{{ para }}</p>
+          {% endfor %}
+        </div>
+        <div class="closing-signoff">
+          <div class="closing-signoff__lead">{{ toolkit.closing_letter.signoff }}</div>
+          <div class="closing-signoff__name">{{ toolkit.closing_letter.signature }}</div>
+        </div>
+      </div>
+      <div class="closing-vignette-wrap">
+        {{ render_art_slot(toolkit.closing_letter.illustration_id, assets_map) }}
+      </div>
+    </section>
+
+    {# p. 134 (L): US TEEN SUPPORT RESOURCES #}
+    <section class="page-body resources-page">
+      <div class="running-title-setter" data-running-title="REAL SUPPORT RESOURCES"></div>
+      <div class="tk-kicker">{{ toolkit.support_resources.kicker }}</div>
+      <h2 class="tk-title">{{ toolkit.support_resources.title }}</h2>
+      <p class="tk-intro">{{ toolkit.support_resources.intro }}</p>
+      {% for res in toolkit.support_resources.resources %}
+        <div class="resource-item">
+          <div class="resource-item__name">{{ res.name }}</div>
+          <div class="resource-item__contact">{{ res.contact }}</div>
+          <p class="resource-item__detail">{{ res.detail }}</p>
+        </div>
+      {% endfor %}
+      <div class="resource-emergency-note">{{ toolkit.support_resources.note }}</div>
+    </section>
+
+    {# p. 135 (R): QUICK-FIND CRISIS INDEX (LIVE TARGET-COUNTER PAGE NUMBERS) #}
+    <section class="page-body crisis-index-page">
+      <div class="running-title-setter" data-running-title="QUICK-FIND CRISIS INDEX"></div>
+      <div class="tk-kicker">{{ toolkit.crisis_index.kicker }}</div>
+      <h2 class="tk-title">{{ toolkit.crisis_index.title }}</h2>
+      <p class="tk-intro">{{ toolkit.crisis_index.intro }}</p>
+      <table class="crisis-index-table">
+        {% for pair in toolkit.crisis_index.entries | batch(2) %}
+          <tr>
+            {% for entry in pair %}
+              <td>
+                <div class="ci-row">
+                  <span class="ci-label">{{ entry.crisis }}</span>
+                  <span class="ci-page"><a class="toc-item__link toc-item__link--live" href="#{{ entry.target_id }}"></a></span>
+                </div>
+              </td>
+            {% endfor %}
+          </tr>
+        {% endfor %}
+      </table>
+    </section>
+
+    {# p. 136 (L): ABOUT THE AUTHOR & COLOPHON #}
+    <section class="page-front author-page">
+      <div class="author-block">
+        <div class="tk-kicker">{{ toolkit.about_author.kicker }}</div>
+        <h2 class="author-name">{{ toolkit.about_author.name }}</h2>
+        <div class="author-prose">
+          {% for para in toolkit.about_author.paragraphs %}
+            <p>{{ para }}</p>
+          {% endfor %}
+        </div>
+      </div>
+      <div class="colophon-block">
+        <div class="colophon-block__title">{{ toolkit.about_author.colophon_title }}</div>
+        {% for line in toolkit.about_author.colophon_lines %}
+          <div class="colophon-block__line">{{ line }}</div>
+        {% endfor %}
+      </div>
+    </section>
+
+  {% endif %}
+
+</body>
+</html>

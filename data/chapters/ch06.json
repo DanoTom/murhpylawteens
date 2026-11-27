@@ -1,0 +1,374 @@
+{
+  "chapter_number": 6,
+  "id": "ch06",
+  "kicker": "CHAPTER 06",
+  "title": "Bodies, Periods, Outfits & Bad Hair Days",
+  "subtitle": "White Jeans Guarantee a Plot Twist",
+  "running_header": "CH. 06 · BODIES, OUTFITS & BAD HAIR DAYS",
+  "opener_illustration_id": "ch06_opener",
+  "opener_hook": "Being a teenage girl means living inside a body that refuses to check your school calendar before scheduling a surprise period, a picture-day breakout, or a catastrophic humidity event. Here is how to handle physical plot twists with practical prep and zero shame.",
+  "laws": [
+    {
+      "number": 36,
+      "badge": "LAW 36",
+      "category": "PERIOD PHYSICS",
+      "headline": "Your Period Will Arrive Two Days Early Exclusively When You Wear Light-Colored Pants.",
+      "scene": [
+        "All week in dark jeans or black leggings? Nothing. The single sunny Thursday you finally pull on cream trousers or light-wash jeans, you walk into the school bathroom between classes and realize your cycle decided to launch a surprise early premiere.",
+        "For about ten seconds, panic makes you feel like the first human in recorded history to experience biology in public. In reality, half the hallway has survived this exact afternoon."
+      ],
+      "brain_check": {
+        "concept": "BODY SHAME CONDITIONING & MATTER-OF-FACT PROTOCOL",
+        "body": "Periods feel weirdly secretive in high school strictly because of outdated cultural stigma, not because anything shameful happened. Shifting immediately from panic into matter-of-fact problem solving signals safety to your nervous system and reminds you that female solidarity in school bathrooms is unmatched."
+      },
+      "recto_anchor": {
+        "type": "illustration",
+        "illustration_id": "ch06_spot01"
+      },
+      "reset_steps": [
+        {
+          "title": "Deploy the classic waist-tied layer without hesitation.",
+          "detail": "Tying a sweatshirt, flannel, or cardigan around your waist looks totally intentional and buys effortless cover immediately."
+        },
+        {
+          "title": "Ask literally any girl or the school nurse.",
+          "detail": "Even a total stranger in the bathroom will hand over a pad or tampon instantly with zero judgment. The nurse's office also stocks spares and clean sweats."
+        },
+        {
+          "title": "Stock a permanent mini zip pouch in your backpack.",
+          "detail": "Two pads or tampons, one spare pair of dark underwear, and a travel pain reliever take up zero room and erase future stress."
+        }
+      ],
+      "bottom_block": {
+        "type": "script",
+        "label": "SAY THIS TO ANY GIRL OR THE NURSE",
+        "lines": [
+          "\"Hey, total emergency, do you happen to have an extra pad or tampon?\"",
+          "\"Hi, I had a period leak and need to call home for a change of pants (or borrow a pair from the nurse's office).\""
+        ]
+      }
+    },
+    {
+      "number": 37,
+      "badge": "LAW 37",
+      "category": "SKIN & PICTURE DAY",
+      "headline": "A Massive Pimple Spawns in the Exact Center of Your Forehead Before Picture Day.",
+      "scene": [
+        "Your skin was completely calm during a quiet three-day weekend. The exact night before school photos, homecoming, or a big performance, a bright red, deeply committed blemish announces its grand opening squarely between your eyebrows like a tiny glowing lighthouse.",
+        "Leaning three inches from your bathroom mirror under harsh vanity bulbs convinces you nobody at school will notice anything else about your entire face."
+      ],
+      "brain_check": {
+        "concept": "APPEARANCE-FIXATION BIAS",
+        "body": "When you stare closely at one flaw in a mirror, your brain magnifies its visual share until it feels like ninety percent of your appearance. Meanwhile, people talking to you from four feet away take in your whole expression, eyes, and voice, barely registering a single blemish (and half of them have one too)."
+      },
+      "recto_anchor": {
+        "type": "card",
+        "title": "SMART SKIN TRIAGE VS. MAKING IT ANGRIER",
+        "columns": [
+          {
+            "heading": "WHAT MAKES IT TWICE AS RED",
+            "items": [
+              "Squeezing or picking at 11:00 p.m. before a big morning.",
+              "Piling on harsh toothpaste or five drying scrubs.",
+              "Checking it every twenty minutes in compact mirrors."
+            ]
+          },
+          {
+            "heading": "WHAT ACTUALLY CALMS IT",
+            "items": [
+              "Wrap an ice cube in a clean cloth for 60 seconds to shrink swelling.",
+              "Pop on a hydrocolloid pimple patch overnight (or wear a cute star patch proudly).",
+              "Light dab of concealer in the morning, then hands off."
+            ]
+          }
+        ]
+      },
+      "reset_steps": [
+        {
+          "title": "Step two full feet back from the bathroom mirror.",
+          "detail": "Look at yourself from actual human conversation distance, never from magnifying-glass range."
+        },
+        {
+          "title": "Ice it, patch it, and refuse to pick.",
+          "detail": "An untouched spot fades cleanly in days; a squeezed one stays swollen and shiny all week."
+        },
+        {
+          "title": "Show up and smile like normal anyway.",
+          "detail": "Hiding behind your hair or ducking out of group photos with friends is something you'll actually regret later; nobody remembers a single breakout."
+        }
+      ],
+      "bottom_block": {
+        "type": "script",
+        "label": "DEADPAN LINE IF SOMEONE POINTS IT OUT",
+        "lines": [
+          "\"Yeah, it clearly didn't get the memo about picture day. Moving right along.\""
+        ]
+      }
+    },
+    {
+      "number": 38,
+      "badge": "LAW 38",
+      "category": "OUTFIT BETRAYALS",
+      "headline": "The Outfit That Felt Iconic in Your Mirror Will Betray You by Second Period.",
+      "scene": [
+        "At 7:15 a.m. in your bedroom, the fit looked straight out of a lookbook. By 9:05 a.m. in second-period geometry, the waistband is digging into your ribs, the strap keeps slipping off your shoulder every thirty seconds, or the cute shoes have declared full war on both heels.",
+        "Spending six hours tugging at fabric and adjusting seams quietly drains your focus and makes you feel self-conscious in every single hallway."
+      ],
+      "brain_check": {
+        "concept": "SENSORY DISCOMFORT & COGNITIVE LOAD",
+        "body": "Physical irritation quietly eats up mental bandwidth all day. Psychologists call this embodied cognition: when your clothes restrict your breathing or pinch your shoulders, your brain interprets the physical tightness as social unease. Real confidence almost always starts with feeling physically comfortable in your own skin."
+      },
+      "recto_anchor": {
+        "type": "card",
+        "title": "THE 10-SECOND MIRROR STRESS TEST",
+        "columns": [
+          {
+            "heading": "BEFORE LEAVING HOME",
+            "items": [
+              "Sit down in a hard chair to check waistband comfort.",
+              "Raise both arms to see if straps slip or hems ride up.",
+              "Walk briskly down the hall to test shoes for heel rub."
+            ]
+          },
+          {
+            "heading": "IF IT ALREADY BETRAYED YOU",
+            "items": [
+              "Throw on your backup locker hoodie or sneakers without guilt.",
+              "Prioritize comfort over commitment to a miserable trend."
+            ]
+          }
+        ]
+      },
+      "reset_steps": [
+        {
+          "title": "Run the sit-and-reach check before leaving your bedroom.",
+          "detail": "Ten seconds of testing saves six miserable hours of tugging at a hem."
+        },
+        {
+          "title": "Keep one trusty backup layer in your locker or backpack.",
+          "detail": "An oversized zip hoodie or band tee rescues ninety percent of outfit regrets in five seconds flat."
+        },
+        {
+          "title": "Stop keeping \"punishment clothes\" in the front of your closet.",
+          "detail": "Clothes exist to fit your actual body comfortably, never the other way around."
+        }
+      ],
+      "bottom_block": {
+        "type": "prompt",
+        "label": "YOUR TURN · RELIABLE GO-TO UNIFORM",
+        "prompt_text": "What is one reliable, comfortable outfit combination you already own that always makes you feel grounded on rough mornings?",
+        "lines": 2
+      }
+    },
+    {
+      "number": 39,
+      "badge": "LAW 39",
+      "category": "HAIR PHYSICS",
+      "headline": "Your Hair Looks Like a Shampoo Commercial Exclusively When You Never Leave Home.",
+      "scene": [
+        "Saturday night in faded lounge pants eating cereal on the couch? Effortless volume, cinematic shine, zero frizz, absolute perfection witnessed only by your family dog. Monday morning before an important assembly? Your bangs split into two stubborn curtains, a mysterious cowlick defies gravity, and outdoor humidity turns the rest into static.",
+        "Standing in the bathroom fighting a hairbrush while the bus approaches is one of the fastest ways to wreck a morning before it even starts."
+      ],
+      "brain_check": {
+        "concept": "THE CONTROL ILLUSION & SUNK MORNING ENERGY",
+        "body": "Fighting something stubborn like hair texture when you're already running late creates a frustration spiral where every extra minute makes you tenser. Letting go of the original plan early and switching cleanly to Plan B preserves your whole morning mood."
+      },
+      "recto_anchor": {
+        "type": "illustration",
+        "illustration_id": "ch06_spot02"
+      },
+      "reset_steps": [
+        {
+          "title": "Set a strict three-minute fix limit.",
+          "detail": "If your hair refuses to cooperate after three minutes, stop wrestling it and pivot straight to a fast backup style."
+        },
+        {
+          "title": "Master two foolproof 30-second rescue styles.",
+          "detail": "A clean claw clip twist, sleek low bun, simple braid, or baseball cap turns a bad hair morning into an intentional look instantly."
+        },
+        {
+          "title": "Refuse to let hair dictate your volume or smile.",
+          "detail": "Literally nobody walks into class grading your cowlick. Carry yourself like you meant it."
+        }
+      ],
+      "bottom_block": {
+        "type": "script",
+        "label": "INNER MORNING RESET",
+        "lines": [
+          "\"Claw clip it is. My hair is not the boss of my Tuesday.\""
+        ]
+      }
+    },
+    {
+      "number": 40,
+      "badge": "LAW 40",
+      "category": "UNNOTICED FLAWS",
+      "headline": "Spinach, Mascara, or an Untucked Tag Survives Six Hours Before Anyone Tells You.",
+      "scene": [
+        "You laughed enthusiastically through lunch, gave a presentation in fifth period, and chatted cheerfully with four friends by the lockers. Then you step into your bathroom at 3:45 p.m., glance in the mirror, and spot a bold fleck of pesto on your front tooth, a wild mascara smudge under one eye, or your shirt tag flying proudly outside your collar.",
+        "Your immediate thought is, \"How could NOBODY tell me?! Did everyone just stare at it silently all afternoon?\""
+      ],
+      "brain_check": {
+        "concept": "BYSTANDER AWKWARDNESS (NOT SECRET CRUELTY)",
+        "body": "Two totally benign things explain why nobody mentioned it: first, most people genuinely didn't notice because they were focused on what you were saying; second, teenagers often hesitate to point out a tiny smudge out of fear of embarrassing you. Silence almost never means malice."
+      },
+      "recto_anchor": {
+        "type": "card",
+        "title": "THE 5-SECOND RULE OF KINDNESS",
+        "columns": [
+          {
+            "heading": "IF IT TAKES UNDER 5 SECONDS TO FIX",
+            "items": [
+              "Food in teeth, smudged eyeliner, open zipper, flipped tag.",
+              "Always tell a friend (or stranger!) kindly and quietly right away."
+            ]
+          },
+          {
+            "heading": "IF IT CAN'T BE FIXED IN 5 SECONDS",
+            "items": [
+              "A pimple, frizzy hair, crooked teeth, body weight, outfit choice.",
+              "Keep it strictly to yourself. Kindness beats unsolicited comments."
+            ]
+          }
+        ]
+      },
+      "reset_steps": [
+        {
+          "title": "Wipe it off, tuck the tag in, and laugh once.",
+          "detail": "Replaying every conversation from lunch trying to calculate who noticed is pure wasted energy."
+        },
+        {
+          "title": "Adopt the 5-Second Kindness Rule for others.",
+          "detail": "Be the dependable girl who whispers \"hey, quick smudge under your left eye\" and instantly earns lifelong respect."
+        },
+        {
+          "title": "Make a mutual honesty pact with your closest friends.",
+          "detail": "Tell your friends upfront that you always want the quick heads-up on teeth, tags, and zippers."
+        }
+      ],
+      "bottom_block": {
+        "type": "script",
+        "label": "HOW TO TELL SOMEONE KINDLY (OR THANK THEM)",
+        "lines": [
+          "\"Quick heads-up, you've got a tiny speck on your front tooth on the left.\"",
+          "\"Thank you so much for actually telling me! You're a lifesaver.\""
+        ]
+      }
+    },
+    {
+      "number": 41,
+      "badge": "LAW 41",
+      "category": "WARDROBE EMERGENCIES",
+      "headline": "A Wardrobe Malfunction Always Happens Maximum Distance from Your Locker.",
+      "scene": [
+        "Your backpack zipper splits wide open across the gym bleachers. A sneaker lace snaps cleanly in half before PE. A shirt button pops off during lunch, or iced coffee jumps straight onto the front of a cream sweater while you are parked on the opposite side of campus from your locker.",
+        "An unexpected spill or rip in public sets off an instant wave of panic, convincing you everyone in the building is staring straight at the disaster."
+      ],
+      "brain_check": {
+        "concept": "ADRENALINE SPIKE & IMPROVISATIONAL POISE",
+        "body": "Sudden wardrobe mishaps feel huge because we expect clothes to stay invisible in the background. Treating a popped button or coffee splash like a tiny engineering puzzle switches your brain out of emotional panic and back into calm problem solving within seconds."
+      },
+      "recto_anchor": {
+        "type": "illustration",
+        "illustration_id": "ch06_spot03"
+      },
+      "reset_steps": [
+        {
+          "title": "Duck quietly into the nearest restroom and assess calmly.",
+          "detail": "Cold water (never hot!) blots fresh coffee or juice stains cleanly without setting them."
+        },
+        {
+          "title": "Use classic McGyver rescue moves.",
+          "detail": "A spare hair tie loops a broken zipper pull together, a safety pin rescues any popped button or strap, and an angled scarf or hoodie covers almost any spill."
+        },
+        {
+          "title": "Own the battle scar with dry humor if it stays visible.",
+          "detail": "If a tiny coffee spot survives until seventh period, one breezy joke stops anyone else from making it weird."
+        }
+      ],
+      "bottom_block": {
+        "type": "script",
+        "label": "SAY THIS ABOUT A VISIBLE SPILL",
+        "lines": [
+          "\"Yeah, I tried to drink my iced coffee and wear it at the same time. Bold choice.\""
+        ]
+      }
+    },
+    {
+      "number": 42,
+      "badge": "LAW 42",
+      "category": "BODY NEUTRALITY",
+      "headline": "Checking Your Reflection in Every Glass Door Only Makes You Feel Worse.",
+      "scene": [
+        "Walking past a storefront window, a dark car door, a hallway display case, or a shiny elevator panel, your eyes automatically flick sideways for a split-second body check. Somehow, even on days you felt totally fine five minutes earlier, a warped reflection in tinted hallway glass instantly triggers a harsh list of imaginary flaws.",
+        "Instead of reassuring you, the quick check makes you pull at your shirt and hunt for the very next mirror to \"double check,\" locking you in an exhausting loop."
+      ],
+      "brain_check": {
+        "concept": "THE BODY-CHECKING LOOP (CBT & BODY NEUTRALITY)",
+        "body": "Clinical CBT research shows compulsive mirror-checking acts just like scratching a mosquito bite: you do it hoping for relief, yet every glance zooms your attention tighter onto tiny details and spikes self-criticism. Body neutrality offers a healthier alternative to forced toxic positivity: your body is an instrument that carries you through life, not a museum display."
+      },
+      "recto_anchor": {
+        "type": "card",
+        "title": "TOXIC POSITIVITY VS. BODY NEUTRALITY",
+        "columns": [
+          {
+            "heading": "FORCED POSITIVITY (FEELS FAKE)",
+            "items": [
+              "\"I have to adore every inch of my reflection every morning!\"",
+              "Creates guilt on completely normal off days."
+            ]
+          },
+          {
+            "heading": "BODY NEUTRALITY (ACTUALLY WORKS)",
+            "items": [
+              "\"I don't have to obsess over how I look right now to enjoy my day.\"",
+              "Respects what your body lets you do: laugh, run, hug friends, think."
+            ]
+          }
+        ]
+      },
+      "reset_steps": [
+        {
+          "title": "Keep your eyes forward past dark windows and car glass.",
+          "detail": "Turn passing reflective surfaces without peeking into a quiet daily game. Breaking the automatic glance cuts appearance anxiety dramatically."
+        },
+        {
+          "title": "Interrupt harsh mirror talk with neutral facts.",
+          "detail": "Swap cruel commentary for plain neutrality: \"I'm a normal human walking to class, and my worth isn't up for vote in a hallway window.\""
+        },
+        {
+          "title": "Put your focus back on what you're doing, not how you look doing it.",
+          "detail": "Fun, curiosity, and real conversations thrive the second you step outside the observer lens."
+        }
+      ],
+      "bottom_block": {
+        "type": "prompt",
+        "label": "YOUR TURN · BODY-NEUTRALITY REMINDER",
+        "prompt_text": "Write two cool or ordinary things your body lets you experience this week that have nothing to do with a mirror:",
+        "lines": 2
+      }
+    }
+  ],
+  "reset_lab": {
+    "kicker": "CHAPTER 06 · RESET LAB",
+    "title": "The Locker & Backpack Emergency Kit Checklist",
+    "intro": "Pack one small zip pouch once at the start of the semester, toss it in the bottom of your backpack, and peacefully outsmart ninety percent of physical Murphy plot twists.",
+    "checklist_title": "1. BUILD YOUR TINY RESCUE POUCH (CHECK AS YOU PACK)",
+    "checklist": [
+      { "crisis": "Period surprises", "move": "2 pads or tampons + 1 folded pair of dark spare underwear in a small zip bag." },
+      { "crisis": "Wardrobe & strap fails", "move": "2 medium safety pins + 1 tiny stain-remover wipe or tissue pack." },
+      { "crisis": "Bad hair & skin flares", "move": "1 sturdy claw clip + 2 snag-free hair ties + 4 clear pimple patches." },
+      { "crisis": "Blisters & dry skin", "move": "3 fabric bandages (for sneaky shoe rub) + reliable lip balm." },
+      { "crisis": "Comfort backup", "move": "1 dark oversized sweatshirt kept stashed in your locker or car." }
+    ],
+    "desk_resets_title": "2. THREE BODY-NEUTRALITY HABITS FOR REAL CONFIDENCE",
+    "desk_resets": [
+      "Pass hallway glass doors and parked car windows with your chin up and eyes forward, zero reflection-checking.",
+      "Follow the 5-Second Rule: speak up gently for fixable things (spinach, tags); stay silent on everything else.",
+      "Dress for your real body today so you spend your day thinking about your life, not tugging at a seam."
+    ],
+    "prompt_title": "3. ONE EXTRA ITEM MY PERSONAL KIT NEEDS",
+    "prompt_subtitle": "Add anything unique to your routine (like inhaler, contact solution, spare glasses cloth, or allergy meds):",
+    "prompt_lines": 2
+  }
+}

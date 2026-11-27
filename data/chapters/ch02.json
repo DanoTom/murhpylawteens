@@ -1,0 +1,378 @@
+{
+  "chapter_number": 2,
+  "id": "ch02",
+  "kicker": "CHAPTER 02",
+  "title": "Friendships, Group Chats & Social Static",
+  "subtitle": "The Screenshot Sent to the Wrong Chat",
+  "running_header": "CH. 02 · FRIENDSHIPS & GROUP CHATS",
+  "opener_illustration_id": "ch02_opener",
+  "opener_hook": "Teenage friendships are one of the best parts of high school, right up until a three-word text lands weird, a group chat goes dead silent, or everyone suddenly plans a weekend without checking your calendar. Here is how to handle social static with real boundaries and zero spiraling.",
+  "laws": [
+    {
+      "number": 8,
+      "badge": "LAW 08",
+      "category": "GROUP CHATS",
+      "headline": "A Group Chat That Goes Quiet Right After Your Message Wasn't Plotting Against You.",
+      "scene": [
+        "The chat was flying at forty messages a minute. Memes, voice notes, weekend logistics, pure chaos. You finally jump in with a funny observation or a quick question, hit send, and instantly trigger an eerie digital silence. Ten minutes pass. Then forty. Your phone sits on your comforter like a brick.",
+        "By minute forty-five, your brain has already drafted an entire conspiracy theory: they opened a secret side chat without you, your joke was deeply unfunny, and Monday lunch is going to be glacial."
+      ],
+      "brain_check": {
+        "concept": "MIND-READING DISTORTION",
+        "body": "In cognitive behavioral therapy, mind-reading happens when your brain fills an information gap with the most threatening social explanation available. A silent chat contains zero actual evidence of anger. It usually means someone walked into soccer practice, got called to dinner, or put their phone down mid-sentence."
+      },
+      "recto_anchor": {
+        "type": "illustration",
+        "illustration_id": "ch02_spot01"
+      },
+      "reset_steps": [
+        {
+          "title": "Wait out the urge to double-text an apology.",
+          "detail": "Following up with \"sorry, random lol\" turns a totally normal pause into an awkward moment nobody was having."
+        },
+        {
+          "title": "List three boring explanations first.",
+          "detail": "Dead battery, math homework, driving with a parent. Boring explanations are right roughly ninety percent of the time."
+        },
+        {
+          "title": "Put the phone across the room for twenty minutes.",
+          "detail": "Staring at the screen trains your nervous system to treat every notification gap like an emergency."
+        }
+      ],
+      "bottom_block": {
+        "type": "script",
+        "label": "IF YOU ACTUALLY NEEDED AN ANSWER",
+        "lines": [
+          "\"Hey, circling back on Saturday so I can tell my mom about a ride. Are we still thinking 4:00?\""
+        ]
+      }
+    },
+    {
+      "number": 9,
+      "badge": "LAW 09",
+      "category": "DAMAGE CONTROL",
+      "headline": "The Screenshot You Meant for Your Best Friend Hovers One Millimeter from Its Subject.",
+      "scene": [
+        "It takes half a second of distracted thumb speed. You take a screenshot to vent or ask \"wait, how should I read this?\" and your muscle memory taps the very top thread in your recent messages, which happens to belong to the exact person featured in the screenshot.",
+        "Even if you catch yourself one heartbeat before hitting Send, your stomach plunges straight into your shoes. And if you actually did send it before the unsend window closed, panic immediately screams at you to lie, invent a fake cousin who stole your phone, or flee the state."
+      ],
+      "brain_check": {
+        "concept": "SHAME PANIC & DEFENSIVE COVER-UPS",
+        "body": "When we feel caught in a social slip, acute shame pushes us toward absurd cover stories. Social psychology research on trust repair is clear: clumsy lies damage friendships far worse than the original mistake, while brief, direct ownership restores respect surprisingly fast."
+      },
+      "recto_anchor": {
+        "type": "card",
+        "title": "CLEAN DAMAGE CONTROL VS. MAKING IT WORSE",
+        "columns": [
+          {
+            "heading": "WHAT MAKES IT WORSE",
+            "items": [
+              "Blaming a hacked phone or a mystery sibling.",
+              "Sending seven frantic paragraphs of over-explaining.",
+              "Going totally silent and pretending nothing happened."
+            ]
+          },
+          {
+            "heading": "WHAT SAVES YOUR DIGNITY",
+            "items": [
+              "Own the slip honestly in two calm sentences.",
+              "State what you were actually feeling without cruelty.",
+              "Give the other person space to react like a human."
+            ]
+          }
+        ]
+      },
+      "reset_steps": [
+        {
+          "title": "Never invent a fake alibi.",
+          "detail": "Everybody knows the \"my little brother took my phone\" excuse is fiction. Skipping the lie protects your credibility."
+        },
+        {
+          "title": "Address the real issue cleanly.",
+          "detail": "If you were venting because something bothered you, say so gently instead of hiding behind the screenshot."
+        },
+        {
+          "title": "Adopt the permanent two-second rule.",
+          "detail": "From now on, read the contact name at the top of the screen out loud in your head before sending any photo or voice note."
+        }
+      ],
+      "bottom_block": {
+        "type": "script",
+        "label": "TEXT THIS IF IT ACTUALLY SENT",
+        "lines": [
+          "\"Well, that was clearly meant for someone else, and I'm really sorry. I was confused about what happened earlier and venting instead of just asking you directly. Can we talk for a minute?\""
+        ]
+      }
+    },
+    {
+      "number": 10,
+      "badge": "LAW 10",
+      "category": "SOCIAL EXCLUSION",
+      "headline": "Finding Out Your Friends Hung Out Without You Hits Like a Plot Betrayal.",
+      "scene": [
+        "You are casually tapping through stories on a Friday night in oversized sweats when a group photo pops up: three of your friends smiling over iced drinks at the exact spot you always go together. Nobody mentioned it in the main chat. Nobody texted you to see if you were free.",
+        "Instantly, your chest tightens and a heavy, lonely static floods the room. Even if you honestly had homework and might have stayed home anyway, not being asked stings in a deeply specific, miserable way."
+      ],
+      "brain_check": {
+        "concept": "REJECTION SENSITIVITY & CHECKING THE FACTS",
+        "body": "Brain imaging studies show social exclusion lights up overlapping regions with physical pain, which is why being left out hurts in your actual ribs. Dialectical behavior therapy (DBT) uses a skill called Check the Facts: separate the painful fact (\"they hung out without me tonight\") from the unverified story (\"they secretly hate me now\")."
+      },
+      "recto_anchor": {
+        "type": "card",
+        "title": "ONE-OFF ACCIDENT VS. REAL PATTERN",
+        "columns": [
+          {
+            "heading": "PROBABLY A ONE-OFF",
+            "items": [
+              "Two friends lived near each other and grabbed food last minute.",
+              "They usually include you and show up when you reach out.",
+              "Nobody acts weird or cold around you on Monday."
+            ]
+          },
+          {
+            "heading": "WORTH A REAL TALK",
+            "items": [
+              "It happens repeatedly while plans are hidden on purpose.",
+              "Your texts go ignored while everyone else stays active.",
+              "You leave hangouts feeling smaller than before you arrived."
+            ]
+          }
+        ]
+      },
+      "reset_steps": [
+        {
+          "title": "Close the app immediately.",
+          "detail": "Rewatching the story four times to inspect who sat next to whom only pours salt directly onto the sting."
+        },
+        {
+          "title": "Zoom out to the last thirty days.",
+          "detail": "Look at the whole month, not one Friday photo. Have these friends been genuinely warm to you overall, or is exclusion becoming a habit?"
+        },
+        {
+          "title": "Ask directly instead of posting a vague sub-tweet.",
+          "detail": "If it's a close friend and the pattern keeps repeating, one calm, honest conversation beats weeks of silent resentment."
+        }
+      ],
+      "bottom_block": {
+        "type": "script",
+        "label": "TEXT THIS TO A CLOSE FRIEND",
+        "lines": [
+          "\"Hey, no drama at all, I just saw you guys went out Friday and felt a little left out. Are we all good?\""
+        ]
+      }
+    },
+    {
+      "number": 11,
+      "badge": "LAW 11",
+      "category": "BOUNDARIES",
+      "headline": "The Moment You Finally Say No, Someone Acts Like You're Being \"Dramatic.\"",
+      "scene": [
+        "For months, you have been the dependable friend: the one who always agrees to the last-minute ride, lends out her favorite sweater, stays up on FaceTime until midnight listening to someone else's crisis, and reshuffles her Sunday plans whenever asked. Then one tired Friday, you politely say you need a quiet night at home.",
+        "Instead of \"totally get it, rest up,\" you get a frosty \"wow, okay\" or a guilt-trip about how you never make time anymore. Suddenly you feel guilty for needing basic sleep."
+      ],
+      "brain_check": {
+        "concept": "EXTINCTION BURST IN RELATIONSHIPS",
+        "body": "When people grow accustomed to you always saying yes, your first firm no disrupts their expectation. Behavioral psychologists call the sudden pushback an extinction burst: people temporarily turn up the guilt to see if you will cave back into the old habit. Staying warm and steady teaches them your boundary is real."
+      },
+      "recto_anchor": {
+        "type": "illustration",
+        "illustration_id": "ch02_spot02"
+      },
+      "reset_steps": [
+        {
+          "title": "Keep your no short and skip the courtroom defense.",
+          "detail": "Inventing a five-part medical excuse invites debate. A simple, kind decline gives people nothing to poke holes in."
+        },
+        {
+          "title": "Refuse to rescue someone else's mild disappointment.",
+          "detail": "Your friend is allowed to be briefly bummed you can't come, and you are still allowed to stay home."
+        },
+        {
+          "title": "Offer an alternative only if you genuinely want to.",
+          "detail": "Suggesting coffee next week shows warmth without surrendering tonight's boundary."
+        }
+      ],
+      "bottom_block": {
+        "type": "script",
+        "label": "TEXT THIS CLEAN BOUNDARY",
+        "lines": [
+          "\"I'm completely wiped from this week and staying in tonight to recharge. Have fun, and let's grab food next week.\""
+        ]
+      }
+    },
+    {
+      "number": 12,
+      "badge": "LAW 12",
+      "category": "CHANGING FRIENDSHIPS",
+      "headline": "Outgrowing a Childhood Best Friend Happens Quietly, Until One Awkward Weekend Makes It Loud.",
+      "scene": [
+        "You have matching elementary school photos on your mom's fridge and seven years of inside jokes. Lately, though, hanging out feels weirdly forced. You sit across from each other at lunch running out of things to say, or you notice you walk away feeling drained and subtly judged for the new interests you care about now.",
+        "Nothing explosive happened. Nobody stole a boyfriend or started a rumor. That somehow makes it harder, because it feels disloyal to admit you don't fit the way you used to at eleven."
+      ],
+      "brain_check": {
+        "concept": "THE SUNK COST FALLACY IN FRIENDSHIP",
+        "body": "Sunk cost thinking tricks us into holding onto something purely because of the years we already invested, even when it no longer fits who we are becoming. Between thirteen and seventeen, values and identities evolve fast. Outgrowing a friendship isn't a moral failure; it is normal human development."
+      },
+      "recto_anchor": {
+        "type": "card",
+        "title": "HEALTHY DRIFT VS. UNNECESSARY DRAMA",
+        "columns": [
+          {
+            "heading": "YOU DON'T HAVE TO",
+            "items": [
+              "Manufacture a big fight to justify needing space.",
+              "Trash-talk old memories to prove you moved on.",
+              "Force weekly hangouts out of pure obligation."
+            ]
+          },
+          {
+            "heading": "YOU ARE ALLOWED TO",
+            "items": [
+              "Shift a close friend gently into an outer circle.",
+              "Stay polite, warm, and thankful for what you shared.",
+              "Invest energy in people who fit who you are today."
+            ]
+          }
+        ]
+      },
+      "reset_steps": [
+        {
+          "title": "Let the grief exist without turning it into blame.",
+          "detail": "You can miss who you both used to be without making either of you the villain of the story."
+        },
+        {
+          "title": "Adjust your effort gradually and kindly.",
+          "detail": "Not every fading friendship needs a formal breakup speech. Warmth with lighter contact is often the kindest exit."
+        },
+        {
+          "title": "Keep the memories without locking yourself in the past.",
+          "detail": "A chapter can be wonderful and still be finished."
+        }
+      ],
+      "bottom_block": {
+        "type": "prompt",
+        "label": "YOUR TURN · FRIENDSHIP CHECK-IN",
+        "prompt_text": "List two qualities you actually feel good around in friendships right now (like feeling heard, easy laughter, or zero competition):",
+        "lines": 2
+      }
+    },
+    {
+      "number": 13,
+      "badge": "LAW 13",
+      "category": "GROUP DYNAMICS",
+      "headline": "Being the Third Wheel on a Sidewalk Automatically Turns You Into the Curb Walker.",
+      "scene": [
+        "Every teen girl knows the exact geometry of the narrow concrete sidewalk. Three people walk together, the path narrows near a parked car or bush, and somehow you are always the one shuffling half a step behind onto the grass strip while the two in front stay locked in animated conversation.",
+        "By the third block, you feel invisible, awkward about where to put your hands, and tempted to invent an urgent errand just to peel off and walk alone."
+      ],
+      "brain_check": {
+        "concept": "HYPERVIGILANCE TO MICRO-EXCLUSION",
+        "body": "When you already worry about belonging, tiny logistical moments like sidewalk width feel like a verdict on your social rank. Usually, whoever started talking first simply took the middle lane without noticing the spacing behind them. Pulling inward silently makes you even easier to overlook."
+      },
+      "recto_anchor": {
+        "type": "illustration",
+        "illustration_id": "ch02_spot03"
+      },
+      "reset_steps": [
+        {
+          "title": "Reclaim space casually instead of shrinking back.",
+          "detail": "Step smoothly alongside them once the sidewalk widens, or chime into the topic with normal volume instead of going mute."
+        },
+        {
+          "title": "Use light humor if it keeps happening.",
+          "detail": "A breezy joke immediately snaps oblivious friends awake without sounding salty or needy."
+        },
+        {
+          "title": "Notice who naturally turns around to include you.",
+          "detail": "Pay quiet attention to friends who instinctively check back to pull you into the circle. Those are your real people."
+        }
+      ],
+      "bottom_block": {
+        "type": "script",
+        "label": "SAY THIS LIGHTLY",
+        "lines": [
+          "\"Hold on, I'm losing my official curb-walking balance back here. Tell me the rest of that story when we hit the corner.\""
+        ]
+      }
+    },
+    {
+      "number": 14,
+      "badge": "LAW 14",
+      "category": "FRIEND GROUP DRAMA",
+      "headline": "Trying to Fix Everyone Else's Drama Always Makes You the Villain by Friday.",
+      "scene": [
+        "Friend A texts you a four-minute voice note furious at Friend B. Ten minutes later, Friend B calls you crying about Friend A. Because you care about both of them and hate tension, you step in as the unpaid high-school diplomat, carrying soft-pedaled messages back and forth so nobody stays mad.",
+        "Fast-forward forty-eight hours: Friend A and Friend B have magically made up over smoothies, compared notes on everything you said in private, and somehow decided you were the one stirring the pot."
+      ],
+      "brain_check": {
+        "concept": "THE KARPMAN DRAMA TRIANGLE",
+        "body": "Psychiatrist Stephen Karpman mapped how conflicts trap people into three rotating roles: Victim, Persecutor, and Rescuer. When you volunteer as the Rescuer for two friends who refuse to speak directly, the triangle almost always flips and leaves the Rescuer holding the blame."
+      },
+      "recto_anchor": {
+        "type": "card",
+        "title": "LISTENING VS. PLAYING MESSENGER",
+        "columns": [
+          {
+            "heading": "THE RESCUER TRAP",
+            "items": [
+              "Repeating what one friend said to the other.",
+              "Taking sides while emotions are still nuclear.",
+              "Treating someone else's conflict as your assignment."
+            ]
+          },
+          {
+            "heading": "THE STEADY FRIEND",
+            "items": [
+              "Validate feelings without trashing the absent friend.",
+              "Refuse to carry messages back and forth.",
+              "Encourage them kindly to talk straight to each other."
+            ]
+          }
+        ]
+      },
+      "reset_steps": [
+        {
+          "title": "Listen with empathy, then decline the messenger badge.",
+          "detail": "You can say \"that sounds really frustrating\" without agreeing to negotiate peace treaties by text."
+        },
+        {
+          "title": "Never say anything in a vent session you wouldn't repeat calmly.",
+          "detail": "Screenshots live forever. Keep your own words clean even when someone else is venting hot."
+        },
+        {
+          "title": "Step out of the triangle early.",
+          "detail": "Hand the responsibility back to the two people actually involved in the disagreement."
+        }
+      ],
+      "bottom_block": {
+        "type": "script",
+        "label": "SAY THIS TO STAY OUT OF THE MIDDLE",
+        "lines": [
+          "\"I hear why you're upset, and I care about both of you too much to get in the middle. I really think you two need to hash this out directly.\""
+        ]
+      }
+    }
+  ],
+  "reset_lab": {
+    "kicker": "CHAPTER 02 · RESET LAB",
+    "title": "The Group Chat & Friendship Boundary Matrix",
+    "intro": "Before firing off a panicked follow-up text or absorbing somebody else's drama, run a quick reality check right here.",
+    "checklist_title": "1. SOCIAL STATIC TRIAGE",
+    "checklist": [
+      { "crisis": "Group chat dies after your text", "move": "Wait 20 minutes; list 3 boring reasons; skip the apology follow-up." },
+      { "crisis": "Screenshot sent to wrong chat", "move": "Skip fake alibis; own it in two honest sentences and talk directly." },
+      { "crisis": "Friends hung out without you", "move": "Close the app; compare against the last 30 days before concluding." },
+      { "crisis": "Guilt-tripped for saying no", "move": "Keep your decline short and warm; let them handle mild disappointment." },
+      { "crisis": "Pulled into two friends' fight", "move": "Listen kindly, refuse messenger duty, hand the problem back." }
+    ],
+    "desk_resets_title": "2. THREE GOLDEN TEXTING GUARDRAILS",
+    "desk_resets": [
+      "Read the contact name at the very top of the thread before hitting Send on any photo or voice note.",
+      "Never have a heavy friendship conversation purely over text when tone can be misread; call or talk in person.",
+      "If you would feel uneasy seeing your message screenshot-shared tomorrow, rewrite it calmer or skip sending it."
+    ],
+    "prompt_title": "3. MY GO-TO BOUNDARY SCRIPT",
+    "prompt_subtitle": "Draft one warm, zero-guilt sentence you can save for nights when your social battery is completely empty:",
+    "prompt_lines": 3
+  }
+}

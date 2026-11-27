@@ -1,0 +1,1522 @@
+/* ==========================================================================
+   components.css — Editorial Book Typography, Spreads & Zero-Reflow Art Slots
+   Strict Rule: ZERO code-drawn illustrations or complex SVG graphics.
+   ========================================================================== */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  font-family: var(--font-body);
+  font-size: 10pt;
+  line-height: 1.48;
+  color: var(--ink-black);
+  background: var(--paper-white);
+  -webkit-font-smoothing: antialiased;
+}
+
+p {
+  orphans: 3;
+  widows: 3;
+  hyphens: none;
+  text-align: left;
+}
+
+h1, h2, h3, h4 {
+  break-after: avoid;
+  page-break-after: avoid;
+  hyphens: none;
+}
+
+/* Hidden semantic running-header setter */
+.running-title-setter {
+  string-set: chapter-title attr(data-running-title);
+  height: 0;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+/* ==========================================================================
+   ZERO-REFLOW ART SLOT & DIMENSIONED PLACEHOLDER SYSTEM
+   Exact print_width_in x print_height_in locked from illustrations-manifest.json
+   ========================================================================== */
+
+.art-slot {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  box-sizing: border-box;
+  overflow: hidden;
+  break-inside: avoid;
+}
+
+.art-slot img.art-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.art-placeholder {
+  width: 100%;
+  height: 100%;
+  border: 0.9pt dashed #555555;
+  background-color: #FAFAFA;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 10pt 14pt;
+}
+
+.art-placeholder--banner {
+  padding: 5pt 12pt;
+}
+
+.art-placeholder__tag {
+  font-family: var(--font-mono);
+  font-size: 7pt;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #444444;
+  border: 0.5pt solid #666666;
+  padding: 1.5pt 6pt;
+  margin-bottom: 5pt;
+}
+
+.art-placeholder__filename {
+  font-family: var(--font-mono);
+  font-size: 9.5pt;
+  font-weight: 500;
+  color: #000000;
+  margin-bottom: 3pt;
+}
+
+.art-placeholder__specs {
+  font-family: var(--font-ui);
+  font-size: 7.25pt;
+  font-weight: 500;
+  color: #444444;
+  margin-bottom: 5pt;
+}
+
+.art-placeholder__scene {
+  font-family: var(--font-body);
+  font-size: 8pt;
+  font-style: italic;
+  line-height: 1.32;
+  color: #333333;
+  max-width: 92%;
+}
+
+.art-placeholder--banner .art-placeholder__tag {
+  margin-bottom: 2.5pt;
+}
+.art-placeholder--banner .art-placeholder__filename {
+  font-size: 8.5pt;
+  margin-bottom: 1.5pt;
+}
+.art-placeholder--banner .art-placeholder__specs {
+  font-size: 6.75pt;
+  margin-bottom: 2pt;
+}
+.art-placeholder--banner .art-placeholder__scene {
+  font-size: 7.25pt;
+  line-height: 1.2;
+}
+
+/* ==========================================================================
+   FRONT MATTER (pp. 1–6)
+   ========================================================================== */
+
+.page-front {
+  page: front-blank;
+  break-before: page;
+  height: 7.46in;
+  display: flex;
+  flex-direction: column;
+}
+
+.page-front--first {
+  break-before: auto;
+}
+
+/* p. 1 Half-Title */
+.half-title {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding-bottom: 1.4in;
+}
+
+.half-title__eyebrow {
+  font-family: var(--font-mono);
+  font-size: 7.5pt;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  margin-bottom: 10pt;
+}
+
+.half-title__title {
+  font-family: var(--font-display);
+  font-size: 21pt;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  margin-bottom: 14pt;
+}
+
+.half-title__rule {
+  width: 48pt;
+  height: 1.25pt;
+  background: var(--ink-black);
+  margin: 0 auto;
+}
+
+/* p. 2 Ownership Bookplate */
+.bookplate {
+  justify-content: center;
+  padding: 0.25in 0.1in;
+}
+
+.bookplate__frame {
+  border: 1pt solid var(--ink-black);
+  padding: 24pt 22pt;
+}
+
+.bookplate__inner {
+  border: 0.5pt solid var(--ink-black);
+  padding: 20pt 18pt;
+}
+
+.bookplate__kicker {
+  font-family: var(--font-mono);
+  font-size: 7pt;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  margin-bottom: 6pt;
+}
+
+.bookplate__heading {
+  font-family: var(--font-display);
+  font-size: 17pt;
+  font-weight: 700;
+  margin-bottom: 18pt;
+}
+
+.bookplate__field {
+  margin-bottom: 15pt;
+}
+
+.bookplate__label {
+  font-family: var(--font-ui);
+  font-size: 7.5pt;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  margin-bottom: 14pt;
+}
+
+.bookplate__line {
+  border-bottom: var(--rule-dotted);
+  height: 2pt;
+}
+
+.bookplate__note {
+  margin-top: 18pt;
+  padding-top: 12pt;
+  border-top: var(--rule-hairline);
+  font-family: var(--font-body);
+  font-size: 8.75pt;
+  font-style: italic;
+  line-height: 1.45;
+  color: var(--ink-secondary);
+}
+
+/* p. 3 Full Title Page */
+.title-page {
+  justify-content: space-between;
+  text-align: center;
+  padding: 0.55in 0.15in 0.25in;
+}
+
+.title-page__eyebrow {
+  font-family: var(--font-mono);
+  font-size: 8pt;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  margin-bottom: 14pt;
+}
+
+.title-page__title {
+  font-family: var(--font-display);
+  font-size: 31pt;
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  margin-bottom: 18pt;
+}
+
+.title-page__divider {
+  width: 72pt;
+  border-top: var(--rule-heavy);
+  margin: 0 auto 18pt;
+}
+
+.title-page__subtitle {
+  font-family: var(--font-body);
+  font-size: 10.75pt;
+  font-style: italic;
+  line-height: 1.48;
+  color: var(--ink-secondary);
+  max-width: 3.95in;
+  margin: 0 auto;
+  text-align: center;
+  hyphens: none;
+}
+
+.title-page__author-block {
+  margin-top: 0.6in;
+}
+
+.title-page__author {
+  font-family: var(--font-ui);
+  font-size: 12pt;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  margin-bottom: 24pt;
+}
+
+.title-page__imprint {
+  font-family: var(--font-mono);
+  font-size: 7.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  border-top: var(--rule-hairline);
+  display: inline-block;
+  padding-top: 8pt;
+}
+
+/* p. 4 Copyright Page */
+.copyright-page {
+  justify-content: flex-end;
+  padding-bottom: 0.2in;
+  font-size: 8.25pt;
+  line-height: 1.5;
+  color: var(--ink-secondary);
+}
+
+.copyright-page p {
+  margin-bottom: 9pt;
+}
+
+.copyright-page__title {
+  font-family: var(--font-display);
+  font-size: 9.5pt;
+  font-weight: 700;
+  color: var(--ink-black);
+  margin-bottom: 4pt;
+}
+
+.copyright-page__meta {
+  margin-top: 10pt;
+  padding-top: 10pt;
+  border-top: var(--rule-hairline);
+  font-family: var(--font-mono);
+  font-size: 7.25pt;
+  line-height: 1.65;
+}
+
+/* p. 5 Table of Contents (Strictly 1 Single Airy Page) */
+.toc-page {
+  padding-top: 0.1in;
+}
+
+.toc-page__kicker {
+  font-family: var(--font-mono);
+  font-size: 7.5pt;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  margin-bottom: 4pt;
+}
+
+.toc-page__heading {
+  font-family: var(--font-display);
+  font-size: 23pt;
+  font-weight: 700;
+  margin-bottom: 8pt;
+  padding-bottom: 8pt;
+  border-bottom: var(--rule-heavy);
+}
+
+.toc-list {
+  list-style: none;
+  margin-top: 4pt;
+}
+
+.toc-item {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  padding: 5.5pt 0;
+  border-bottom: 0.4pt solid #CCCCCC;
+}
+
+.toc-item:last-child {
+  border-bottom: none;
+}
+
+.toc-item__left {
+  padding-right: 12pt;
+}
+
+.toc-item__label {
+  font-family: var(--font-mono);
+  font-size: 6.75pt;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  display: block;
+  margin-bottom: 1pt;
+}
+
+.toc-item__title {
+  font-family: var(--font-display);
+  font-size: 10.6pt;
+  font-weight: 600;
+  color: var(--ink-black);
+  line-height: 1.2;
+}
+
+.toc-item__sub {
+  font-family: var(--font-ui);
+  font-size: 7.25pt;
+  color: var(--ink-muted);
+  margin-left: 5pt;
+  font-weight: 500;
+}
+
+.toc-item__page {
+  font-family: var(--font-mono);
+  font-size: 8.75pt;
+  font-weight: 500;
+  color: var(--ink-black);
+  white-space: nowrap;
+}
+
+.toc-item__link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.toc-item__link--live::after {
+  content: target-counter(attr(href), page);
+}
+
+.toc-footnote {
+  margin-top: 8pt;
+  font-family: var(--font-mono);
+  font-size: 6.75pt;
+  line-height: 1.35;
+  color: var(--ink-muted);
+}
+
+/* p. 6 Dedication & Epigraph */
+.dedication-page {
+  justify-content: center;
+  padding: 0 0.35in 1in;
+  text-align: center;
+}
+
+.dedication__text {
+  font-family: var(--font-body);
+  font-size: 11pt;
+  font-style: italic;
+  line-height: 1.6;
+  margin-bottom: 36pt;
+  text-align: center;
+}
+
+.epigraph {
+  border-top: var(--rule-hairline);
+  border-bottom: var(--rule-hairline);
+  padding: 16pt 8pt;
+}
+
+.epigraph__quote {
+  font-family: var(--font-display);
+  font-size: 11pt;
+  font-weight: 600;
+  line-height: 1.45;
+  margin-bottom: 8pt;
+  text-align: center;
+}
+
+.epigraph__credit {
+  font-family: var(--font-mono);
+  font-size: 7.25pt;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  text-align: center;
+}
+
+/* ==========================================================================
+   INTRODUCTION (pp. 7–8), HOW TO USE (p. 9) & FIELD BINGO (p. 10)
+   ========================================================================== */
+
+.page-opener {
+  page: opener;
+  break-before: right;
+  height: 7.46in;
+  display: flex;
+  flex-direction: column;
+}
+
+.page-body {
+  page: auto;
+  break-before: page;
+}
+
+.page-special {
+  page: special;
+  break-before: page;
+  height: 7.46in;
+  display: flex;
+  flex-direction: column;
+}
+
+.intro-opener__kicker {
+  font-family: var(--font-mono);
+  font-size: 7.5pt;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  margin-bottom: 4pt;
+}
+
+.intro-opener__title {
+  font-family: var(--font-display);
+  font-size: 22pt;
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.015em;
+  padding-bottom: 4pt;
+  border-bottom: var(--rule-heavy);
+  margin-bottom: 12pt;
+}
+
+.intro-opener__art {
+  margin-top: 2pt;
+  margin-bottom: 12pt;
+}
+
+.intro-prose p {
+  font-size: 9.75pt;
+  line-height: 1.46;
+  margin-bottom: 8.5pt;
+}
+
+.intro-prose p:first-child::first-letter {
+  font-family: var(--font-display);
+  font-weight: 700;
+}
+
+.section-subhead {
+  font-family: var(--font-display);
+  font-size: 16pt;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 12pt;
+  padding-bottom: 6pt;
+  border-bottom: var(--rule-medium);
+}
+
+/* p. 9 How to Use */
+.htu-kicker {
+  font-family: var(--font-mono);
+  font-size: 7.5pt;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  margin-bottom: 4pt;
+}
+
+.htu-title {
+  font-family: var(--font-display);
+  font-size: 19pt;
+  font-weight: 700;
+  line-height: 1.16;
+  margin-bottom: 10pt;
+  padding-bottom: 8pt;
+  border-bottom: var(--rule-heavy);
+}
+
+.htu-lead {
+  font-size: 9.75pt;
+  line-height: 1.46;
+  margin-bottom: 14pt;
+}
+
+.htu-card {
+  border-left: var(--rule-heavy);
+  padding: 4pt 0 4pt 11pt;
+  margin-bottom: 10pt;
+}
+
+.htu-card__tag {
+  font-family: var(--font-mono);
+  font-size: 7.5pt;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-black);
+  margin-bottom: 2pt;
+}
+
+.htu-card__text {
+  font-size: 9.35pt;
+  line-height: 1.42;
+}
+
+.pledge-box {
+  margin-top: 12pt;
+  border: 0.9pt solid var(--ink-black);
+  background: var(--tint-whisper);
+  padding: 11pt 13pt;
+}
+
+.pledge-box__title {
+  font-family: var(--font-ui);
+  font-size: 7.5pt;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 6pt;
+}
+
+.pledge-box ul {
+  list-style: none;
+}
+
+.pledge-box li {
+  font-size: 9pt;
+  line-height: 1.42;
+  padding-left: 12pt;
+  position: relative;
+  margin-bottom: 4pt;
+}
+
+.pledge-box li:last-child {
+  margin-bottom: 0;
+}
+
+.pledge-box li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  font-weight: 700;
+}
+
+/* p. 10 Field Bingo (Vector HTML/CSS 4x4 Grid + Banner Slot) */
+.bingo-header-block {
+  text-align: center;
+  margin-bottom: 8pt;
+}
+
+.bingo__kicker {
+  font-family: var(--font-mono);
+  font-size: 7pt;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  margin-bottom: 2pt;
+}
+
+.bingo__title {
+  font-family: var(--font-display);
+  font-size: 17.5pt;
+  font-weight: 700;
+  line-height: 1.14;
+  margin-bottom: 3pt;
+}
+
+.bingo__subtitle {
+  font-family: var(--font-body);
+  font-size: 8.75pt;
+  font-style: italic;
+  color: var(--ink-secondary);
+}
+
+.bingo__banner {
+  margin: 6pt auto 9pt;
+}
+
+.bingo-grid {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  margin-bottom: 10pt;
+}
+
+.bingo-grid td {
+  border: 0.85pt solid var(--ink-black);
+  width: 25%;
+  height: 0.94in;
+  vertical-align: middle;
+  text-align: center;
+  padding: 13pt 5.5pt 6pt;
+  position: relative;
+  font-family: var(--font-ui);
+  font-size: 7.35pt;
+  font-weight: 600;
+  line-height: 1.28;
+  color: var(--ink-black);
+}
+
+.bingo-check {
+  position: absolute;
+  top: 4pt;
+  right: 4.5pt;
+  width: 8pt;
+  height: 8pt;
+  border: 0.7pt solid var(--ink-black);
+  display: block;
+}
+
+.bingo-score {
+  border-top: var(--rule-medium);
+  padding-top: 7pt;
+}
+
+.bingo-score__row {
+  font-size: 8.2pt;
+  line-height: 1.38;
+  margin-bottom: 2.5pt;
+}
+
+.bingo-score__range {
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: 7.75pt;
+  margin-right: 5pt;
+}
+
+/* ==========================================================================
+   CHAPTER OPENER (Recto / Odd Page)
+   ========================================================================== */
+
+.chapter-opener {
+  justify-content: space-between;
+  padding-top: 0.08in;
+}
+
+.chapter-opener__top {
+  text-align: center;
+}
+
+.chapter-opener__num {
+  font-family: var(--font-mono);
+  font-size: 8.5pt;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  display: inline-block;
+  border: 0.85pt solid var(--ink-black);
+  padding: 2.5pt 10pt;
+  margin-bottom: 11pt;
+}
+
+.chapter-opener__title {
+  font-family: var(--font-display);
+  font-size: 24.5pt;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.018em;
+  margin-bottom: 7pt;
+}
+
+.chapter-opener__subtitle {
+  font-family: var(--font-body);
+  font-size: 11.25pt;
+  font-style: italic;
+  color: var(--ink-secondary);
+}
+
+.chapter-opener__art {
+  margin: 12pt auto;
+}
+
+.chapter-opener__hook {
+  border-top: var(--rule-medium);
+  border-bottom: var(--rule-medium);
+  padding: 11pt 6pt;
+  font-family: var(--font-body);
+  font-size: 9.8pt;
+  line-height: 1.48;
+  text-align: center;
+}
+
+/* ==========================================================================
+   MODULAR FACING-SPREAD LAW ENGINE (Left Verso + Right Recto)
+   ========================================================================== */
+
+.law-verso {
+  page: auto;
+  break-before: page;
+  height: 7.46in;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.law-recto {
+  page: auto;
+  break-before: page;
+  height: 7.46in;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Verso Header & Scene */
+.law-meta-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 7pt;
+  border-bottom: var(--rule-heavy);
+  margin-bottom: 14pt;
+}
+
+.law-badge {
+  font-family: var(--font-mono);
+  font-size: 8.25pt;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  background: var(--ink-black);
+  color: var(--paper-white);
+  padding: 2.5pt 8pt;
+}
+
+.law-category {
+  font-family: var(--font-ui);
+  font-size: 7.25pt;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+}
+
+.law-headline {
+  font-family: var(--font-display);
+  font-size: 17.5pt;
+  font-weight: 700;
+  line-height: 1.18;
+  letter-spacing: -0.014em;
+  margin-bottom: 16pt;
+}
+
+.law-scene p {
+  font-size: 10.4pt;
+  line-height: 1.54;
+  margin-bottom: 11pt;
+}
+
+.law-scene p:last-child {
+  margin-bottom: 0;
+}
+
+/* Verso Brain Check Box (Poised, Balanced Spacing — Zero Floating Void) */
+.brain-check {
+  border-top: var(--rule-hairline);
+  border-bottom: var(--rule-hairline);
+  border-left: 2.5pt solid var(--ink-black);
+  padding: 11pt 12pt 12pt 13pt;
+  margin-top: 24pt;
+  background: var(--paper-white);
+}
+
+.brain-check__header {
+  font-family: var(--font-ui);
+  font-size: 7.5pt;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 5.5pt;
+  color: var(--ink-black);
+}
+
+.brain-check__concept {
+  font-family: var(--font-mono);
+  font-weight: 500;
+  color: var(--ink-secondary);
+}
+
+.brain-check__body {
+  font-size: 9.5pt;
+  line-height: 1.48;
+  color: var(--ink-secondary);
+}
+
+/* Recto Top Zone: Either Illustration Spot (3.6 x 2.4 in) OR Typographic Anchor Card */
+.recto-top-illustration {
+  margin-bottom: 10pt;
+}
+
+.reality-card {
+  border: 0.9pt solid var(--ink-black);
+  margin-bottom: 12pt;
+}
+
+.reality-card__title {
+  background: var(--ink-black);
+  color: var(--paper-white);
+  font-family: var(--font-mono);
+  font-size: 7.5pt;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 5pt 10pt;
+}
+
+.reality-card__table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.reality-card__table td {
+  width: 50%;
+  vertical-align: top;
+  padding: 9pt 10pt;
+}
+
+.reality-card__table td:first-child {
+  border-right: var(--rule-hairline);
+}
+
+.reality-card__colhead {
+  font-family: var(--font-ui);
+  font-size: 7.25pt;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 6pt;
+  padding-bottom: 3.5pt;
+  border-bottom: var(--rule-hairline);
+}
+
+.reality-card__list {
+  list-style: none;
+}
+
+.reality-card__list li {
+  font-family: var(--font-body);
+  font-size: 8.85pt;
+  line-height: 1.38;
+  margin-bottom: 5.5pt;
+  padding-left: 10pt;
+  position: relative;
+  hyphens: none;
+}
+
+.reality-card__list li:last-child {
+  margin-bottom: 0;
+}
+
+.reality-card__list li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  font-weight: 700;
+}
+
+/* Recto Middle: 3-Step Plot-Twist Reset */
+.reset-block {
+  margin-bottom: 10pt;
+}
+
+.reset-block__kicker {
+  font-family: var(--font-ui);
+  font-size: 8pt;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding-bottom: 4.5pt;
+  border-bottom: var(--rule-medium);
+  margin-bottom: 9pt;
+}
+
+.reset-step {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 8pt;
+}
+
+.reset-step:last-child {
+  margin-bottom: 0;
+}
+
+.reset-step__num {
+  font-family: var(--font-mono);
+  font-size: 8.5pt;
+  font-weight: 500;
+  width: 22pt;
+  flex-shrink: 0;
+  padding-top: 0.5pt;
+}
+
+.reset-step__content {
+  font-size: 9.35pt;
+  line-height: 1.42;
+}
+
+.reset-step__title {
+  font-family: var(--font-ui);
+  font-weight: 700;
+  font-size: 8.85pt;
+  color: var(--ink-black);
+}
+
+/* Recto Bottom: Emergency Script Card OR Tactile Prompt Box */
+.script-card {
+  border: 0.9pt solid var(--ink-black);
+  background: var(--tint-whisper);
+  padding: 10pt 12pt;
+}
+
+.script-card__label {
+  font-family: var(--font-mono);
+  font-size: 7.25pt;
+  font-weight: 500;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--ink-black);
+  margin-bottom: 6pt;
+  display: block;
+}
+
+.script-card__line {
+  font-family: var(--font-mono);
+  font-size: 8.35pt;
+  line-height: 1.46;
+  color: var(--ink-black);
+  margin-bottom: 6pt;
+  hyphens: none;
+}
+
+.script-card__line:last-child {
+  margin-bottom: 0;
+}
+
+.prompt-card {
+  border: 0.9pt solid var(--ink-black);
+  background: var(--paper-white);
+  padding: 10pt 12pt 12pt;
+}
+
+.prompt-card__label {
+  font-family: var(--font-mono);
+  font-size: 7.25pt;
+  font-weight: 500;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  margin-bottom: 5pt;
+  display: block;
+}
+
+.prompt-card__text {
+  font-family: var(--font-body);
+  font-size: 9pt;
+  font-style: italic;
+  line-height: 1.38;
+  margin-bottom: 7pt;
+  hyphens: none;
+}
+
+.writing-line {
+  border-bottom: var(--rule-dotted);
+  height: 18pt;
+}
+
+/* ==========================================================================
+   CHAPTER RESET LAB (Final Verso Page of Each Chapter)
+   ========================================================================== */
+
+.reset-lab {
+  justify-content: space-between;
+}
+
+.reset-lab__kicker {
+  font-family: var(--font-mono);
+  font-size: 7.5pt;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  margin-bottom: 3pt;
+}
+
+.reset-lab__title {
+  font-family: var(--font-display);
+  font-size: 16.5pt;
+  font-weight: 700;
+  line-height: 1.14;
+  padding-bottom: 6pt;
+  border-bottom: var(--rule-heavy);
+  margin-bottom: 7pt;
+}
+
+.reset-lab__intro {
+  font-size: 9pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--ink-secondary);
+  margin-bottom: 10pt;
+}
+
+.lab-section-head {
+  font-family: var(--font-ui);
+  font-size: 7.35pt;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 5pt;
+}
+
+.triage-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 11pt;
+}
+
+.triage-table td {
+  border-top: var(--rule-hairline);
+  border-bottom: var(--rule-hairline);
+  padding: 4.5pt 4pt;
+  vertical-align: top;
+  font-size: 8.45pt;
+  line-height: 1.34;
+  hyphens: none;
+}
+
+.triage-table__check {
+  width: 16pt;
+  padding-top: 6pt !important;
+}
+
+.lab-checkbox {
+  display: inline-block;
+  width: 8pt;
+  height: 8pt;
+  border: 0.75pt solid var(--ink-black);
+}
+
+.triage-table__crisis {
+  width: 38%;
+  font-family: var(--font-ui);
+  font-weight: 700;
+  font-size: 8pt;
+  padding-right: 8pt !important;
+}
+
+.desk-resets {
+  border-left: var(--rule-heavy);
+  padding: 5pt 0 5pt 11pt;
+  margin-bottom: 11pt;
+}
+
+.desk-resets ul {
+  list-style: none;
+}
+
+.desk-resets li {
+  font-size: 8.65pt;
+  line-height: 1.38;
+  margin-bottom: 4pt;
+  padding-left: 10pt;
+  position: relative;
+}
+
+.desk-resets li:last-child {
+  margin-bottom: 0;
+}
+
+.desk-resets li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  font-weight: 700;
+}
+
+.lab-prompt-box {
+  border: 0.9pt solid var(--ink-black);
+  padding: 9pt 11pt 10pt;
+}
+
+/* ==========================================================================
+   PART II: POCKET EMERGENCY TOOLKIT & BACK MATTER (pp. 125–136)
+   ========================================================================== */
+
+.tk-page {
+  height: 7.46in;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.tk-kicker {
+  font-family: var(--font-mono);
+  font-size: 7.25pt;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  margin-bottom: 3pt;
+}
+
+.tk-title {
+  font-family: var(--font-display);
+  font-size: 17.5pt;
+  font-weight: 700;
+  line-height: 1.14;
+  padding-bottom: 6pt;
+  border-bottom: var(--rule-heavy);
+  margin-bottom: 8pt;
+}
+
+.tk-title--compact {
+  font-size: 15.5pt;
+  margin-bottom: 12pt;
+}
+
+.tk-intro {
+  font-size: 9.15pt;
+  font-style: italic;
+  line-height: 1.42;
+  color: var(--ink-secondary);
+  margin-bottom: 11pt;
+}
+
+/* pp. 126–127 Physical Reset Menu */
+.reset-menu-card {
+  border-left: 2.25pt solid var(--ink-black);
+  border-top: var(--rule-hairline);
+  border-bottom: var(--rule-hairline);
+  padding: 7.5pt 10pt 8pt 11pt;
+  margin-bottom: 9pt;
+}
+
+.reset-menu-card__top {
+  display: flex;
+  align-items: baseline;
+  margin-bottom: 2.5pt;
+}
+
+.reset-menu-card__num {
+  font-family: var(--font-mono);
+  font-size: 8.25pt;
+  font-weight: 500;
+  background: var(--ink-black);
+  color: var(--paper-white);
+  padding: 1pt 5pt;
+  margin-right: 7pt;
+}
+
+.reset-menu-card__name {
+  font-family: var(--font-display);
+  font-size: 11.2pt;
+  font-weight: 700;
+  color: var(--ink-black);
+}
+
+.reset-menu-card__when {
+  font-family: var(--font-ui);
+  font-size: 7pt;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-bottom: 3.5pt;
+}
+
+.reset-menu-card__how {
+  font-size: 8.9pt;
+  line-height: 1.4;
+  color: var(--ink-black);
+}
+
+/* pp. 128–129 Master Script Bank */
+.script-bank-group {
+  border: 0.85pt solid var(--ink-black);
+  background: var(--tint-whisper);
+  padding: 8pt 10pt 9pt;
+  margin-bottom: 10pt;
+}
+
+.script-bank-group__cat {
+  font-family: var(--font-ui);
+  font-size: 7.25pt;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding-bottom: 4pt;
+  border-bottom: var(--rule-hairline);
+  margin-bottom: 6pt;
+}
+
+.script-bank-group__line {
+  font-family: var(--font-mono);
+  font-size: 8pt;
+  line-height: 1.4;
+  margin-bottom: 5.5pt;
+  color: var(--ink-black);
+}
+
+.script-bank-group__line:last-child {
+  margin-bottom: 0;
+}
+
+/* pp. 130–131 Write Your Own Laws */
+.wyo-page {
+  justify-content: space-between;
+}
+
+.wyo-box {
+  border: 0.9pt solid var(--ink-black);
+  padding: 9pt 11pt 10pt;
+  margin-top: 8pt;
+}
+
+.wyo-box--tall {
+  padding: 10pt 12pt 12pt;
+}
+
+.wyo-box__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 5pt;
+  border-bottom: var(--rule-hairline);
+  margin-bottom: 7pt;
+}
+
+.wyo-box__hint {
+  font-family: var(--font-mono);
+  font-size: 6.75pt;
+  letter-spacing: 0.12em;
+  color: var(--ink-muted);
+}
+
+.wyo-field {
+  margin-bottom: 7pt;
+}
+
+.wyo-field:last-child {
+  margin-bottom: 0;
+}
+
+.wyo-field__label {
+  font-family: var(--font-ui);
+  font-size: 6.8pt;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--ink-secondary);
+  margin-bottom: 1pt;
+}
+
+/* pp. 132–133 Closing Letter */
+.closing-page {
+  height: 7.46in;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.closing-page--end {
+  justify-content: space-between;
+}
+
+.closing-prose p {
+  font-size: 10.25pt;
+  line-height: 1.56;
+  margin-bottom: 11pt;
+}
+
+.closing-signoff {
+  margin-top: 16pt;
+  padding-top: 12pt;
+  border-top: var(--rule-hairline);
+}
+
+.closing-signoff__lead {
+  font-family: var(--font-body);
+  font-size: 10pt;
+  font-style: italic;
+  margin-bottom: 4pt;
+}
+
+.closing-signoff__name {
+  font-family: var(--font-display);
+  font-size: 14pt;
+  font-weight: 700;
+}
+
+.closing-vignette-wrap {
+  margin-top: 12pt;
+}
+
+/* p. 134 Support Resources */
+.resources-page {
+  height: 7.46in;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.resource-item {
+  border-left: 2pt solid var(--ink-black);
+  padding: 4pt 0 4pt 10pt;
+  margin-bottom: 9pt;
+}
+
+.resource-item__name {
+  font-family: var(--font-display);
+  font-size: 10.5pt;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.resource-item__contact {
+  font-family: var(--font-mono);
+  font-size: 7.8pt;
+  font-weight: 500;
+  color: var(--ink-black);
+  margin: 2pt 0 2.5pt;
+}
+
+.resource-item__detail {
+  font-size: 8.5pt;
+  line-height: 1.38;
+  color: var(--ink-secondary);
+}
+
+.resource-emergency-note {
+  margin-top: 8pt;
+  border: 0.85pt solid var(--ink-black);
+  background: var(--tint-whisper);
+  padding: 7.5pt 10pt;
+  font-family: var(--font-ui);
+  font-size: 7.8pt;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+/* p. 135 Quick-Find Crisis Index */
+.crisis-index-page {
+  height: 7.46in;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.crisis-index-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.crisis-index-table td {
+  width: 50%;
+  vertical-align: top;
+  padding: 4.2pt 6pt 4.2pt 0;
+  border-bottom: 0.4pt solid #CCCCCC;
+}
+
+.crisis-index-table td:last-child {
+  padding-left: 8pt;
+  padding-right: 0;
+  border-left: 0.5pt solid #BBBBBB;
+}
+
+.ci-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 5pt;
+}
+
+.ci-label {
+  font-family: var(--font-body);
+  font-size: 7.9pt;
+  line-height: 1.26;
+  color: var(--ink-black);
+}
+
+.ci-page {
+  font-family: var(--font-mono);
+  font-size: 7.6pt;
+  font-weight: 500;
+  color: var(--ink-black);
+  white-space: nowrap;
+}
+
+/* p. 136 About Author & Colophon */
+.author-page {
+  justify-content: space-between;
+  padding-top: 0.35in;
+  padding-bottom: 0.25in;
+}
+
+.author-name {
+  font-family: var(--font-display);
+  font-size: 20pt;
+  font-weight: 700;
+  padding-bottom: 8pt;
+  border-bottom: var(--rule-heavy);
+  margin-bottom: 14pt;
+}
+
+.author-prose p {
+  font-size: 10pt;
+  line-height: 1.56;
+  margin-bottom: 11pt;
+}
+
+.colophon-block {
+  border-top: var(--rule-medium);
+  padding-top: 12pt;
+}
+
+.colophon-block__title {
+  font-family: var(--font-mono);
+  font-size: 7.25pt;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  margin-bottom: 5pt;
+}
+
+.colophon-block__line {
+  font-family: var(--font-mono);
+  font-size: 7.25pt;
+  line-height: 1.6;
+  color: var(--ink-secondary);
+}
+

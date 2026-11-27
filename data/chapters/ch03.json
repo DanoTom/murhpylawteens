@@ -1,0 +1,373 @@
+{
+  "chapter_number": 3,
+  "id": "ch03",
+  "kicker": "CHAPTER 03",
+  "title": "Crushes, Awkwardness & Hallway Physics",
+  "subtitle": "The Phantom Wave & Other Gravity Failures",
+  "running_header": "CH. 03 · CRUSHES & AWKWARDNESS",
+  "opener_illustration_id": "ch03_opener",
+  "opener_hook": "Nothing turns a normally coordinated human into a wobbly baby giraffe faster than a hallway crush, a friendly stranger waving at the person behind you, or a simple \"enjoy your meal.\" Welcome to the physics of social awkwardness, and the quickest ways to walk it off like a pro.",
+  "laws": [
+    {
+      "number": 15,
+      "badge": "LAW 15",
+      "category": "HALLWAY PHYSICS",
+      "headline": "You Will Enthusiastically Wave Back at Someone Waving at the Person Behind You.",
+      "scene": [
+        "Across the courtyard, someone makes direct eye contact, smiles big, and lifts a hand in a warm wave. Naturally, you beam right back and give a cheerful two-second wave, only to watch them jog straight past your shoulder to hug their best friend standing six feet behind you.",
+        "Your hand hovers mid-air like a stranded seagull. You immediately try to disguise the wave as adjusting your hair, checking the wind, or swatting an invisible mosquito, while your ears burn bright red all the way to third period."
+      ],
+      "brain_check": {
+        "concept": "SOCIAL EMBARRASSMENT PEAK & FAST SELF-COMPASSION",
+        "body": "Embarrassment hits like a sudden adrenaline wave, peaking hard for about ninety seconds before dropping off if you stop feeding it. Researcher Kristin Neff's work on self-compassion shows that treating a harmless public blunder like a universal human glitch (instead of proof that you're weird) cuts recovery time in half."
+      },
+      "recto_anchor": {
+        "type": "illustration",
+        "illustration_id": "ch03_spot01"
+      },
+      "reset_steps": [
+        {
+          "title": "Let the hand come down normally.",
+          "detail": "Frantically pretending you were stretching your neck makes the moment funnier, not invisible. Just smile, drop your arm, and keep walking."
+        },
+        {
+          "title": "Remember the other person barely registered it.",
+          "detail": "Their attention was locked entirely on the friend behind you. Even if they caught it, they have done the exact same thing ten times."
+        },
+        {
+          "title": "Give it a dry inner punchline.",
+          "detail": "Think, \"Friendly vibes only, apparently,\" take one normal breath, and move on to your locker."
+        }
+      ],
+      "bottom_block": {
+        "type": "script",
+        "label": "IF YOU ACTUALLY MAKE EYE CONTACT",
+        "lines": [
+          "\"Haha, definitely not for me. Have a good one!\""
+        ]
+      }
+    },
+    {
+      "number": 16,
+      "badge": "LAW 16",
+      "category": "CRUSH MECHANICS",
+      "headline": "Gravity Doubles in Strength the Exact Second Your Crush Enters Your Field of Vision.",
+      "scene": [
+        "You have walked successfully on two feet since toddlerhood. You navigate crowded stairs every single morning without incident. Then the person you have been quietly thinking about for three months walks through the cafeteria doors, and suddenly your brain forgets how knees operate.",
+        "Your sneaker catches on flat tile. Your water bottle clatters like a dropped cymbal. Or you attempt a casual smile and somehow produce a stiff, panicked grimace that looks like you are bracing for dental work."
+      ],
+      "brain_check": {
+        "concept": "EXPLICIT MONITORING (CHOKING UNDER PRESSURE)",
+        "body": "Psychologist Sian Beilock showed that automatic physical skills fall apart the second we start micromanaging them. Normally, walking and talking happen on smooth autopilot. When someone you want to impress walks by, your brain switches to manual control over every step and syllable, causing instant clumsiness."
+      },
+      "recto_anchor": {
+        "type": "card",
+        "title": "MICROMANAGING VS. NORMAL HUMAN ENERGY",
+        "columns": [
+          {
+            "heading": "MANUAL OVERTHINKING",
+            "items": [
+              "\"Walk normally. Where do my arms go? Look breezy.\"",
+              "Monitoring your own face instead of listening.",
+              "Treating one stumble like a ruined romance."
+            ]
+          },
+          {
+            "heading": "OUTWARD FOCUS",
+            "items": [
+              "Put attention on the room, your friend, or where you're headed.",
+              "Remember the Pratfall Effect: tiny harmless flaws make people more likable.",
+              "Laugh once and keep your stride."
+            ]
+          }
+        ]
+      },
+      "reset_steps": [
+        {
+          "title": "Shift attention off yourself and onto one concrete detail.",
+          "detail": "Focus on what your friend is saying or the exact door you're walking toward so your legs return to smooth autopilot."
+        },
+        {
+          "title": "Remember the Pratfall Effect.",
+          "detail": "Social psychologist Elliot Aronson proved that otherwise competent people actually become MORE likable after a small clumsy spill, because perfection feels stiff and intimidating."
+        },
+        {
+          "title": "Pick up the water bottle with zero drama.",
+          "detail": "A relaxed grin beats an agonizing apology every single time."
+        }
+      ],
+      "bottom_block": {
+        "type": "script",
+        "label": "SAY THIS AFTER A HALLWAY STUMBLE",
+        "lines": [
+          "\"Just testing the floor gravity. Still works.\""
+        ]
+      }
+    },
+    {
+      "number": 17,
+      "badge": "LAW 17",
+      "category": "CONVERSATIONAL AUTOPILOT",
+      "headline": "You Will Reply \"You Too!\" When the Waiter Says \"Enjoy Your Meal.\"",
+      "scene": [
+        "Or \"you too!\" when the movie ticket scanner says \"enjoy the film,\" or when the barista hands over your latte and wishes you a safe drive home, or when a neighbor says \"happy birthday.\" Your mouth fires off the polite reflex half a second faster than your brain reads the sentence.",
+        "You sit down at the booth wanting to crawl beneath the ketchup bottles, silently replaying two harmless words while your fries get cold."
+      ],
+      "brain_check": {
+        "concept": "CONVERSATIONAL SCRIPT AUTOPILOT",
+        "body": "Humans rely on fast verbal scripts (\"have a good one\" paired with \"you too\") to save mental energy during hundreds of daily micro-interactions. Service workers hear \"you too!\" twenty times every shift; to them, it doesn't register as weird at all. It simply translates to \"polite customer.\""
+      },
+      "recto_anchor": {
+        "type": "card",
+        "title": "WHAT YOU HEAR VS. WHAT THEY HEAR",
+        "columns": [
+          {
+            "heading": "INSIDE YOUR HEAD",
+            "items": [
+              "\"I just wished the server an enjoyable dinner while they're working. I must leave town.\"",
+              "\"They're definitely laughing about me in the kitchen.\""
+            ]
+          },
+          {
+            "heading": "IN ACTUAL REALITY",
+            "items": [
+              "\"Nice teenager. Table 4 needs napkins.\"",
+              "Zero memory of the exchange twelve seconds later."
+            ]
+          }
+        ]
+      },
+      "reset_steps": [
+        {
+          "title": "Resist explaining or rewinding the sentence.",
+          "detail": "Saying \"oh wait, you aren't eating, I meant have a nice shift!\" just drags a half-second moment into a tiny press conference."
+        },
+        {
+          "title": "Smile briefly and enjoy your food.",
+          "detail": "Warm energy always overrides imperfect wording."
+        },
+        {
+          "title": "Laugh about it with whoever is at your table.",
+          "detail": "Turning a tiny slip into shared humor dissolves embarrassment instantly."
+        }
+      ],
+      "bottom_block": {
+        "type": "script",
+        "label": "IF YOU WANT TO LAUGH IT OFF",
+        "lines": [
+          "\"Well, whenever you do eat later, enjoy it!\""
+        ]
+      }
+    },
+    {
+      "number": 18,
+      "badge": "LAW 18",
+      "category": "SOCIAL MEMORY",
+      "headline": "Forgetting Someone's Name Happens 1.4 Seconds After They Say It.",
+      "scene": [
+        "You get introduced to your teammate's friend at a game. They smile and tell you their name clearly. You smile back, say \"nice to meet you!\" and the exact millisecond their syllable hits your eardrum, it evaporates cleanly into outer space.",
+        "Ten minutes later you are having a great conversation, and now you feel way too deep in to ask again. You spend the next hour dodging pronouns like a spy avoiding laser beams."
+      ],
+      "brain_check": {
+        "concept": "WORKING MEMORY OVERLOAD",
+        "body": "When meeting someone new, your short-term working memory is busy monitoring your own impression (\"am I smiling enough? what should I say next?\"). Names are arbitrary labels with no built-in visual hook, so your overloaded brain drops them first. It means you were focused on being polite, not rude."
+      },
+      "recto_anchor": {
+        "type": "illustration",
+        "illustration_id": "ch03_spot02"
+      },
+      "reset_steps": [
+        {
+          "title": "Ask again early instead of waiting three weeks.",
+          "detail": "Asking ten minutes in feels completely normal; waiting until next semester is what gets weird."
+        },
+        {
+          "title": "Repeat their name once right after you hear it.",
+          "detail": "Saying \"Nice to meet you, Elena\" forces your brain to encode the sound actively instead of letting it bounce off."
+        },
+        {
+          "title": "Use the phone-contact trick when appropriate.",
+          "detail": "Handing over your phone with a blank contact card open lets them type their own name and spelling effortlessly."
+        }
+      ],
+      "bottom_block": {
+        "type": "script",
+        "label": "SAY THIS ZERO-AWKWARDNESS RECOVERY",
+        "lines": [
+          "\"I'm terrible with names on the first try, remind me yours one more time so it actually sticks?\""
+        ]
+      }
+    },
+    {
+      "number": 19,
+      "badge": "LAW 19",
+      "category": "TEXTING CRUSHES",
+      "headline": "The More You Rehearse a \"Casual\" Text, the More It Reads Like a Formal Business Email.",
+      "scene": [
+        "All you wanted to do was ask if they caught the math review notes or mention a funny moment from club meeting. Instead, you type a draft, delete it, consult two friends, debate whether one exclamation point looks eager and zero periods look angry, and edit the sentence eleven times.",
+        "Forty minutes later, you finally hit Send on a stiff message that reads suspiciously like a corporate HR memo confirming attendance at a quarterly webinar."
+      ],
+      "brain_check": {
+        "concept": "OVER-MONITORING & PERFORMANCE ARMOR",
+        "body": "Trying too hard to engineer a \"perfectly effortless\" impression activates anxious self-editing, stripping out the warmth and natural rhythm that actually make you enjoyable to talk to. People connect with genuine ease, never polished caution."
+      },
+      "recto_anchor": {
+        "type": "card",
+        "title": "OVER-EDITED MEMO VS. REAL HUMAN TEXT",
+        "columns": [
+          {
+            "heading": "40-MINUTE DRAFT",
+            "items": [
+              "\"Hey! Hope you're having a great Tuesday. Quick question regarding the bio worksheet, no worries if not!!\"",
+              "Three drafts deleted over one emoji choice."
+            ]
+          },
+          {
+            "heading": "20-SECOND REAL TEXT",
+            "items": [
+              "\"Hey, did you happen to snap a pic of the bio board before the bell?\"",
+              "Simple, warm, zero hidden audition."
+            ]
+          }
+        ]
+      },
+      "reset_steps": [
+        {
+          "title": "Say the message out loud first.",
+          "detail": "If you wouldn't actually speak those words walking beside them in the hallway, cut the extra fluff."
+        },
+        {
+          "title": "Give yourself a strict ninety-second edit cap.",
+          "detail": "Past ninety seconds, every rewrite makes the text stiffer, not smoother."
+        },
+        {
+          "title": "Hit send, lock the phone, and do something else.",
+          "detail": "Treat texting like tossing a tennis ball: once it's over the net, go live your afternoon."
+        }
+      ],
+      "bottom_block": {
+        "type": "script",
+        "label": "EASY LOW-PRESSURE OPENERS",
+        "lines": [
+          "\"Random question: was that history quiz actually brutal or did I just forget how to read?\"",
+          "\"Saw [shared interest] today and thought of what you said earlier.\""
+        ]
+      }
+    },
+    {
+      "number": 20,
+      "badge": "LAW 20",
+      "category": "CRUSH REALITY CHECK",
+      "headline": "Mixed Signals Are Almost Always a Clear Signal You Just Don't Like.",
+      "scene": [
+        "On Tuesday, they walk you to your locker, laugh at every joke, and text you until midnight. On Wednesday, they walk straight past you in the hallway staring at their shoes and leave your message unopened for nineteen hours. You spend Thursday decoding every comma with your friends like you're cracking ancient hieroglyphics.",
+        "It is exhausting, and somehow the inconsistency makes you think about them ten times more than someone who is simply warm and reliable."
+      ],
+      "brain_check": {
+        "concept": "INTERMITTENT REINFORCEMENT",
+        "body": "Behavioral psychologists discovered that unpredictable rewards (like a slot machine paying out at random) hook the human brain far harder than steady, predictable kindness. That jittery obsession you feel around hot-and-cold attention isn't proof of soulmate chemistry; it is a dopamine loop triggered by uncertainty."
+      },
+      "recto_anchor": {
+        "type": "illustration",
+        "illustration_id": "ch03_spot03"
+      },
+      "reset_steps": [
+        {
+          "title": "Judge the pattern, not the single highlight reel.",
+          "detail": "One sweet Tuesday night doesn't cancel out two weeks of confusing coldness."
+        },
+        {
+          "title": "Stop auditioning to earn consistency.",
+          "detail": "When someone genuinely likes you and is ready to show up, you won't need a detective board to figure it out."
+        },
+        {
+          "title": "Redirect your energy back into your own life.",
+          "detail": "Match people's actual consistency rather than their potential. Calm respect always beats anxious guessing."
+        }
+      ],
+      "bottom_block": {
+        "type": "script",
+        "label": "REMINDER TO TEXT YOURSELF",
+        "lines": [
+          "\"If I feel confused more often than I feel comfortable, that's already my answer.\""
+        ]
+      }
+    },
+    {
+      "number": 21,
+      "badge": "LAW 21",
+      "category": "CONVERSATIONAL GLITCHES",
+      "headline": "Laughing at a Joke You Didn't Hear Guarantees It Was Actually a Serious Question.",
+      "scene": [
+        "The cafeteria is loud, or somebody mumbles half a sentence while turning away. You already asked \"wait, what?\" twice, so social panic kicks in and you deploy the universal backup move: a bright little chuckle and a confident \"haha, totally!\"",
+        "Their smile drops slightly and they stare back waiting for an actual answer, because they had just asked what time your ride gets here or mentioned their dog had to go to the vet."
+      ],
+      "brain_check": {
+        "concept": "SOCIAL CONFORMITY REFLEX",
+        "body": "We fake-laugh when we miss a sentence because our brains fear looking rude or slow if we ask for a third repeat. Ironically, smiling through an unheard question creates far more awkwardness than simply admitting the room is loud. People genuinely appreciate when you care enough to actually hear them."
+      },
+      "recto_anchor": {
+        "type": "card",
+        "title": "GRACEFUL COURSE-CORRECTION",
+        "columns": [
+          {
+            "heading": "THE DOUBLE-DOWN TRAP",
+            "items": [
+              "Keep nodding blindly and hope context saves you.",
+              "Freeze in silent panic when they stare back."
+            ]
+          },
+          {
+            "heading": "THE CLEAN RESET",
+            "items": [
+              "Stop immediately, laugh lightly at yourself, and admit you missed it.",
+              "Lean in closer so they know you actually want to hear them."
+            ]
+          }
+        ]
+      },
+      "reset_steps": [
+        {
+          "title": "Catch it within two seconds and own it honestly.",
+          "detail": "Honesty instantly flips an awkward moment into a warm, human one."
+        },
+        {
+          "title": "Blame the noise level, not your brain.",
+          "detail": "Crowded gyms, buses, and cafeterias are acoustic nightmares; everybody misses half of what's said there."
+        },
+        {
+          "title": "Retire the polite fake-laugh permanently.",
+          "detail": "Asking \"wait, say that one more time?\" shows real interest, never incompetence."
+        }
+      ],
+      "bottom_block": {
+        "type": "prompt",
+        "label": "YOUR TURN · AWKWARDNESS HALL OF FAME",
+        "prompt_text": "What is one mildly awkward moment you survived last year that already feels funny (or totally forgettable) today?",
+        "lines": 2
+      }
+    }
+  ],
+  "reset_lab": {
+    "kicker": "CHAPTER 03 · RESET LAB",
+    "title": "The 10-Second Awkwardness Recovery Card",
+    "intro": "Awkward moments lose almost all their power the second you stop treating them like a public emergency.",
+    "checklist_title": "1. RAPID HALLWAY & CRUSH RESETS",
+    "checklist": [
+      { "crisis": "Waved at a non-waver", "move": "Drop your hand casually, grin lightly, keep walking without weird disguises." },
+      { "crisis": "Tripped near your crush", "move": "Pick up your stuff calmly; remember small flaws raise likability." },
+      { "crisis": "Said \"You too!\" weirdly", "move": "Smile and move on; service workers forget it in twelve seconds." },
+      { "crisis": "Forgot a name instantly", "move": "Ask cleanly within ten minutes and repeat their name once out loud." },
+      { "crisis": "Caught in mixed signals", "move": "Stop decoding texts; measure steady consistency over highlight nights." }
+    ],
+    "desk_resets_title": "2. THE 90-SECOND EMBARRASSMENT RULE",
+    "desk_resets": [
+      "The chemical blush and heat flush only last about 90 seconds if you stop replaying the clip in your head.",
+      "Shift focus outward: name three physical colors or sounds in the room to pull attention off your own face.",
+      "Ask yourself honestly: will anyone else in this hallway remember this on Friday? Almost always no."
+    ],
+    "prompt_title": "3. MY DEADPAN RECOVERY ONE-LINER",
+    "prompt_subtitle": "Pick or write one breezy line that sounds naturally like you when gravity or autopilot strikes:",
+    "prompt_lines": 3
+  }
+}

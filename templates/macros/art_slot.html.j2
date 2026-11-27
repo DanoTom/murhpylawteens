@@ -1,0 +1,32 @@
+{# ==========================================================================
+   art_slot.html.j2 — Zero-Reflow Locked Illustration Container
+   If /assets/illustrations/<filename> exists -> embeds final 300 DPI PNG.
+   Otherwise -> renders exact physical inch-locked architectural placeholder.
+   Swapping placeholder -> real PNG guarantees ZERO pagination drift.
+   ========================================================================== #}
+
+{% macro render_art_slot(asset_id, assets_map, extra_class="") %}
+  {% set asset = assets_map[asset_id] %}
+  {% set is_banner = (asset.tier == "editorial_banner") %}
+  <div class="art-slot {{ extra_class }}"
+       style="width: {{ asset.print_width_in }}in; height: {{ asset.print_height_in }}in;"
+       data-asset-id="{{ asset.id }}"
+       data-asset-status="{{ 'live' if asset._exists else 'placeholder' }}">
+    {% if asset._exists %}
+      <img class="art-img"
+           src="{{ asset._file_uri }}"
+           alt="{{ asset.scene_summary }}" />
+    {% else %}
+      <div class="art-placeholder {% if is_banner %}art-placeholder--banner{% endif %}">
+        <div class="art-placeholder__tag">EXTERNAL ART SLOT · 300 DPI B&amp;W INK</div>
+        <div class="art-placeholder__filename">{{ asset.filename }}</div>
+        <div class="art-placeholder__specs">
+          {{ "%.2f"|format(asset.print_width_in) }} &times; {{ "%.2f"|format(asset.print_height_in) }} in
+          &middot; {{ asset.px_width_300dpi }} &times; {{ asset.px_height_300dpi }} px
+          &middot; {{ asset.aspect_ratio }}
+        </div>
+        <div class="art-placeholder__scene">{{ asset.scene_summary }}</div>
+      </div>
+    {% endif %}
+  </div>
+{% endmacro %}

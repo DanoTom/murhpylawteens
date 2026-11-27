@@ -1,0 +1,419 @@
+/* ==========================================================================
+   cover.css — KDP Print-Ready Full Wraparound Paperback Cover
+   Trim: 6.000 x 9.000 in | 136 pp. White Paper Spine: 0.306 in | Bleed: 0.125 in
+   Total Canvas: 12.556 x 9.250 in (3767 x 2775 px @ 300 DPI)
+   ========================================================================== */
+
+@page {
+  size: 12.556in 9.25in;
+  margin: 0;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --cream: #FAF5EC;
+  --navy: #1B1F3B;
+  --coral: #E85D4A;
+  --marigold: #F2B84B;
+  --sage: #3D9A8B;
+  --muted-navy: #424866;
+}
+
+html, body {
+  width: 12.556in;
+  height: 9.25in;
+  background-color: var(--cream);
+  color: var(--navy);
+  font-family: "Source Serif 4", Georgia, serif;
+  overflow: hidden;
+}
+
+.cover-wrap {
+  position: relative;
+  width: 12.556in;
+  height: 9.25in;
+  background-color: var(--cream);
+}
+
+/* ==================== BACK COVER (0.000 in -> 6.125 in) ==================== */
+.cover-back {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 6.125in;
+  height: 9.25in;
+  /* Live area inside 0.125in outer bleed + 0.55in editorial margin */
+  padding: 0.675in 0.55in 0.55in 0.675in;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.back-kicker {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 7pt;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--coral);
+  margin-bottom: 10pt;
+}
+
+.back-headline {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 16.5pt;
+  font-weight: 700;
+  line-height: 1.18;
+  letter-spacing: -0.015em;
+  color: var(--navy);
+  margin-bottom: 12pt;
+  hyphens: none;
+}
+
+.back-rule {
+  width: 56pt;
+  height: 2.25pt;
+  background: var(--coral);
+  margin-bottom: 13pt;
+}
+
+.back-copy p {
+  font-size: 9.5pt;
+  line-height: 1.5;
+  color: var(--navy);
+  margin-bottom: 9pt;
+  hyphens: none;
+}
+
+.back-list-title {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 7.5pt;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--navy);
+  margin-top: 8pt;
+  margin-bottom: 6pt;
+}
+
+.back-list {
+  list-style: none;
+  margin-bottom: 10pt;
+}
+
+.back-list li {
+  font-size: 9pt;
+  line-height: 1.42;
+  padding-left: 11pt;
+  position: relative;
+  margin-bottom: 5pt;
+  color: var(--navy);
+  hyphens: none;
+}
+
+.back-list li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: var(--coral);
+  font-weight: 700;
+}
+
+.back-bottom-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-top: 4pt;
+}
+
+.back-spot-zone {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.back-spot-slot {
+  width: 2.0in;
+  height: 2.0in;
+  margin-bottom: 10pt;
+}
+
+.back-spot-slot img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.back-spot-placeholder {
+  width: 100%;
+  height: 100%;
+  border: 0.9pt dashed var(--sage);
+  background: rgba(61, 154, 139, 0.06);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 8pt;
+}
+
+.back-imprint {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 7pt;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--muted-navy);
+}
+
+/* Reserved KDP Barcode Area: 2.00 x 1.20 in, bottom-right of back cover */
+.barcode-box {
+  width: 2.0in;
+  height: 1.2in;
+  /* Pure clear space in final print mode; styled softly in proof-guides mode */
+}
+
+.proof-guides .barcode-box {
+  border: 0.85pt dashed var(--coral);
+  background: rgba(232, 93, 74, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 6.5pt;
+  color: var(--coral);
+  padding: 6pt;
+}
+
+/* ==================== SPINE (6.125 in -> 6.431 in; width 0.306 in) ==================== */
+.cover-spine {
+  position: absolute;
+  left: 6.125in;
+  top: 0;
+  width: 0.306in;
+  height: 9.25in;
+  background-color: var(--navy);
+  overflow: hidden;
+}
+
+.spine-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 7.4in;
+  text-align: center;
+  transform: translate(-50%, -50%) rotate(90deg);
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 7.5pt;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--cream);
+  white-space: nowrap;
+}
+
+.spine-dot {
+  color: var(--marigold);
+  margin: 0 4pt;
+}
+
+/* ==================== FRONT COVER (6.431 in -> 12.556 in; width 6.125 in) ==================== */
+.cover-front {
+  position: absolute;
+  left: 6.431in;
+  top: 0;
+  width: 6.125in;
+  height: 9.25in;
+  overflow: hidden;
+}
+
+/* Full-bleed live artwork layer (6.125 x 9.25 in @ 300 DPI) */
+.front-bg-img {
+  position: absolute;
+  inset: 0;
+  width: 6.125in;
+  height: 9.25in;
+  object-fit: cover;
+  display: block;
+  z-index: 1;
+}
+
+/* Editorial Front Frame & Vector Typography Layer (centered on 6.00 in trim, left=0 .. right=6.00) */
+.front-content {
+  position: relative;
+  z-index: 2;
+  width: 6.00in;
+  height: 9.00in;
+  margin-top: 0.125in;
+  margin-left: 0;
+  padding: 0.44in 0.42in 0.36in;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+}
+
+/* Upper 42% Clean Vector Typography Zone */
+.front-type-zone {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.front-top-rule {
+  width: 100%;
+  border-top: 1.5pt solid var(--navy);
+  border-bottom: 0.6pt solid var(--navy);
+  height: 4.5pt;
+  margin-bottom: 16pt;
+}
+
+.front-title {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 34pt;
+  font-weight: 700;
+  line-height: 1.04;
+  letter-spacing: -0.022em;
+  color: var(--navy);
+  margin-bottom: 12pt;
+  hyphens: none;
+}
+
+.front-title-line {
+  display: block;
+  white-space: nowrap;
+}
+
+.front-title-accent {
+  color: var(--coral);
+}
+
+.front-divider {
+  width: 72pt;
+  height: 2.5pt;
+  background: var(--coral);
+  margin-bottom: 12pt;
+}
+
+.front-subtitle {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 9.1pt;
+  font-weight: 600;
+  line-height: 1.44;
+  color: var(--navy);
+  max-width: 4.15in;
+  hyphens: none;
+}
+
+/* Lower-Center Hero Art Slot Placeholder (42% -> 90% zone; hidden once live cover_front.png exists) */
+.front-art-placeholder {
+  width: 4.65in;
+  height: 3.95in;
+  border: 1.1pt dashed var(--coral);
+  background: rgba(232, 93, 74, 0.045);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16pt;
+  margin: 6pt 0;
+}
+
+.ph-tag {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 7pt;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--coral);
+  border: 0.6pt solid var(--coral);
+  padding: 2pt 6pt;
+  margin-bottom: 6pt;
+}
+
+.ph-file {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 9.5pt;
+  font-weight: 500;
+  color: var(--navy);
+  margin-bottom: 4pt;
+}
+
+.ph-spec {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 7.5pt;
+  font-weight: 600;
+  color: var(--muted-navy);
+  margin-bottom: 6pt;
+}
+
+.ph-scene {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 8.3pt;
+  font-style: italic;
+  line-height: 1.38;
+  color: var(--muted-navy);
+  max-width: 92%;
+}
+
+/* Bottom 8% Author Anchor */
+.front-author-zone {
+  width: 100%;
+  padding-top: 6pt;
+}
+
+.front-author {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 13pt;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--navy);
+}
+
+/* ==================== OPTIONAL KDP TRIM / BLEED PROOF GUIDES ==================== */
+.guide-overlay {
+  display: none;
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  pointer-events: none;
+}
+
+.proof-guides .guide-overlay {
+  display: block;
+}
+
+.guide-trim-box {
+  position: absolute;
+  left: 0.125in;
+  top: 0.125in;
+  width: 12.306in;
+  height: 9.00in;
+  border: 0.6pt dashed #00AEEF;
+}
+
+.guide-spine-left {
+  position: absolute;
+  left: 6.125in;
+  top: 0;
+  bottom: 0;
+  border-left: 0.6pt dashed #EC008C;
+}
+
+.guide-spine-right {
+  position: absolute;
+  left: 6.431in;
+  top: 0;
+  bottom: 0;
+  border-left: 0.6pt dashed #EC008C;
+}

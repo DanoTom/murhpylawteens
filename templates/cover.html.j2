@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8" />
+  <title>{{ meta.title }} — KDP Print Cover Wrap (136 pp.)</title>
+  <link rel="stylesheet" href="../styles/tokens.css" />
+  <link rel="stylesheet" href="../styles/cover.css" />
+</head>
+<body class="{% if show_guides %}proof-guides{% endif %}">
+
+  <div class="cover-wrap">
+
+    {# ==================== BACK COVER ==================== #}
+    <section class="cover-back">
+      <div>
+        <div class="back-kicker">YOUNG ADULT NONFICTION &middot; AGES 13–17</div>
+        <h2 class="back-headline">
+          You can&rsquo;t stop bad timing from crashing a Tuesday. You can stop letting five weird seconds ruin your whole week.
+        </h2>
+        <div class="back-rule"></div>
+        <div class="back-copy">
+          <p>
+            Your phone holds four percent battery for two hours, then dies the exact second you need a ride. You wear white jeans once all semester, and your period shows up early. You wave warmly at someone waving behind you.
+          </p>
+          <p>
+            Most advice books for teens either talk to you like you&rsquo;re nine or hand out empty slogans like &ldquo;just be confident!&rdquo; This illustrated field guide skips the lectures and walks through <strong>50 painfully relatable everyday disasters</strong> with dry humor, real behavioral science, and practical tools you can use in sixty seconds flat.
+          </p>
+        </div>
+
+        <div class="back-list-title">INSIDE THIS ILLUSTRATED FIELD GUIDE</div>
+        <ul class="back-list">
+          <li><strong>50 Facing-Spread Murphy&rsquo;s Laws</strong> across school, friendships, group chats, crushes, family curfews, phones, bodies, and 2 a.m. brain spirals.</li>
+          <li><strong>Real Brain Science in Human English</strong> grounded in CBT, DBT, and social psychology, with zero toxic positivity.</li>
+          <li><strong>Zero-Cringe Emergency Scripts &amp; Interactive Reset Labs</strong>, plus a Pocket Emergency Toolkit and 3-Second Crisis Index.</li>
+        </ul>
+      </div>
+
+      <div class="back-bottom-row">
+        <div class="back-spot-zone">
+          <div class="back-spot-slot">
+            {% if back_art._exists %}
+              <img src="{{ back_art._file_uri }}" alt="{{ back_art.scene_summary }}" />
+            {% else %}
+              <div class="back-spot-placeholder">
+                <div class="ph-tag" style="color:#3D9A8B; border-color:#3D9A8B;">BACK SPOT · 300 DPI</div>
+                <div class="ph-file" style="font-size:8pt;">{{ back_art.filename }}</div>
+                <div class="ph-spec" style="font-size:6.8pt;">2.00 &times; 2.00 in &middot; 600 &times; 600 px</div>
+              </div>
+            {% endif %}
+          </div>
+          <div class="back-imprint">{{ meta.imprint }}</div>
+        </div>
+
+        {# Reserved KDP Barcode Box (2.00 x 1.20 in clear zone) #}
+        <div class="barcode-box">
+          {% if show_guides %}
+            KDP ISBN BARCODE ZONE<br/>2.00 &times; 1.20 in (KEEP CLEAR)
+          {% endif %}
+        </div>
+      </div>
+    </section>
+
+    {# ==================== SPINE (0.306 in) ==================== #}
+    <section class="cover-spine">
+      <div class="spine-text">
+        MURPHY&rsquo;S LAW FOR TEEN GIRLS <span class="spine-dot">&bull;</span> EMILY J. WINTERS
+      </div>
+    </section>
+
+    {# ==================== FRONT COVER ==================== #}
+    <section class="cover-front">
+      {% if front_art._exists %}
+        <img class="front-bg-img" src="{{ front_art._file_uri }}" alt="{{ front_art.scene_summary }}" />
+      {% endif %}
+
+      <div class="front-content">
+        <div class="front-type-zone">
+          <div class="front-top-rule"></div>
+          <h1 class="front-title">
+            <span class="front-title-line">Murphy<span class="front-title-accent">&rsquo;</span>s Law</span>
+            <span class="front-title-line">for Teen Girls</span>
+          </h1>
+          <div class="front-divider"></div>
+          <p class="front-subtitle">
+            An Illustrated Field Guide to 50 Real-Life Plot Twists, Zero-Cringe Scripts, and Practical Brain Resets for Overthinking, Confidence, and Everyday Chaos
+          </p>
+        </div>
+
+        {% if not front_art._exists %}
+          <div class="front-art-placeholder">
+            <div class="ph-tag">FRONT COVER ARTWORK SLOT · 300 DPI COLOR</div>
+            <div class="ph-file">{{ front_art.filename }}</div>
+            <div class="ph-spec">Full Bleed Canvas: 6.125 &times; 9.25 in &middot; 1838 &times; 2775 px &middot; 2:3</div>
+            <div class="ph-scene">
+              Upper 42% &amp; bottom 8% remain open warm cream (#FAF5EC) behind vector type; lower-center hero scene sits cleanly inside this exact zone.
+            </div>
+          </div>
+        {% endif %}
+
+        <div class="front-author-zone">
+          <div class="front-author">{{ meta.author }}</div>
+        </div>
+      </div>
+    </section>
+
+    {# Optional Trim & Spine Proof Guides Overlay #}
+    <div class="guide-overlay">
+      <div class="guide-trim-box"></div>
+      <div class="guide-spine-left"></div>
+      <div class="guide-spine-right"></div>
+    </div>
+
+  </div>
+
+</body>
+</html>
