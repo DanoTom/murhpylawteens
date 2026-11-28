@@ -133,7 +133,7 @@ On Amazon.com mobile search, shoppers see the **first ~60–75 characters** clea
   - Estimated KDP B&W print cost (136 pp., regular `6 × 9 in` trim, 55 lb white paper): **`~$2.63–$2.65 USD`**.
   - **Aggressive Launch Price (Weeks 1–4 — Matching #1 Leader `B0GWHHP5NQ` for Max Conversion & Review Velocity):** **`$11.99 USD`** → Net royalty: `$11.99 × 0.60 − $2.63 = ~$4.56/copy`. Matches Veda Sharp's exact price point while delivering a visibly superior bookstore cover, 30 more pages, 51 real ink illustrations, and zero AI errors.
   - **Post-Traction Scale Price (After First 10–15 Verified Reviews / 4.8★+):** **`$12.99 USD`** → Net royalty: `$12.99 × 0.60 − $2.63 = ~$5.16/copy` (still $1.48 under the $14.47 niche median and $2.00 under Jordan Lawson / Lily Wilder at $14.99, maximizing conversion velocity while expanding PPC headroom).
-  - **Future Kindle eBook Companion:** **`$7.99–$8.99 USD`** (70% royalty = `~$5.50–$6.20/copy`; undercuts Isabelle Webster's $9.99).
+  - **Kindle eBook Companion (`output/murphys-law-for-teen-girls-kindle.epub`, `1.47 MB` + `output/cover-kindle-ebook.jpg`, `1600 × 2560 px`):** Launch at **`$4.99 USD`** (`70% royalty − $0.22 delivery fee ≈ $3.34 net`) → scale to **`$5.99 USD`** (`~$4.04 net`) after initial reviews. Enroll in **KDP Select** (Kindle Unlimited / Kindle+) for the first 90 days to capture KU page-reads, unify reviews with the Paperback, and stay eligible for Amazon's free **KDP Virtual Voice** invitation.
   - **Optional Q4 Gift Hardcover SKU:** **`$18.99–$19.99 USD`** (case laminate matte — high gift AOV for holidays).
 
 ---

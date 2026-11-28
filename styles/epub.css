@@ -1,0 +1,628 @@
+/* ==========================================================================
+   epub.css — Reflowable EPUB 3 Stylesheet (Amazon KDP Enhanced Typesetting)
+   Murphy's Law for Teen Girls — Emily J. Winters
+   Designed for Kindle Paperwhite (E-Ink), Kindle iOS/Android (Light, Sepia,
+   and Dark Mode), and KFX Enhanced Typesetting.
+   - Never hardcodes body foreground color so Dark Mode inverts cleanly.
+   - Uses em/% relative units so reader font-size scaling works natively.
+   - Protects pure-black B&W ink PNGs with #FFFFFF mat in Dark Mode.
+   ========================================================================== */
+
+body {
+  margin: 0;
+  padding: 0 3%;
+  line-height: 1.5;
+  text-align: left;
+  hyphens: none;
+  -webkit-hyphens: none;
+}
+
+p {
+  margin: 0 0 0.85em 0;
+  text-indent: 0;
+  orphans: 2;
+  widows: 2;
+}
+
+h1, h2, h3, h4 {
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.2;
+  page-break-after: avoid;
+  break-after: avoid;
+  hyphens: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: underline;
+}
+
+/* ==================== FRONT MATTER ==================== */
+.cover-page {
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+.cover-page img {
+  max-width: 100%;
+  max-height: 100%;
+  height: auto;
+}
+
+.title-block {
+  text-align: center;
+  margin: 12% auto 8% auto;
+  padding: 0 4%;
+}
+
+.eyebrow {
+  font-family: sans-serif;
+  font-size: 0.72em;
+  font-weight: bold;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  margin-bottom: 1em;
+}
+
+.book-title {
+  font-size: 2.1em;
+  font-weight: bold;
+  margin: 0 0 0.45em 0;
+  line-height: 1.1;
+}
+
+.title-rule {
+  width: 32%;
+  border: 0;
+  border-top: 2px solid currentColor;
+  margin: 1.1em auto;
+}
+
+.book-subtitle {
+  font-size: 1.02em;
+  font-style: italic;
+  line-height: 1.45;
+  margin: 0 auto 2.4em auto;
+  max-width: 34em;
+}
+
+.book-author {
+  font-family: sans-serif;
+  font-size: 1.05em;
+  font-weight: bold;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin: 2.2em 0 0.3em 0;
+}
+
+.book-imprint {
+  font-family: sans-serif;
+  font-size: 0.78em;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  opacity: 0.8;
+}
+
+.copyright-block {
+  font-size: 0.86em;
+  line-height: 1.5;
+  margin-top: 2em;
+}
+
+.copyright-title {
+  font-family: Georgia, serif;
+  font-weight: bold;
+  font-size: 1.1em;
+  margin-bottom: 0.25em;
+}
+
+.copyright-meta {
+  margin-top: 1.4em;
+  padding-top: 0.8em;
+  border-top: 1px solid #888888;
+  font-family: sans-serif;
+  font-size: 0.88em;
+}
+
+.dedication-block {
+  text-align: center;
+  margin: 14% auto 10% auto;
+  max-width: 30em;
+}
+
+.dedication-text {
+  font-style: italic;
+  font-size: 1.05em;
+  line-height: 1.6;
+  margin-bottom: 2.2em;
+}
+
+.epigraph-box {
+  border-top: 1px solid #888888;
+  border-bottom: 1px solid #888888;
+  padding: 1.1em 0.6em;
+}
+
+.epigraph-quote {
+  font-size: 1.02em;
+  line-height: 1.5;
+  margin-bottom: 0.5em;
+}
+
+.epigraph-credit {
+  font-family: sans-serif;
+  font-size: 0.76em;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  opacity: 0.8;
+}
+
+/* ==================== IN-BOOK TOC & CRISIS INDEX ==================== */
+.section-kicker {
+  font-family: sans-serif;
+  font-size: 0.72em;
+  font-weight: bold;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin: 0 0 0.4em 0;
+  opacity: 0.8;
+}
+
+.section-heading {
+  font-size: 1.65em;
+  font-weight: bold;
+  margin: 0 0 0.75em 0;
+  padding-bottom: 0.35em;
+  border-bottom: 2px solid currentColor;
+}
+
+.toc-list {
+  list-style: none;
+  margin: 0.8em 0 1.4em 0;
+  padding: 0;
+}
+
+.toc-list li {
+  margin: 0 0 0.65em 0;
+  padding: 0 0 0.55em 0;
+  border-bottom: 1px dotted #999999;
+}
+
+.toc-label {
+  font-family: sans-serif;
+  font-size: 0.75em;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  display: block;
+  opacity: 0.78;
+}
+
+.toc-link {
+  font-family: Georgia, serif;
+  font-size: 1.05em;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.toc-sub {
+  font-family: sans-serif;
+  font-size: 0.8em;
+  opacity: 0.78;
+  margin-left: 0.4em;
+}
+
+/* ==================== ILLUSTRATIONS (DARK-MODE SAFE) ==================== */
+.art-wrap {
+  margin: 1em auto 1.15em auto;
+  padding: 0.45em;
+  background-color: #FFFFFF;
+  border: 1px solid #DDDDDD;
+  border-radius: 4px;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+.art-wrap img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  height: auto;
+}
+
+.art-wrap--opener {
+  max-width: 24em;
+}
+
+.art-wrap--opener img {
+  max-height: 14.5em;
+  width: auto;
+}
+
+.art-wrap--spot {
+  max-width: 22em;
+}
+
+.art-wrap--spot img {
+  max-height: 12.5em;
+  width: auto;
+}
+
+.art-wrap--banner {
+  max-width: 30em;
+}
+
+/* ==================== CHAPTER OPENERS ==================== */
+.chapter-opener {
+  text-align: center;
+  margin: 0.4em 0 0.85em 0;
+}
+
+.chapter-kicker {
+  font-family: sans-serif;
+  font-size: 0.74em;
+  font-weight: bold;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  margin-bottom: 0.3em;
+}
+
+.chapter-title {
+  font-size: 1.7em;
+  font-weight: bold;
+  margin: 0 0 0.25em 0;
+}
+
+.chapter-subtitle {
+  font-size: 0.98em;
+  font-style: italic;
+  margin: 0 0 0.75em 0;
+  opacity: 0.85;
+}
+
+.chapter-hook {
+  text-align: left;
+  font-size: 0.94em;
+  line-height: 1.48;
+  padding: 0.65em 0.8em;
+  border-top: 1px solid #888888;
+  border-bottom: 1px solid #888888;
+  margin: 0.75em 0 1em 0;
+}
+
+/* ==================== LAW SPREADS (REFLOWABLE) ==================== */
+.law-section {
+  page-break-before: always;
+  break-before: page;
+  margin-top: 0.4em;
+}
+
+.law-meta {
+  font-family: sans-serif;
+  font-size: 0.74em;
+  font-weight: bold;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding-bottom: 0.45em;
+  border-bottom: 2px solid currentColor;
+  margin-bottom: 0.75em;
+}
+
+.law-badge {
+  display: inline-block;
+  padding: 0.15em 0.55em;
+  border: 1.5px solid currentColor;
+  margin-right: 0.6em;
+}
+
+.law-headline {
+  font-size: 1.42em;
+  font-weight: bold;
+  line-height: 1.22;
+  margin: 0 0 0.8em 0;
+}
+
+.brain-check {
+  margin: 1.15em 0 1.25em 0;
+  padding: 0.8em 0.95em;
+  border-left: 3.5px solid currentColor;
+  border-top: 1px solid #999999;
+  border-bottom: 1px solid #999999;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+.brain-check-head {
+  font-family: sans-serif;
+  font-size: 0.74em;
+  font-weight: bold;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 0.45em;
+}
+
+.brain-check-body {
+  font-size: 0.93em;
+  line-height: 1.48;
+  margin: 0;
+}
+
+/* ==================== COMPARATIVE REALITY CARDS (MOBILE-SAFE) ==================== */
+.reality-card {
+  margin: 1.05em 0 1.2em 0;
+  padding: 0.85em 0.95em;
+  border: 1.5px solid #888888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+.reality-card-title {
+  font-family: sans-serif;
+  font-size: 0.78em;
+  font-weight: bold;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding-bottom: 0.45em;
+  margin-bottom: 0.65em;
+  border-bottom: 1px solid #888888;
+}
+
+.reality-col {
+  margin-bottom: 0.75em;
+}
+
+.reality-col:last-child {
+  margin-bottom: 0;
+}
+
+.reality-colhead {
+  font-family: sans-serif;
+  font-size: 0.74em;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 0.3em;
+  opacity: 0.85;
+}
+
+.reality-list {
+  margin: 0 0 0 1.2em;
+  padding: 0;
+  font-size: 0.92em;
+}
+
+.reality-list li {
+  margin-bottom: 0.3em;
+}
+
+/* ==================== 3-STEP PLOT-TWIST RESET ==================== */
+.reset-block {
+  margin: 1.1em 0 1.2em 0;
+}
+
+.reset-kicker {
+  font-family: sans-serif;
+  font-size: 0.76em;
+  font-weight: bold;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid #888888;
+  margin-bottom: 0.7em;
+}
+
+.reset-step {
+  margin: 0 0 0.7em 0;
+  line-height: 1.46;
+}
+
+.reset-num {
+  font-family: monospace;
+  font-weight: bold;
+  margin-right: 0.35em;
+}
+
+.reset-title {
+  font-weight: bold;
+}
+
+/* ==================== SCRIPTS & EBOOK PROMPTS ==================== */
+.script-card,
+.prompt-card {
+  margin: 1.15em 0 1.3em 0;
+  padding: 0.85em 0.95em;
+  border: 1.5px solid currentColor;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+.card-label {
+  font-family: sans-serif;
+  font-size: 0.73em;
+  font-weight: bold;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 0.5em;
+  display: block;
+}
+
+.script-line {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.92em;
+  line-height: 1.48;
+  margin: 0 0 0.45em 0;
+}
+
+.script-line:last-child {
+  margin-bottom: 0;
+}
+
+.prompt-text {
+  font-style: italic;
+  font-size: 0.95em;
+  margin-bottom: 0.45em;
+}
+
+.prompt-hint {
+  font-family: sans-serif;
+  font-size: 0.76em;
+  opacity: 0.78;
+  margin: 0;
+}
+
+/* ==================== BINGO, RESET LABS & TOOLKIT ==================== */
+.bingo-list {
+  list-style: none;
+  margin: 0.9em 0 1.2em 0;
+  padding: 0;
+}
+
+.bingo-list li {
+  padding: 0.45em 0.5em;
+  border-bottom: 1px dotted #999999;
+  font-size: 0.95em;
+}
+
+.score-box {
+  border: 1px solid #888888;
+  padding: 0.75em 0.9em;
+  margin-top: 1em;
+  font-size: 0.9em;
+}
+
+.lab-section {
+  page-break-before: always;
+  break-before: page;
+}
+
+.lab-subhead {
+  font-family: sans-serif;
+  font-size: 0.78em;
+  font-weight: bold;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin: 1.2em 0 0.55em 0;
+  padding-bottom: 0.25em;
+  border-bottom: 1px solid #888888;
+}
+
+.triage-item {
+  margin-bottom: 0.65em;
+  padding-bottom: 0.55em;
+  border-bottom: 1px dotted #999999;
+  font-size: 0.94em;
+}
+
+.triage-crisis {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 0.15em;
+}
+
+.bullet-list {
+  margin: 0.4em 0 1em 1.25em;
+  padding: 0;
+}
+
+.bullet-list li {
+  margin-bottom: 0.45em;
+  font-size: 0.94em;
+}
+
+.tk-card {
+  margin: 0 0 0.95em 0;
+  padding: 0.75em 0.9em;
+  border: 1px solid #888888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+.tk-card-title {
+  font-family: Georgia, serif;
+  font-weight: bold;
+  font-size: 1.04em;
+  margin-bottom: 0.2em;
+}
+
+.tk-card-when {
+  font-family: sans-serif;
+  font-size: 0.75em;
+  font-weight: bold;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  opacity: 0.8;
+  margin-bottom: 0.35em;
+}
+
+.script-bank-group {
+  margin-bottom: 1.2em;
+}
+
+.script-bank-cat {
+  font-family: sans-serif;
+  font-size: 0.78em;
+  font-weight: bold;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding-bottom: 0.25em;
+  border-bottom: 1.5px solid currentColor;
+  margin-bottom: 0.55em;
+}
+
+.resource-item {
+  margin-bottom: 1em;
+  padding-bottom: 0.8em;
+  border-bottom: 1px dotted #999999;
+}
+
+.resource-name {
+  font-family: Georgia, serif;
+  font-weight: bold;
+  font-size: 1.02em;
+}
+
+.resource-contact {
+  font-family: monospace;
+  font-size: 0.88em;
+  font-weight: bold;
+  margin: 0.2em 0 0.3em 0;
+}
+
+.crisis-list {
+  list-style: none;
+  margin: 0.8em 0 1.4em 0;
+  padding: 0;
+}
+
+.crisis-list li {
+  padding: 0.42em 0;
+  border-bottom: 1px dotted #999999;
+  font-size: 0.95em;
+}
+
+.crisis-list a {
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.crisis-arrow {
+  font-family: sans-serif;
+  font-size: 0.82em;
+  opacity: 0.75;
+  margin-left: 0.4em;
+  white-space: nowrap;
+}
+
+.signoff-block {
+  margin: 1.4em 0 1.2em 0;
+}
+
+.signoff-name {
+  font-family: Georgia, serif;
+  font-size: 1.15em;
+  font-style: italic;
+  font-weight: bold;
+  margin-top: 0.25em;
+}

@@ -3,20 +3,24 @@
 **Estado actual:** **100% COMPLETADO, PULIDO Y AUDITADO PARA AMAZON KDP (`--release PASSED`).**
 - **Interior KDP:** [`output/interior-kdp-final.pdf`](output/interior-kdp-final.pdf) — **136 páginas exactas** (`6.00 × 9.00 in`, No Bleed, 55 lb White Paper, 50 Leyes + 7 Reset Labs + Part II Toolkit, **`51/51` ilustraciones B&N reales a 375 DPI** — **80% de las 50 Leyes ilustradas** + 10 tarjetas comparativas clave — fondo `#FFFFFF` puro, `10/10` fuentes TrueType embebidas, **`0` guiones largos**, `0` errores, `0` warnings).
 - **Portada Wraparound KDP:** [`output/cover-kdp-wrap.pdf`](output/cover-kdp-wrap.pdf) — **`12.556 × 9.250 in`** (lomo `0.306 in`, sangrado `0.125 in`, título frontal `44 pt` + subtítulo `10.4 pt` en pirámide balanceada para máxima conversión móvil, `cover_front.png` + `cover_back_spot.png` reales a 300+ DPI, zona de código de barras `2.00 × 1.20 in` despejada).
+- **Kindle eBook (EPUB 3 Refluyable):** [`output/murphys-law-for-teen-girls-kindle.epub`](output/murphys-law-for-teen-girls-kindle.epub) (`1.47 MB`, tarifa de entrega KDP ~`$0.22`, `51/51` ilustraciones B&N optimizadas Dark-Mode-safe, `86` enlaces e índice de crisis clickeable 1-tap, `0` guiones largos) + **Portada Kindle dedicada (`1600 × 2560 px`, 1.6:1):** [`output/cover-kindle-ebook.jpg`](output/cover-kindle-ebook.jpg).
 - **Contenido A+ Amazon KDP (5 Módulos Listos):** [`output/aplus/`](output/aplus/) — 5 banners editoriales 2× Retina (`1940 × 1200 px`, `< 500 KB` c/u) + 4 tarjetas cuadradas opcionales (`600 × 600 px`) + guía copy-paste de subida y Alt-Text SEO en [`output/aplus/KDP-APLUS-UPLOAD-GUIDE.md`](output/aplus/KDP-APLUS-UPLOAD-GUIDE.md).
 
 ---
 
 ## Subida a Amazon KDP (EE. UU.) — Resumen de Configuración
 
-1. **Archivo Interior:** `output/interior-kdp-final.pdf`
-   - Trim size: **`6 × 9 in`** • Bleed: **No Bleed** • Interior: **Black & White interior with White Paper** (136 págs.)
-2. **Archivo Portada:** `output/cover-kdp-wrap.pdf`
-   - Cover finish: **Matte** • KDP agrega automáticamente el código de barras en la zona despejada inferior derecha de la contraportada.
+1. **Paperback (Tapa Blanda):**
+   - **Interior:** `output/interior-kdp-final.pdf` (`6 × 9 in` • No Bleed • Black & White interior with White Paper • 136 págs.)
+   - **Portada:** `output/cover-kdp-wrap.pdf` (Cover finish: **Matte** • KDP agrega el código de barras en la zona despejada)
+   - **Pricing Paperback:** Lanzamiento agresivo **$11.99 USD** (~$4.56 netos) → escalar a **$12.99 USD** (~$5.16 netos) al superar las primeras 10–15 reseñas.
+2. **Kindle eBook (enlazado automáticamente al Paperback usando el MISMO Title, Subtitle y Author):**
+   - **Manuscrito:** `output/murphys-law-for-teen-girls-kindle.epub` (`EPUB 3`, refluyable, DRM opcional)
+   - **Portada eBook:** `output/cover-kindle-ebook.jpg` (`1600 × 2560 px` RGB JPG)
+   - **Pricing Kindle (70% royalty):** Lanzamiento **$4.99 USD** (~$3.34 netos tras ~$0.22 de entrega) → escalar a **$5.99 USD** (~$4.04 netos) • Recomendado: activar **KDP Select** (Kindle Unlimited / Kindle+) durante los primeros 90 días.
 3. **Metadatos, Keywords, Categorías y Descripción HTML:** copiar y pegar directo desde [`specs/01-teardown-and-strategy.md`](specs/01-teardown-and-strategy.md):
    - **Title:** `Murphy's Law for Teen Girls`
    - **Subtitle:** `An Illustrated Field Guide to 50 Real-Life Plot Twists, Zero-Cringe Scripts, and Practical Brain Resets for Overthinking, Confidence, and Everyday Chaos`
-   - **Pricing:** Lanzamiento agresivo **$11.99 USD** (~$4.56 netos, empatando al líder `B0GWHHP5NQ`) → escalar a **$12.99 USD** (~$5.16 netos) al superar las primeras 10–15 reseñas.
 
 ---
 
