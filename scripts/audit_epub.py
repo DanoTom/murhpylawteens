@@ -90,11 +90,24 @@ def main() -> int:
                     errors.append(f"XML parse error in {href}: {exc}")
                     continue
 
-                # Editorial hygiene checks on visible text
+                # Editorial & KDP Kindle compliance checks on visible text
                 if mtype == "application/xhtml+xml":
                     plain = "".join(root_el.itertext())
                     em_dashes += plain.count("\u2014")
-                    for pat in (r"page\s+134", r"page\s+1\s+to\s+page\s+136"):
+                    for pat in (
+                        r"page\s+134",
+                        r"page\s+1\s+to\s+page\s+136",
+                        r"\u2610",
+                        r"Scribble in the margins",
+                        r"Dog-ear the scripts",
+                        r"ORIGINAL FIELD ENTRY",
+                        r"CHECK AS YOU PACK",
+                        r"ruled prompts",
+                        r"two-page spread",
+                        r"exact spread",
+                        r"YOUR TURN",
+                        r"Printed in the United States",
+                    ):
                         if re.search(pat, plain, re.I):
                             stale_print_refs.append(f"{href}: matched '{pat}'")
 

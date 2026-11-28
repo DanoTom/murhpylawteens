@@ -218,8 +218,8 @@ a {
   margin: 1em auto 1.15em auto;
   padding: 0.45em;
   background-color: #FFFFFF;
-  border: 1px solid #DDDDDD;
-  border-radius: 4px;
+  border: none;
+  border-radius: 6px;
   text-align: center;
   page-break-inside: avoid;
   break-inside: avoid;

@@ -188,7 +188,10 @@ def main() -> int:
         'listed in the <a href="backmatter.xhtml#resources">Real Support Resources</a> section at the back of this guide.',
     )
     cp_lines = "".join(f"<p>{esc(ln)}</p>" for ln in meta["copyright"]["lines"])
-    cp_notes = "".join(f"<div>{esc(n)}</div>" for n in meta["copyright"]["production_notes"])
+    cp_notes = "".join(
+        f"<div>{esc(n.replace('Printed in the United States of America', 'Published in the United States of America'))}</div>"
+        for n in meta["copyright"]["production_notes"]
+    )
     title_body = (
         '<section epub:type="titlepage" class="title-block">\n'
         '  <div class="eyebrow">AN ILLUSTRATED FIELD GUIDE</div>\n'
@@ -272,10 +275,24 @@ def main() -> int:
     htu_lead = htu["lead"].replace("from page 1 to page 136 ", "")
     intro_p1 = "".join(f"<p>{esc(p)}</p>" for p in intro["page1_paragraphs"])
     intro_p2 = "".join(f"<p>{esc(p)}</p>" for p in intro["page2_paragraphs"])
-    htu_cards = "".join(
-        f'<div class="tk-card"><div class="tk-card-when">{esc(part["tag"])}</div><p style="margin:0;">{esc(part["text"])}</p></div>'
-        for part in htu["anatomy"]
-    )
+    htu_cards_list = []
+    for part in htu["anatomy"]:
+        tag = part["tag"].replace("OR YOUR TURN", "OR QUICK REFLECTION")
+        txt = (
+            part["text"]
+            .replace(
+                "Every law gets a dedicated two-page spread. On the left, we name the exact everyday plot twist",
+                "Every law opens with a quick real-world snapshot naming the exact everyday plot twist",
+            )
+            .replace(
+                "plus short ruled prompts so you can save the comebacks that fit your voice.",
+                "plus quick reflections so you can pick the comebacks that fit your voice.",
+            )
+        )
+        htu_cards_list.append(
+            f'<div class="tk-card"><div class="tk-card-when">{esc(tag)}</div><p style="margin:0;">{esc(txt)}</p></div>'
+        )
+    htu_cards = "".join(htu_cards_list)
     pledge_li = "".join(f"<li>{esc(x)}</li>" for x in htu["pledge_items"])
     intro_body = (
         f'<section id="intro" epub:type="introduction">\n'
@@ -301,9 +318,13 @@ def main() -> int:
     )
     xhtml_files.append(("intro.xhtml", intro["title"], xhtml_doc(intro["title"], intro_body)))
 
-    # 2f. Field Bingo
+    # 2f. Field Bingo (Kindle-native Mental Scoreboard — zero fillable checkboxes)
     bingo = meta["bingo"]
-    bingo_items = "".join(f"<li>&#x2610;&#x00A0; {esc(sq)}</li>" for sq in bingo["squares"])
+    bingo_sub_ebook = "Count how many of these sixteen everyday plot twists you have personally survived. Four or more officially qualifies you as a senior researcher."
+    bingo_items = "".join(
+        f'<li><span class="reset-num">{idx:02d}.</span> {esc(sq)}</li>'
+        for idx, sq in enumerate(bingo["squares"], 1)
+    )
     score_rows = "".join(
         f'<p style="margin:0 0 0.35em 0;"><strong>{esc(r["range"])}:</strong> {esc(r["label"])}</p>'
         for r in bingo["score_key"]
@@ -312,13 +333,33 @@ def main() -> int:
         f'<section id="bingo">\n'
         f'  <div class="section-kicker">{esc(bingo["kicker"])}</div>\n'
         f'  <h1 class="section-heading">{esc(bingo["title"])}</h1>\n'
-        f'  <p>{esc(bingo["subtitle"])}</p>\n'
+        f'  <p>{esc(bingo_sub_ebook)}</p>\n'
         f'  {use_art(bingo["illustration_id"], "banner")}\n'
         f'  <ul class="bingo-list">{bingo_items}</ul>\n'
         f'  <div class="score-box">{score_rows}</div>\n'
         f'</section>'
     )
     xhtml_files.append(("bingo.xhtml", bingo["title"], xhtml_doc(bingo["title"], bingo_body)))
+
+    def adapt_prompt_for_ebook(text: str) -> str:
+        """Convert print write-in phrasing into natural Kindle reflection phrasing."""
+        replacements = [
+            ("Write one thing that will still be completely fine", "Think of one thing that will still be completely fine"),
+            ("List two qualities you actually feel good around", "Notice two qualities you actually feel good around"),
+            ("Write two cool or ordinary things your body lets you experience", "Think of two cool or ordinary things your body lets you experience"),
+            ("List two quick offline things you can jump straight into", "Pick two quick offline things you can jump straight into"),
+            ("Write one calm sentence in your own words you can borrow", "Pick one calm sentence in your own words you can borrow"),
+            ("Draft one warm, zero-guilt sentence you can save", "Pick one warm, zero-guilt sentence you can save"),
+            ("Pick or write one breezy line that sounds naturally like you", "Pick one breezy line that sounds naturally like you"),
+            ("Write one honest, calm sentence you could share", "Think of one honest, calm sentence you could share"),
+            ("Jot down two trusted people whose numbers you want locked in your head (write just initials here if you prefer privacy):", "Pick two trusted people whose phone numbers you want memorized before your battery hits 4%."),
+            ("Add anything unique to your routine", "Think of anything unique to your routine you should pack"),
+            ("Dump one looping worry here right now and tell your brain you\u2019ll review it after breakfast:", "Next time a worry loops at 2 a.m., park it in your phone Notes app or a bedside notepad and review it after breakfast."),
+        ]
+        out = text
+        for old, new in replacements:
+            out = out.replace(old, new)
+        return out.rstrip(":") + ("." if out.endswith(":") else "")
 
     # 2g. Chapters 01–07 (Opener + Laws + Reset Lab)
     for ch in chapters:
@@ -366,7 +407,7 @@ def main() -> int:
                     f'<span class="reset-title">{esc(step["title"])}</span> {esc(step["detail"])}</p>'
                 )
 
-            # Bottom Block: Script OR eBook Prompt
+            # Bottom Block: Script OR Kindle-Native Quick Reflection
             bb = law["bottom_block"]
             if bb["type"] == "script":
                 lines_html = "".join(f'<p class="script-line">{esc(ln)}</p>' for ln in bb["lines"])
@@ -377,11 +418,12 @@ def main() -> int:
                     f'</div>'
                 )
             else:
+                refl_label = bb["label"].replace("YOUR TURN", "QUICK REFLECTION")
+                refl_text = adapt_prompt_for_ebook(bb["prompt_text"])
                 bottom_html = (
                     f'<div class="prompt-card">'
-                    f'<span class="card-label">{esc(bb["label"])}</span>'
-                    f'<p class="prompt-text">{esc(bb["prompt_text"])}</p>'
-                    f'<p class="prompt-hint">Pause for 20 seconds and jot your answer in your phone Notes app, a notebook, or a Kindle highlight note.</p>'
+                    f'<span class="card-label">{esc(refl_label)}</span>'
+                    f'<p class="prompt-text" style="margin-bottom:0;">{esc(refl_text)}</p>'
                     f'</div>'
                 )
 
@@ -403,27 +445,28 @@ def main() -> int:
                 f'  </article>'
             )
 
-        # Chapter Reset Lab
+        # Chapter Reset Lab (Kindle-native Quick Reference — zero fillable checkboxes or write-in lines)
         lab = ch["reset_lab"]
+        lab_check_title = lab["checklist_title"].replace(" (CHECK AS YOU PACK)", "")
         triage_html = "".join(
-            f'<div class="triage-item"><span class="triage-crisis">&#x2610;&#x00A0; {esc(row["crisis"])}</span>'
+            f'<div class="triage-item"><span class="triage-crisis">&#x2022;&#x00A0; {esc(row["crisis"])}</span>'
             f'<span>{esc(row["move"])}</span></div>'
             for row in lab["checklist"]
         )
         desk_html = "".join(f"<li>{esc(item)}</li>" for item in lab["desk_resets"])
+        lab_prompt_sub = adapt_prompt_for_ebook(lab["prompt_subtitle"])
         parts.append(
             f'  <section class="lab-section">\n'
             f'    <div class="section-kicker">{esc(lab["kicker"])}</div>\n'
             f'    <h2 class="section-heading">{esc(lab["title"])}</h2>\n'
             f'    <p>{esc(lab["intro"])}</p>\n'
-            f'    <div class="lab-subhead">{esc(lab["checklist_title"])}</div>\n'
+            f'    <div class="lab-subhead">{esc(lab_check_title)}</div>\n'
             f'    {triage_html}\n'
             f'    <div class="lab-subhead">{esc(lab["desk_resets_title"])}</div>\n'
             f'    <ul class="bullet-list">{desk_html}</ul>\n'
             f'    <div class="prompt-card">\n'
             f'      <span class="card-label">{esc(lab["prompt_title"])}</span>\n'
-            f'      <p class="prompt-text">{esc(lab["prompt_subtitle"])}</p>\n'
-            f'      <p class="prompt-hint">Save your go-to line in your phone Notes app so it is one tap away when you need it.</p>\n'
+            f'      <p class="prompt-text" style="margin-bottom:0;">{esc(lab_prompt_sub)}</p>\n'
             f'    </div>\n'
             f'  </section>\n'
             f'</section>'
@@ -432,7 +475,7 @@ def main() -> int:
         ch_title = f"{ch['kicker']}: {ch['title']}"
         xhtml_files.append((f"{ch['id']}.xhtml", ch_title, xhtml_doc(ch_title, "\n".join(parts))))
 
-    # 2h. Part II: Pocket Emergency Toolkit (Opener + 8 Physical Resets + 18 Scripts + Write Your Own)
+    # 2h. Part II: Pocket Emergency Toolkit (Opener + 8 Physical Resets + 18 Scripts + 3-Part Personal Reset Method)
     pr = toolkit["physical_resets"]
     pr_items = pr["page1_items"] + pr["page2_items"]
     pr_html = "".join(
@@ -454,15 +497,20 @@ def main() -> int:
         for g in sb_groups
     )
 
-    wyo = toolkit["write_your_own"]
-    wyo_html = "".join(
-        f'<div class="prompt-card">'
-        f'<span class="card-label">LAW {num} &#x00B7; ORIGINAL FIELD ENTRY</span>'
-        f'<p class="prompt-text"><strong>The Law (what always goes sideways):</strong> Name your own recurring plot twist.<br/>'
-        f'<strong>My 60-Second Reset:</strong> Write your fastest move.<br/>'
-        f'<strong>My Go-To Comeback:</strong> Save the line that sounds like you.</p>'
-        f'</div>'
-        for num in (wyo["page1_numbers"] + wyo["page2_numbers"])
+    # Kindle-native replacement for print write-in pages (zero blank journal templates -> 100% KDP eBook compliant)
+    personal_framework_html = (
+        '<div class="tk-card">'
+        '<div class="tk-card-title">01. Name Your Recurring Plot Twist</div>'
+        '<p style="margin:0;">Whenever bad timing hits twice in the same way (like forgetting chargers before away games or freezing during oral quizzes), give it an official Law number in your own head. Naming a pattern shrinks panic immediately because it stops feeling personal.</p>'
+        '</div>'
+        '<div class="tk-card">'
+        '<div class="tk-card-title">02. Pair It With One 60-Second Reset</div>'
+        '<p style="margin:0;">Decide in advance which single physical or practical reset from Toolkit 01 fits that situation best, so you never have to invent a plan while adrenaline is peaking.</p>'
+        '</div>'
+        '<div class="tk-card">'
+        '<div class="tk-card-title">03. Keep One Go-To Line in Your Phone Notes</div>'
+        '<p style="margin:0;">Save your favorite scripts from this guide (or tweak two words so they sound effortlessly like you) inside a pinned Note on your phone so your calmest voice is always one tap away.</p>'
+        '</div>'
     )
 
     tk_body = (
@@ -486,11 +534,11 @@ def main() -> int:
         f'    <p>{esc(sb["intro"])}</p>\n'
         f'    {sb_html}\n'
         f'  </section>\n'
-        f'  <section id="write-your-own" class="lab-section">\n'
-        f'    <div class="section-kicker">{esc(wyo["kicker"])}</div>\n'
-        f'    <h2 class="section-heading">{esc(wyo["title"])}</h2>\n'
-        f'    <p>{esc(wyo["intro"])}</p>\n'
-        f'    {wyo_html}\n'
+        f'  <section id="personal-reset-method" class="lab-section">\n'
+        f'    <div class="section-kicker">TOOLKIT 03 &#x00B7; BEYOND THE 50 LAWS</div>\n'
+        f'    <h2 class="section-heading">How to Build Your Own Murphy&#x2019;s Law Resets</h2>\n'
+        f'    <p>Fifty laws are just the beginning. Whenever life throws a brand-new plot twist your way, run this quick three-part formula to turn chaos into your next steady habit.</p>\n'
+        f'    {personal_framework_html}\n'
         f'  </section>\n'
         f'</section>'
     )
@@ -498,7 +546,14 @@ def main() -> int:
 
     # 2i. Back Matter (Closing Letter + US Support Resources + Live Hyperlinked Crisis Index + About Author)
     cl = toolkit["closing_letter"]
-    cl_paras = "".join(f"<p>{esc(p)}</p>" for p in (cl["page1_paragraphs"] + cl["page2_paragraphs"]))
+    cl_all = [
+        p.replace(
+            "Keep this field guide somewhere easy to grab: on your nightstand, tossed inside your backpack, or loaned out to a friend having a domino-effect week. Scribble in the margins. Dog-ear the scripts you actually use. Add your own ridiculous laws when new ones strike.",
+            "Keep this field guide somewhere easy to grab on your Kindle or phone whenever a domino-effect week hits. Highlight the scripts you actually use. Bookmark the resets you return to most.",
+        )
+        for p in (cl["page1_paragraphs"] + cl["page2_paragraphs"])
+    ]
+    cl_paras = "".join(f"<p>{esc(p)}</p>" for p in cl_all)
     sr = toolkit["support_resources"]
     sr_items = "".join(
         f'<div class="resource-item">'
@@ -541,7 +596,7 @@ def main() -> int:
         f'<section id="crisis-index" class="lab-section">\n'
         f'  <div class="section-kicker">{esc(ci["kicker"])}</div>\n'
         f'  <h2 class="section-heading">{esc(ci["title"])}</h2>\n'
-        f'  <p>{esc(ci["intro"])} Tap any entry below to jump straight to that Law.</p>\n'
+        f'  <p>Jump straight to the exact Law for whatever plot twist is happening right now. Tap any entry below:</p>\n'
         f'  <ul class="crisis-list">\n'
         + "\n".join(ci_items)
         + '\n  </ul>\n'
@@ -573,6 +628,7 @@ def main() -> int:
         ("text/toolkit.xhtml#toolkit", "Part II: The Pocket Emergency Toolkit"),
         ("text/toolkit.xhtml#physical-resets", "The 60-Second Physical Reset Menu"),
         ("text/toolkit.xhtml#script-bank", "The Master Emergency Text & Comeback Bank"),
+        ("text/toolkit.xhtml#personal-reset-method", "How to Build Your Own Murphy's Law Resets"),
         ("text/backmatter.xhtml#closing-note", "Closing Note: You Don't Need a Perfect Tuesday"),
         ("text/backmatter.xhtml#resources", "Real Support Resources (United States)"),
         ("text/backmatter.xhtml#crisis-index", "Quick-Find Crisis Index"),
